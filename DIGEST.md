@@ -6,6 +6,24 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-11-29
+
+1 new item(s). Top hit: **AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting** (score 16, Advanced Materials).
+
+### Journal articles
+
+- **[AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](https://doi.org/10.1002/adma.75804)**
+  <br>*Advanced Materials | 2026-11-27 | doi:10.1002/adma.75804 | score 16*
+  <br>Jiwon Choi, Yuhyun Cha, Y. Kang, Ze-Feng Gao
+
+  Altermagnets combine zero net magnetization with momentum-dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce. Herein, a high-throughput discovery workflow is presented that integrates diffusion-based crystal generation with targeted screening and first-principles validation to identify new altermagnet candidates beyond existing databases. Starting from 51 200 generated structures, candidates are downselected using an artificial intelligence-based classifier, composition filters, novelty and uniqueness checks, and a symmetry-compatibility test. The altermagnetic ground state is then validated through density functional theory (DFT)+ U total energy comparis...
+
+  `matched: density functional theory, artificial intelligence, crystal, magnet, dft`
+
+
+---
+
+
 ## 2026-11-28
 
 10 new item(s). Top hit: **Benchmarking workflow to reproduce "Fast training of bespoke Open Force Field valence parameters using machine** (score 41, Zenodo (CERN European Organization for Nuclear Research)).
