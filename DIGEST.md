@@ -6,6 +6,89 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-01
+
+9 new item(s). Top hit: **Toward crystal structure prediction with on-the-fly machine-learned potentials: proton-disordered ice VII at 3** (score 27, Crossref).
+
+### Journal articles
+
+- **[Growth-Driven Emergence of an Intrinsic Two-Dimensional Pt4P2 Ferroelectric Metal with Unpinned Dirac States](https://doi.org/10.5281/zenodo.24656614)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-11-29 | doi:10.5281/zenodo.24656614 | score 24*
+  <br>Chao He
+
+  PtP.pb is the machine learning interatomic potential for the Pt–P system trained using DeePMD-kit for molecular dynamics simulations in LAMMPS. Data_Train.zip and Data_Val.zip contain the training and validation datasets, respectively, including atomic configurations, total energies, atomic forces, and stress tensors.
+
+  `matched: machine learning interatomic potential, interatomic potential, molecular dynamics, machine learning, dataset`
+
+
+- **[Deep learning-driven inverse design of multi-material structures with tailored anisotropic mechanical responses](https://www.nature.com/articles/s41467-026-79592-5)**
+  <br>*Nature Communications | 2026-11-30 | doi:10.1038/s41467-026-79592-5 | score 19*
+
+  `matched: inverse design, deep learning`
+
+
+- **[Structure-guided engineering of biochar-based adsorbents for tetracycline capture: interfacial chemistry and predictive materials design](https://doi.org/10.1186/s42252-026-00115-y)**
+  <br>*Journal of Materials Science: Composites | 2026-12-01 | doi:10.1186/s42252-026-00115-y | score 11*
+  <br>Xu, Nie, Yang, He et al.
+
+  `matched: materials design`
+
+
+- **[Multi-class skin carcinoma discrimination via THz electromagnetic simulation and feature-based machine learning: a proof-of-concept](https://doi.org/10.1088/1402-4896/aec817)**
+  <br>*Physica Scripta | 2026-11-30 | doi:10.1088/1402-4896/aec817 | score 11*
+  <br>Mahdy, Hamdy
+
+  Abstract Terahertz (THz) imaging is a promising non-ionizing approach for skin cancer diagnosis due to its high sensitivity to tissue moisture and dielectric contrast. However, differentiating histologically distinct non-melanoma skin cancer (NMSC) subtypes remains a critical clinical challenge. This paper presents a physics-driven computational framework for multi-class NMSC classification using continuous-wave THz electromagnetic modeling in COMSOL Multiphysics. A multi-layer skin model was embedded with three clinically informed tumor geometries derived from the histopathological growth patterns of nodular basal cell carcinoma (NBCC), infiltrative basal cell carcinoma (IBCC), and squamous...
+
+  `matched: machine learning, magnet`
+
+
+- **[Local structures and ion conduction in ceramic materials: First-principles understanding and materials design](https://doi.org/10.2109/jcersj2.26060)**
+  <br>*Journal of the Ceramic Society of Japan | 2026-11-30 | doi:10.2109/jcersj2.26060 | score 11*
+  <br>Shitara
+
+  `matched: materials design`
+
+
+- **[Development of piezoelectric sensors for structural health monitoring in aerospace applications by using a machine learning approach](https://doi.org/10.1088/1361-665x/aec821)**
+  <br>*Smart Materials and Structures | 2026-11-30 | doi:10.1088/1361-665x/aec821 | score 9*
+  <br>Silva, Martins, De Medeiros, Brito-Santana et al.
+
+  Abstract The growing adoption of composite materials in aircraft structures demands advanced&#xD;Structural Health Monitoring (SHM) systems capable of real-time damage detection,&#xD;beyond conventional scheduled inspection techniques. This work proposes a computational&#xD;methodology for inverse characterization of piezoelectric composite materials, motivated&#xD;by aerospace monitoring applications, combining homogenization theory, machine learning,&#xD;and multi-objective optimization. Piezoelectrets are electro-active polymer materials with&#xD;artificially induced piezoelectric behaviour, offering, compared to conventional&#xD;ceramic-based sensors, superior flexibility, low weight, en...
+
+  `matched: machine learning, polymer`
+
+
+- **[Development of Transformers and Inductors for High-Frequency Power Conversion Using Magnetic Anisotropic Soft Magnetic Materials](https://doi.org/10.1541/ieejjournal.146.699)**
+  <br>*The Journal of The Institute of Electrical Engineers of Japan | 2026-11-30 | doi:10.1541/ieejjournal.146.699 | score 9*
+  <br>MIZUNO, SATO
+
+  `matched: transformer, magnet`
+
+
+- **[Analysis of Augmented Reality-Based Interactive Learning Media for Understanding Islamic Jurisprudence Concepts](https://doi.org/10.61815/khazanah.v2i2.1015)**
+  <br>*Khazanah: Journal of Islamic Education and Science | 2026-11-30 | doi:10.61815/khazanah.v2i2.1015 | score 7*
+  <br>Ramadhana
+
+  Digital technology in Islamic education has created opportunities to develop interactive media that provide concrete learning experiences. However, the contribution of Augmented Reality to understanding Islamic jurisprudence concepts requires examination of content accuracy and pedagogical design. This study aimed to analyze the characteristics of Augmented Reality-based learning media, their contribution to conceptual understanding of Islamic jurisprudence, and implementation challenges. This qualitative systematic literature review followed PRISMA 2020 reporting guidance and used thematic analysis. A search conducted on July 7, 2026, identified 120 initial search records. After 12 duplicat...
+
+  `matched: active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Toward crystal structure prediction with on-the-fly machine-learned potentials: proton-disordered ice VII at 30 GPa](https://doi.org/10.26434/chemrxiv.15012988/v1)**
+  <br>*Crossref | 2026-11-30 | doi:10.26434/chemrxiv.15012988/v1 | score 27*
+  <br>Ku, Mo, Jadaun, Huang et al.
+
+  Active learning can build potentials for crystal structure prediction from random starts. It is unknown whether the training recipe or the random start sets their quality, and furthermore, fitting errors do not predict stability in simulation. As a first step, we trained five potentials on-the-fly, initialized from randomly oriented water molecules on a fixed oxygen lattice. The potentials were validated using geometry optimization at 30 GPa using structural metricsincluding Bernal–Fowler ice rules—of the proton-disordered ice VII, with MACE-MP-0b2 and TIP4P/2005f as references. Refitting each run’s existing data at an increased regularization strength (10−3), although increased fitting erro...
+
+  `matched: crystal structure prediction, active learning, crystal`
+
+
+---
+
+
 ## 2026-11-29
 
 1 new item(s). Top hit: **AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting** (score 16, Advanced Materials).
