@@ -6,6 +6,95 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-02
+
+9 new item(s). Top hit: **Machine Learning Interatomic Potentials for Modeling Pharmaceutical Adsorption in Cation-Exchanged Zeolites: B** (score 54, Crossref).
+
+### Journal articles
+
+- **[Generative Surrogate Models for Accelerating Molecular Dynamics and Quantum-Mechanical Simulations](https://doi.org/10.5281/zenodo.24671741)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-11-30 | doi:10.5281/zenodo.24671741 | score 30*
+  <br>Ekta Prajapati, Rashmi Bhardwaj
+
+  Quantum-mechanical (QM) simulation is informing for molecular and materials discovery. A mathematical model is put together in which the potential energy is approximated by a parameterized function Eθ(R, Z), with atomic forces obtained consistently as Fi,θ(R, Z) = −∂Eθ(R, Z)/∂ri so that the resulting force field remains conservative; this model couples symmetry-preserving machine-learning interatomic potentials, generative structure sampling, active learning, uncertainty quantification, and selective QM verification into a single closed- loop methodology. This chapter proposes a physics-aware generative-surrogate framework for speeding up molecular dynamics (MD) and quantum-mechanical simula...
+
+  `matched: interatomic potential, materials discovery, molecular dynamics, active learning, surrogate model`
+
+
+- **[Transfer Learning of Equivariant Interatomic Potentials across Numerical Fidelity Levels in Periodic DFT](https://doi.org/10.1021/acs.jctc.6c01566)**
+  <br>*Journal of Chemical Theory and Computation | 2026-11-30 | doi:10.1021/acs.jctc.6c01566 | score 27*
+  <br>Yunmao Wang, Xianbo Jin, Bing Huang
+
+  Numerical convergence is an underexplored source of fidelity variation in machine-learning interatomic potentials for periodic systems, for which reference calculations with high plane-wave cutoffs and dense Brillouin-zone sampling remain computationally expensive. We pretrain material-specific Allegro models on 16,000 configurations at the least-converged setting and fine-tune them across numerical-convergence levels for ten periodic systems spanning diverse bonding, electronic, and structural characteristics. One-step or staged full-parameter fine-tuning often reaches energy root-mean-square errors near 1 meV atom–1 with single-digit numbers of target-level configurations within the sample...
+
+  `matched: interatomic potential, equivariant, dft`
+
+
+- **[Atomistic insights into phonon scattering from intrinsic Co-related point defects in ZrCoBi by molecular dynamics simulations with machine-learning potential](https://doi.org/10.1103/sgzw-p12q)**
+  <br>*Physical review. B./Physical review. B | 2026-11-30 | doi:10.1103/sgzw-p12q | score 22*
+  <br>Honghao Yao, Ruihuan Cheng, Zezhu Zeng, Xiaofang Li
+
+  Controlling lattice thermal conductivity through defect engineering underpins advances in both nanoscale heat management and energy-conversion technologies. Here, we combine machine-learning interatomic potential, molecular dynamics simulations, and density functional theory calculations to investigate how Co-related point defects (Co vacancies, Co interstitials, and Co Frenkel defects) modify heat transport in ZrCoBi. Our results show defect-configuration-dependent reductions in lattice thermal conductivity. We map the atom-resolved anharmonicity descriptor σA and root-mean-square displacement (RMSD) from finite-temperature molecular dynamics trajectories, together with the on-site second-o...
+
+  `matched: density functional theory, interatomic potential, molecular dynamics, phonon`
+
+
+- **[Coupled minima hopping and Monte Carlo active learning for catalytic potential energy surfaces](https://www.nature.com/articles/s41524-026-02393-3)**
+  <br>*npj Computational Materials | 2026-12-01 | doi:10.1038/s41524-026-02393-3 | score 9*
+
+  `matched: active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Machine Learning Interatomic Potentials for Modeling Pharmaceutical Adsorption in Cation-Exchanged Zeolites: Benchmarks and Applications](https://doi.org/10.26434/chemrxiv.15004133/v2)**
+  <br>*Crossref | 2026-12-01 | doi:10.26434/chemrxiv.15004133/v2 | score 54*
+  <br>Mitro, Kraß, Brauer, Fischer et al.
+
+  Atomistic modelling methods can provide significant insights into the adsorption and drug delivery mechanisms of pharmaceuticals and related organic molecules in cation-exchanged zeolites, offering an atomic-level understanding of host–guest interactions and associated energetics. While density functional theory (DFT)-based methods are computationally expensive and force fields fail due to limited accuracy, machine-learning interatomic potentials (MLIPs) are increasingly used, but their reliability for adsorption properties remains underexplored for such complex systems. We benchmarked 27 universal MLIPs against DLPNO-CCSD(T) and three DFT reference data for non-periodic systems, and perform...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning, benchmark, zeolite`
+
+
+- **[Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials](https://doi.org/10.26434/chemrxiv.15004169/v3)**
+  <br>*Crossref | 2026-12-01 | doi:10.26434/chemrxiv.15004169/v3 | score 49*
+  <br>Clark, Pope, Maier, Boothroyd et al.
+
+  Molecular mechanics force fields enable the thorough sampling required for applications such as alchemical binding free energy calculations for computer-aided drug design. However, parameters from transferable molecular mechanics force fields can be unreliable, and training accurate molecule-specific parameters against quantum mechanical (QM) reference data is slow. Here, we present presto (https://github.com/cole-group/presto), a Python package for fast training of bespoke SMIRKS-Native Open Force Field (SMIRNOFF) format force fields. presto generates training data using high-temperature molecular dynamics with well-tempered metadynamics. It iteratively fits all valence parameters to energi...
+
+  `matched: machine learning interatomic potential, interatomic potential, molecular dynamics, machine learning, alchemi`
+
+
+- **[Chemically Motivated Machine Learning of Noncovalent Interactions Using QTAIM: Interpretability and Transferability](https://doi.org/10.26434/chemrxiv.15013087/v1)**
+  <br>*Crossref | 2026-12-01 | doi:10.26434/chemrxiv.15013087/v1 | score 22*
+  <br>Romanenko, Ananyev
+
+  We develop a geometry-based machine-learning framework for predicting intermolecular bond paths, local electron-density descriptors within the quantum theory of atoms in molecules (QTAIM), and noncovalent interaction energies without electronic-structure calculations. Using equivariant graph neural networks, we compare conventional global energy prediction with a chemically motivated bond-additive representation that assigns learned energy contributions to individual intermolecular contacts. On external benchmarks, the models predict bond paths with F1 scores of 0.91-0.93, local QTAIM descriptors with R2 generally above 0.98, and interaction energies with mean absolute errors of 0.29-0.48 kc...
+
+  `matched: graph neural network, machine learning, neural network, equivariant, benchmark`
+
+
+- **[A Survey on Image Restoration in the Foundation Model Era](https://doi.org/10.20944/preprints202611.1901.v2)**
+  <br>*Crossref | 2026-12-02 | doi:10.20944/preprints202611.1901.v2 | score 12*
+  <br>Lin, Wu, Zhang, Tang et al.
+
+  Foundation models provide transferable representations, generative priors, and multimodal understanding, offering new ways to address diverse image degradations and restoration requirements. This survey reviews three complementary directions: leveraging existing foundation models for image restoration, developing restoration-oriented foundation models, and coordinating restoration models and tools through agents. We examine how pretrained representations, generative priors, and additional supervision support image restoration. For restoration-oriented foundation models, we compare pretraining, unified modeling, and adaptation strategies across tasks and domains. For agentic image restoration...
+
+  `matched: foundation model, agentic`
+
+
+- **[Using cryo-EM density to guide AI-generative ligand docking](https://doi.org/10.26434/chemrxiv.15013175/v1)**
+  <br>*Crossref | 2026-12-02 | doi:10.26434/chemrxiv.15013175/v1 | score 6*
+  <br>Zhang, Zhao, Qian, Tajkhorshid et al.
+
+  Cryo-EM increasingly resolves drug targets in their ligand-bound states, but at typical resolutions the ligand density is often ambiguous and pose building remains challenging. Physics-based fitting complements the EM density to achieve better accuracy, but through extensive sampling that costs hours per ligand. Generative docking is fast and often places the ligand near the correct binding pose, yet it is blind to the experimental map and prone to physically implausible poses. Here we present CryoDiffDock, which corrects diffusion-derived poses through density-guided hierarchical search followed by physical refinement to repair clashes and distorted geometry. A density-aware diffusion model...
+
+  `matched: diffusion model`
+
+
+---
+
+
 ## 2026-12-01
 
 9 new item(s). Top hit: **Toward crystal structure prediction with on-the-fly machine-learned potentials: proton-disordered ice VII at 3** (score 27, Crossref).
