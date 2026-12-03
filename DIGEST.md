@@ -6,6 +6,308 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-03
+
+33 new item(s). Top hit: **Machine-learning interatomic potential-based enhanced sampling simulations reveal dynamic conformations and sm** (score 37, Physical Chemistry Chemical Physics).
+
+### Journal articles
+
+- **[Machine-learning interatomic potential-based enhanced sampling simulations reveal dynamic conformations and small molecule activation on a Au 9 nanocluster confined in a UiO-66-NH 2 MOF](https://doi.org/10.1039/d6cp02396g)**
+  <br>*Physical Chemistry Chemical Physics | 2026-12-02 | doi:10.1039/d6cp02396g | score 37*
+  <br>Dhananjay Gupta, Tarak Karmakar
+
+  Atomically precise metal nanoclusters (NCs) confined within metal-organic frameworks (MOFs) have emerged as promising multifunctional porous crystalline nanocomposite (NC@MOF) materials for applications in catalysis and sensing. Despite growing interest in these hybrid materials, the structural and dynamic behavior of NCs under MOF-confinement remains poorly understood because the relevant atomic-scale rearrangements are difficult to access experimentally. Here, we present a molecular-level investigation of a single gold nanocluster, Au9, encapsulated within the chemically distinct octahedral and tetrahedral pores of the Zr-based MOF, UiO-66-NH2, using machine learning interatomic potential...
+
+  `matched: machine learning interatomic potential, metal-organic framework, interatomic potential, machine learning, crystal, mof`
+
+
+- **[Δ-Learning-Enhanced Crystal Hamiltonian Graph Neural Network for Accurate Prediction of Oxygen Reduction Reaction on Oxide-based Transition Metal Nanoclusters](https://doi.org/10.1021/acs.chemmater.6c03084)**
+  <br>*Chemistry of Materials | 2026-12-02 | doi:10.1021/acs.chemmater.6c03084 | score 35*
+  <br>Ayushi Pareek, Rahul Kumar Sharma, Harpriya Minhas, Biswarup Pathak
+
+  The oxygen reduction reaction (ORR) is a critical limitation in proton-exchange membrane fuel cells (PEMFCs), largely due to sluggish kinetics and the requirement for high platinum (Pt) loadings. Subnanometer clusters have emerged as promising candidates for improving catalytic efficiency while reducing precious metal usage; however, their complex electronic structure makes accurate modeling computationally demanding. In this work, we integrate a Δ-learning framework with the CHGNet universal machine-learning interatomic potential to achieve density functional theory (DFT)-level accuracy for adsorption energetics at significantly reduced cost. The Δ-model is trained to learn the residual dif...
+
+  `matched: density functional theory, interatomic potential, graph neural network, neural network, crystal, dft`
+
+
+- **[Artificial intelligence methods, databases, and future research directions for materials discovery in renewable energy applications](https://doi.org/10.1007/s43939-026-01049-9)**
+  <br>*Discover Materials | 2026-12-01 | doi:10.1007/s43939-026-01049-9 | score 30*
+  <br>Jeslin Jebish G P
+
+  Artificial intelligence and machine learning are reshaping materials discovery for renewable energy by accelerating the identification and optimization of functional materials beyond conventional trial and error approaches. This review examines recent advances across solar photovoltaics, electrocatalytic water splitting, solid-state energy storage, and thermoelectric materials, covering the progression from property prediction and high throughput screening to generative design and autonomous experimentation. We assess the materials databases and computational frameworks that underpin these approaches, with particular attention to data quality, bias, model reliability, and reproducibility. Re...
+
+  `matched: artificial intelligence, materials discovery, machine learning, thermoelectric, photovoltaic`
+
+
+- **[Strain-dependent ionic transport in Li 3 YCl 6 solid electrolytes](https://doi.org/10.1103/zdtx-fvdl)**
+  <br>*Physical Review Materials | 2026-12-01 | doi:10.1103/zdtx-fvdl | score 28*
+  <br>Wei-Fan Huang, Jin Dai, Jiahui Pan, Mingjian Wen
+
+  Solid-state batteries require electrolytes that sustain high ionic conductivity under the mechanical environment of a functioning cell. Lattice strain, arising from stack pressure, lattice mismatch at interfaces, and more importantly electrochemical cycling, can either enhance or suppress Li$^+$ transport in solid electrolytes, yet how it couples to the underlying diffusion mechanism in Li3YCl6 remains poorly understood. Using Li3YCl6 halide superionic conductor, we address this with large-scale molecular dynamics simulations driven by an Atomic Cluster Expansion (ACE) machine learning interatomic potential trained on first-principles data. The ACE model faithfully reproduces experimental an...
+
+  `matched: machine learning interatomic potential, interatomic potential, molecular dynamics, machine learning, electrolyte`
+
+
+- **[Data-driven thermal and mechanical modeling of defective covalent organic frameworks](https://doi.org/10.1038/s41524-026-02395-1)**
+  <br>*npj Computational Materials | 2026-12-02 | doi:10.1038/s41524-026-02395-1 | score 23*
+  <br>Aleksander Szewczyk, Leonardo Medrano Sandonas, David Bodesheim, Bohayra Mortazavi
+
+  Covalent Organic Frameworks (COFs) are versatile 2D materials that inevitably contain synthesis-induced defects, which can strongly influence their thermal and mechanical properties. To enable efficient large-scale simulations with quantum accuracy, we introduced the QCOF models ("Quantum COF"), machine learning interatomic potentials (MLIPs) developed by tuning the MACE architecture on non-equilibrium COF conformations generated from electronic structure calculations. These models were benchmarked against general-purpose MACE potentials and their fine-tuned variants in terms of accuracy, computational efficiency, memory footprint, and transferability to unseen chemical environments. An inva...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, benchmark`
+
+
+- **[Intranodal Proton Hopping in Nearly Defect-Free UiO-66: Evidence from Operando Nuclear Magnetic Resonance and Machine Learning-Accelerated Enhanced Sampling](https://doi.org/10.1021/jacs.6c13778)**
+  <br>*Journal of the American Chemical Society | 2026-12-02 | doi:10.1021/jacs.6c13778 | score 20*
+  <br>Jian Zhi Hu, Yinan Xu, Jireh S. García Sánchez, Julian Schmid
+
+  Proton mobility in metal–organic frameworks (MOFs) is frequently attributed to defects or guest molecules, leaving the intrinsic behavior of pristine frameworks unresolved. Here, we combine operando 1H MAS NMR, DFT-NMR calculations, and machine learning-accelerated molecular dynamics simulations to characterize water–framework interactions and proton dynamics in nearly defect-free UiO-66. Operando NMR shows that μ3–OH groups remain intact up to 250 °C but reversibly rearrange to yield a distinct ∼6.4 ppm resonance and EXSY cross-peaks, providing direct spectroscopic evidence for localized intranodal proton exchange. DFT-NMR supports the assignments of μ3–OH and proton-rearranged μ3–O–H-like...
+
+  `matched: molecular dynamics, machine learning, magnet, dft, mof`
+
+
+- **[An Integrated First Principles and Machine Learning Framework for Point Defect Engineering in Bi2Te(3-x)Se(x)-based Thermoelectrics](https://doi.org/10.18130/282v-kd45)**
+  <br>*Libra | 2026-12-02 | doi:10.18130/282v-kd45 | score 15*
+  <br>Ankita Biswas
+
+  Bi₂Te₃ is a leading near room temperature thermoelectric for solid state cooling and low-grade waste heat recovery. Recently, additive manufacturing (AM) techniques such as selective laser melting have shown promise for fabricating Bi₂Te₃-based thermoelectrics. However, substantial variation observed in thermoelectric properties such as the Seebeck coefficient, under nominally similar processing conditions complicate the interpretation of the results. While it is conjectured that a combination of factors, including point defects influence the measured properties, a systematic computational study explaining this phenomenon is lacking. Exploring these vast defect and alloy configuration spaces...
+
+  `matched: machine learning, thermoelectric, alloy`
+
+
+- **[Machine Learning Hamiltonians for Topological Surface State Prediction and Visualization](https://doi.org/10.5281/zenodo.24709450)**
+  <br>*International Journal of Advanced AI Applications | 2026-12-27 | doi:10.5281/zenodo.24709450 | score 13*
+  <br>Zhaoyu Zhu, Han Sun, Zean Wang
+
+  Machine learning models of electronic Hamiltonians provide a route to accelerating the analysis of topological materials while retaining access to wavefunctions and boundary spectra. Their usefulness for surface states, however, depends on more than agreement with bulk band energies. This review examines the connection between Hamiltonian learning, topological verification, and surface spectral visualization, with emphasis on topological semimetals. We distinguish topology classification, interatomic potential learning, and electronic Hamiltonian prediction, and discuss the roles of DeepH, DeepH-E3, HamGNN, and recent extensions including universal spin–orbit-coupled models and many-body mes...
+
+  `matched: interatomic potential, machine learning`
+
+
+- **[Explainable machine learning for photovoltaic power estimation across temporal scales](https://doi.org/10.1038/s41598-026-80827-0)**
+  <br>*Scientific Reports | 2026-12-03 | doi:10.1038/s41598-026-80827-0 | score 13*
+  <br>Kartal, Özarslan, Bayrak
+
+  `matched: machine learning, photovoltaic`
+
+
+- **[AI‐Driven Natural Product Drug Discovery: Advancing Sustainable Green Laboratory Research](https://doi.org/10.1002/slct.75336)**
+  <br>*ChemistrySelect | 2026-12-03 | doi:10.1002/slct.75336 | score 13*
+  <br>Singh, Ghosh, Nayak, Chakraborty et al.
+
+  ABSTRACT Natural products are rich sources of structurally diverse bioactive molecules, but their discovery is often hindered by complex mixtures, limited compound availability, laborious isolation and structure elucidation, and repeated identification of known metabolites. This review critically examines artificial intelligence (AI), including machine learning (ML), deep learning (DL), and generative models, in natural‐product identification, dereplication, biosynthetic discovery, metabolite annotation, bioactivity prediction, molecular design, and absorption, distribution, metabolism, excretion, and toxicity (ADMET) assessment. It further explores the integration of these applications with...
+
+  `matched: artificial intelligence, machine learning, generative model, deep learning`
+
+
+- **[Machine-Learning Interatomic Potentials for Materials: Why They Emerged, What They Enable, and Where They Fail](https://doi.org/10.1007/s13391-026-00677-w)**
+  <br>*Electronic Materials Letters | 2026-12-02 | doi:10.1007/s13391-026-00677-w | score 13*
+  <br>Junho Shim, Il-gu Kim, Dongjin Lee, Pildo Jeong
+
+  `matched: interatomic potential`
+
+
+- **[Simulation-Powered Computational Linguistics for Materials Foundation Models](https://openalex.org/W7242349974)**
+  <br>*Vytautas Magnus University | 2026-12-01 | score 12*
+
+  SIMU-LINGUA will deliver an open, multimodal Scientific Foundation Model (SciFM) for materials that unifies text, structures, images and simulation data to accelerate discovery across design–simulate–validate loops. The SciFM is paired with a physics‑in‑the‑loop generative engine and an AI‑accelerated multi‑scale simulation pipeline (DFT → phase‑field → CFD/FEM). Together they form a closed loop: the model proposes candidates, fast surrogates verify plausibility and performance, and new data flows back through a FAIR knowledge graph. The KG provides ontologies, provenance and leakage‑safe splits, enabling transparent training, robust evaluation and reproducible releases. A natural‑language i...
+
+  `matched: foundation model, dft`
+
+
+- **[LeChunk: exact chunked radial networks for SevenNet](https://doi.org/10.5281/zenodo.24716174)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-01 | doi:10.5281/zenodo.24716174 | score 10*
+  <br>Anh Khoa Augustin Lu
+
+  LeChunk is an operator for SevenNet machine-learning interatomic potentials that lowers GPU memory use. It evaluates the radial network and the tensor product of each convolution one chunk of edges at a time, and evaluates them again in the backward passes. For each edge, only the radial basis is kept until the backward pass. The trained network is evaluated without approximation. LeChunk works for molecular dynamics in LAMMPS (serial and multi-GPU pair styles) and for training with energy, force and stress losses. On one RTX 4090, a training step holds 8-11 times the largest batch of the FlashTP, LunaTP and cuEquivariance paths of SevenNet. In molecular dynamics of SevenNet-0 on 2 to 64 A10...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[Closed-loop optimization of ultra-fine FePt-BN-C granular media via automated data analysis and multi-objective active learning](https://www.nature.com/articles/s41524-026-02416-z)**
+  <br>*npj Computational Materials | 2026-12-03 | doi:10.1038/s41524-026-02416-z | score 9*
+
+  `matched: active learning`
+
+
+- **[Representation‐Level Validation of Cross‐Instrument Transfer in a Solar Wind Switchback Neural Network Classifier](https://doi.org/10.1029/2026jh001498)**
+  <br>*Journal of Geophysical Research: Machine Learning and Computation | 2026-12-03 | doi:10.1029/2026jh001498 | score 9*
+  <br>Kuruppuaratchi, Gruesbeck
+
+  Abstract A neural network trained on multi‐instrument spacecraft data may need to be applied across related but non‐identical instruments due to instrument degradation, partial coverage, or failure. In such cases, performance metrics alone cannot confirm that the transferred model recognizes the same physical phenomenon. Here we apply a representation reading framework to ParkerNet V1, a deep neural network classifier trained to identify solar wind switchbacks in Parker Solar Probe magnetic field and Solar Probe Cup (SPC) plasma measurements, to validate its previously reported cross‐instrument transfer to the complementary Solar Probe Analyzer for Ions (SPAN‐I) instrument. For both input co...
+
+  `matched: neural network, magnet`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example](http://arxiv.org/abs/2612.00567v1)**
+  <br>*arXiv | 2026-11-30 | score 30*
+  <br>Anoop Ajaya Kumar Nair, Moritz Sallermann, Magnus Andreas Hilduberg Christiansen, Hannes Jónsson et al.
+
+  Accurate molecular simulations of water require a faithful description of both the long-range, self-consistent electrostatic polarization response and the short-range quantum-mechanical interactions that govern hydrogen bonding. Physically motivated polarizable force fields capture the former with well-defined, transferable parameters, while machine-learned interatomic potentials excel at the latter but, due to their finite atomic cutoffs, cannot represent long-range and many-body electrostatic effects without additional architecture-specific machinery. Here we present SCME-MACE, a hybrid potential that combines the Single-Center Multipole Expansion (SCME), a polarizable force field built on...
+
+  `matched: machine-learned interatomic potential, interatomic potential, neural network, equivariant`
+
+
+- **[Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example](https://doi.org/10.48550/arxiv.2612.00567)**
+  <br>*arXiv | 2026-11-30 | doi:10.48550/arxiv.2612.00567 | score 30*
+  <br>Anoop Ajaya Kumar Nair, Moritz Sallermann, Magnus A. H. Christiansen, Hannes Jónsson
+
+  Accurate molecular simulations of water require a faithful description of both the long-range, self-consistent electrostatic polarization response and the short-range quantum-mechanical interactions that govern hydrogen bonding. Physically motivated polarizable force fields capture the former with well-defined, transferable parameters, while machine-learned interatomic potentials excel at the latter but, due to their finite atomic cutoffs, cannot represent long-range and many-body electrostatic effects without additional architecture-specific machinery. Here we present SCME-MACE, a hybrid potential that combines the Single-Center Multipole Expansion (SCME), a polarizable force field built on...
+
+  `matched: machine-learned interatomic potential, interatomic potential, neural network, equivariant`
+
+
+- **[Role of Hydrogen Coverage and Surface Atom Arrangement in Predicting the Composition-Dependent Activity of Au–Pd/Pd(111) Surface Alloys for Hydrogen Evolution](https://doi.org/10.26434/chemrxiv.15013066/v1)**
+  <br>*ChemRxiv | 2026-11-30 | doi:10.26434/chemrxiv.15013066/v1 | score 29*
+  <br>Leonardo Henrique de Morais, Mailde S. Ozório, Zacharias Liasi, Henrik H. Kristoffersen
+
+  Understanding how surface atom arrangements influence the activity of the hydrogen evolution reaction (HER) is essential for the design of heterogeneous electrocatalysts. We computationally investigate Au–Pd/Pd(111) surface alloys in which surface Pd atoms are replaced by Au, generating representative low-energy surface atom arrangements between 4 and 72% Au, using a machine learning interatomic potential validated with DFT. We compare two statistical HER activity models, one based on low-coverage hydrogen adsorption energies and one based on differential adsorption energies along increasing hydrogen coverage. In the low-coverage model, the predicted activity rises from Pd(111) to a maximum...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, catalyst, alloy, dft`
+
+
+- **[Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP](http://arxiv.org/abs/2611.40564v1)**
+  <br>*arXiv | 2026-11-30 | score 22*
+  <br>Yateng Wang, Chenxi Li, Jiabin Li, Zhonghao Xia et al.
+
+  While lattice thermal conductivity ($κ_{\mathrm{L}}$) is one of the fundamental properties of solids, the high computational cost of anharmonic phonon scattering limits the search for materials with exceptionally low or high $κ_{\mathrm{L}}$. In this work, we identify semiconductors with exceptionally low or high $κ_{\mathrm{L}}$ by combining a universal machine-learning interatomic potential with two harmonic descriptors: the average atomic mean-square displacement (MSD) and the lowest zone-center optical phonon frequency ($ω_{\min}^{\mathrm{opt}}$). We fine-tuned the universal machine-learning interatomic potential MatterSim on second-order interatomic force constants from PhononDB and use...
+
+  `matched: interatomic potential, semiconductor, mattersim, phonon`
+
+
+- **[Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP](https://doi.org/10.48550/arxiv.2611.40564)**
+  <br>*arXiv | 2026-11-30 | doi:10.48550/arxiv.2611.40564 | score 22*
+  <br>Yateng Wang, Chenxi Li, Jiabin Li, Zhonghao Xia
+
+  While lattice thermal conductivity ($κ_{\mathrm{L}}$) is one of the fundamental properties of solids, the high computational cost of anharmonic phonon scattering limits the search for materials with exceptionally low or high $κ_{\mathrm{L}}$. In this work, we identify semiconductors with exceptionally low or high $κ_{\mathrm{L}}$ by combining a universal machine-learning interatomic potential with two harmonic descriptors: the average atomic mean-square displacement (MSD) and the lowest zone-center optical phonon frequency ($ω_{\min}^{\mathrm{opt}}$). We fine-tuned the universal machine-learning interatomic potential MatterSim on second-order interatomic force constants from PhononDB and use...
+
+  `matched: interatomic potential, semiconductor, mattersim, phonon`
+
+
+- **[PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale](http://arxiv.org/abs/2612.04288v1)**
+  <br>*arXiv | 2026-12-02 | score 19*
+  <br>Sebastian Dick, Peter Skopp, Alexander G. Donchev, Michael Bergdorf et al.
+
+  Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orde...
+
+  `matched: machine-learned interatomic potential, interatomic potential, neural network`
+
+
+- **[ElastOC : Accurate and Interpretable Machine Learning Prediction of Mechanical Properties of Organic Crystals](https://doi.org/10.26434/chemrxiv.15013204/v1)**
+  <br>*Crossref | 2026-12-02 | doi:10.26434/chemrxiv.15013204/v1 | score 16*
+  <br>Al-Rhman, Kim, Paul, Iskandarov et al.
+
+  Predicting the mechanical properties of organic molecular crystals remains challenging due to their structural complexity, pronounced anisotropy, and the high computational cost of conventional simulation methods. Here, we present a machine-learning framework for predicting the directional Young’s moduli of organic crystals. Using a curated dataset of experimentally characterized crystals spanning Young’s moduli of approximately 1-45 GPa, an optimized random forest model achieved strong predictive performance ( R 2 test = 0.83; MAE 3 GPa), capturing both the magnitude of stiffness and its anisotropic trends. SHAP analysis was used to obtain interpretable insights into the structure-property...
+
+  `matched: machine learning, dataset, crystal`
+
+
+- **[Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals](http://arxiv.org/abs/2612.02753v1)**
+  <br>*arXiv | 2026-12-01 | score 16*
+  <br>Maxime Dupraz, Guillaume Beutier, Marc Verdier, Steven J. Leake et al.
+
+  Understanding three-dimensional (3D) strain and displacement fields in metallic nanocrystals is essential for linking structure to function at the nanoscale. Here, we compare Bragg coherent X-ray diffraction imaging with atomistic modeling to resolve and interpret 3D strain distributions in individual nanocrystals. Bragg coherent X-ray diffraction imaging reveals detailed defect structures and heterogeneous surface relaxation. These features are quantitatively reproduced through simulations of nanocrystals, typically a few tens of nanometres in size, using interatomic potentials, from which diffraction patterns, as well as three-dimensional displacement and strain fields, are computed, enabl...
+
+  `matched: interatomic potential, x-ray diffraction, crystal`
+
+
+- **[LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material](http://arxiv.org/abs/2612.03485v1)**
+  <br>*arXiv | 2026-12-02 | score 15*
+  <br>Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov
+
+  We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm....
+
+  `matched: crystal structure prediction, band gap, crystal`
+
+
+- **[Chromium reshapes deformation and damage in tungsten carbide-cobalt composites](http://arxiv.org/abs/2612.03303v1)**
+  <br>*arXiv | 2026-12-02 | score 12*
+  <br>Zheng Zhong, Jianfeng Cai, Hongjian Chen, Yifan Zheng et al.
+
+  Alloying modifies the chemistry of interfaces and metallic phases in metal-ceramic composites, influencing how these materials deform and fail. Chromium is widely used to inhibit grain growth in tungsten carbide-cobalt, yet its effects on local deformation and damage remain poorly understood. Here, we develop a W-C-Co-Cr machine-learning interatomic potential and employ molecular dynamics simulations to investigate these effects. Chromium preferentially segregates to misfit-dislocation nodes and lines, pinning the interfacial network and impeding sliding, while facilitating partial-dislocation nucleation and emission into cobalt. Under normal tension, increasing chromium content shifts damag...
+
+  `matched: interatomic potential, molecular dynamics, alloy`
+
+
+- **[How many dimensions does chemical identity need? Learned element spaces from structures and compositions](http://arxiv.org/abs/2611.40562v1)**
+  <br>*arXiv | 2026-11-30 | score 12*
+  <br>Gian-Marco Rignanese
+
+  Machine-learning models represent chemical elements as vectors, but how many dimensions this representation needs has not been measured across the periodic table. We force all chemical information through a bottleneck of learned pseudoelements and measure held-out accuracy as its dimension grows, along two routes: from crystal structures, with an alchemically compressed atomic density, and from compositions alone. On the Alexandria database, with whole chemical systems held out, both routes agree for 86 elements. Four learned dimensions capture most of what formation energies need and eight to twelve capture nearly all of it, an optimum that does not move when the training set grows from 105...
+
+  `matched: alchemi, crystal`
+
+
+- **[How many dimensions does chemical identity need? Learned element spaces from structures and compositions](https://doi.org/10.48550/arxiv.2611.40562)**
+  <br>*arXiv | 2026-11-30 | doi:10.48550/arxiv.2611.40562 | score 12*
+  <br>Gian‐Marco Rignanese
+
+  Machine-learning models represent chemical elements as vectors, but how many dimensions this representation needs has not been measured across the periodic table. We force all chemical information through a bottleneck of learned pseudoelements and measure held-out accuracy as its dimension grows, along two routes: from crystal structures, with an alchemically compressed atomic density, and from compositions alone. On the Alexandria database, with whole chemical systems held out, both routes agree for 86 elements. Four learned dimensions capture most of what formation energies need and eight to twelve capture nearly all of it, an optimum that does not move when the training set grows from 105...
+
+  `matched: alchemi, crystal`
+
+
+- **[The Fe-S-O ternary phase diagram and inner-core formation in Mars](http://arxiv.org/abs/2611.41206v1)**
+  <br>*arXiv | 2026-11-30 | score 10*
+  <br>Xiaowei Wang, Zepeng Wu, Chen Gao, Liangrui Wei et al.
+
+  The composition and structure of a possible solid inner core in Mars remain uncertain. Here we combine free energies calculated using a machine-learning interatomic potential with experimental constraints to construct a ternary Fe-S-O phase diagram under Martian core conditions. The phase diagram predicts that B1-structured FeO crystallizes first across the proposed Martian core compositions, with higher sulfur contents lowering the oxygen threshold for its crystallization. The modeled phase boundaries and seismically inferred liquid-core densities suggest two possible scenarios, with sinking FeO forming an inner core directly or buoyant FeO accumulating beneath the core-mantle boundary befo...
+
+  `matched: interatomic potential, crystal`
+
+
+- **[The Fe-S-O ternary phase diagram and inner-core formation in Mars](https://doi.org/10.48550/arxiv.2611.41206)**
+  <br>*arXiv | 2026-11-30 | doi:10.48550/arxiv.2611.41206 | score 10*
+  <br>Xiaowei Wang, Zepeng Wu, Chen Gao, Liangrui Wei
+
+  The composition and structure of a possible solid inner core in Mars remain uncertain. Here we combine free energies calculated using a machine-learning interatomic potential with experimental constraints to construct a ternary Fe-S-O phase diagram under Martian core conditions. The phase diagram predicts that B1-structured FeO crystallizes first across the proposed Martian core compositions, with higher sulfur contents lowering the oxygen threshold for its crystallization. The modeled phase boundaries and seismically inferred liquid-core densities suggest two possible scenarios, with sinking FeO forming an inner core directly or buoyant FeO accumulating beneath the core-mantle boundary befo...
+
+  `matched: interatomic potential, crystal`
+
+
+- **[Inference-time noise as a control axis for frozen diffusion models](http://arxiv.org/abs/2612.01015v1)**
+  <br>*arXiv | 2026-12-01 | score 9*
+  <br>Hamidreza Behjoo, Yang Zhang
+
+  Generative diffusion models synthesize samples by progressively removing noise, yet the amount of noise injected at each step is fixed by convention rather than chosen for the task. We show that this noise amplitude is a control variable: with the trained network frozen, changing it---and compensating the drift so that an exact model would be unaffected---reshapes the generated ensemble without retraining. An optimal-control formulation yields a solvable Gaussian model in which the optimal correction acts late in generation, is directed by the model's variance error, and vanishes when the model is exact. The resulting two-parameter controller is a two-line change to standard DDPM samplers. I...
+
+  `matched: diffusion model`
+
+
+- **[Learning Wheland Intermediate Energies for Mechanistically Interpretable Electrophilic Aromatic Substitution Regioselectivity Prediction](https://doi.org/10.26434/chemrxiv.15013227/v1)**
+  <br>*Crossref | 2026-12-03 | doi:10.26434/chemrxiv.15013227/v1 | score 8*
+  <br>Pemberton, Espley, Gaggioli, Farrar et al.
+
+  Electrophilic aromatic substitution (EAS) is a fundamental transformation in synthetic organic chemistry, yet predicting regioselectivity remains challenging when substituents exert competing directing effects. Existing machine learning (ML) approaches can achieve high predictive accuracy but generally provide limited mechanistic interpretation, while quantum chemical (QC) methods offer chemically meaningful insights but at higher computational cost. No practical framework currently combines QC mechanistic rigour with the efficiency of ML. Here, 5,159 DFT-calculated Wheland intermediate energies spanning aromatic and heteroaromatic systems were used to train ML models that predict intermedia...
+
+  `matched: machine learning, dft`
+
+
+- **[A decreasing error curve does not show that a surrogate model learns: prospective replay of a machine-learning-guided carbon quantum dot synthesis](https://doi.org/10.26434/chemrxiv.15013187/v1)**
+  <br>*Crossref | 2026-12-02 | doi:10.26434/chemrxiv.15013187/v1 | score 8*
+  <br>Monreal Hernández
+
+  Closed-loop, machine-learning-guided synthesis is often judged by the error of its surrogate models, and a falling error is read as evidence that the models learn. We tested this on a published campaign in which gradient-boosted tree surrogates guided 40 syntheses of carbon quantum dots after 23 initial experiments (targets: quantum yield and emission wavelength). We replayed the campaign prospectively: at each iteration the models were fitted on the experiments available then and predicted the two experiments run next. For quantum yield, the tuned surrogate was less accurate than the mean of the earlier experiments (skill −0.458, 95% confidence interval −0.816 to −0.187; rank correlation −0...
+
+  `matched: surrogate model`
+
+
+### Conference papers
+
+- **[A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](http://arxiv.org/abs/2612.01844v1)**
+  <br>*arXiv | 2026-12-01 | score 20*
+  <br>Accepted/presented: NeurIPS | Anna Katharina Picha, Stefan Boresch, Nils Morten Kriege, Esther Heid
+
+  Geometric graph neural networks are widely applied to molecular systems, typically relying on local neighborhoods and a common message passing scheme across all distances. However, the distinct physical nature of short-range many-body effects and long-range behavior suggests using separate, distance-dependent representations. We propose a hybrid message passing framework combining equivariant local updates with scalar longer-range interactions. We evaluate the approach on molecular energy and force prediction tasks, analyzing the trade-off between accuracy and computational cost across cutoff configurations. Our results show that combining equivariant and scalar updates can achieve accuracy...
+
+  `matched: graph neural network, neural network, equivariant`
+
+
+---
+
+
 ## 2026-12-02
 
 9 new item(s). Top hit: **Machine Learning Interatomic Potentials for Modeling Pharmaceutical Adsorption in Cation-Exchanged Zeolites: B** (score 54, Crossref).
