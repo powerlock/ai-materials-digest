@@ -6,6 +6,201 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-04
+
+21 new item(s). Top hit: **COF-Landscaper: Structural Modelling and Stacking Analysis of Covalent Organic Frameworks Using Machine Learni** (score 46, Crossref).
+
+### Journal articles
+
+- **[Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials](https://doi.org/10.1021/acs.jctc.6c01914)**
+  <br>*Journal of Chemical Theory
+and Computation | 2026-12-04 | doi:10.1021/acs.jctc.6c01914 | score 35*
+  <br>Bian, Guo, Zheng, Li et al.
+
+  Abstract Molecular benchmarks rank methods by how closely they reproduce the energies of single molecules. Thermochemical predictions are made with reaction energies, in which part of each molecule’s error cancels and the rest survives, so the two kinds of benchmark can rank methods in opposite orders. Conservation-resolved error decomposition (CRED) projects each molecular error onto the counts a reaction balance conserves, from one energy per molecule and no constructed reaction. A balanced reaction cancels the projected part and inherits a combination of the orthogonal residuals, whose root-mean-square over the molecules is the conservation-resolved surviving error (CRSE). CRSE is indepen...
+
+  `matched: machine-learned interatomic potential, interatomic potential, benchmark`
+
+
+- **[Benchmarking machine learning force fields for geometry optimization of high-energy molecular crystals](https://doi.org/10.1039/d6ra08562h)**
+  <br>*RSC Advances | 2026-12-02 | doi:10.1039/d6ra08562h | score 32*
+  <br>Musiha Mahfuza Mukta, Osman Goni Ridwan, Romain Perriot, Qiang Zhu
+
+  Recent developments of machine learning interatomic potentials (MLIPs) offer a computationally efficient approach for geometry optimization of molecular crystals, but their reliability across chemically diverse energetic materials remains elusive. In particular, it is unclear whether or not these MLIPs are over-sensitive to break the desired molecular connectivity for relaxing the periodic crystals. Herein we tested the hypothesis that classical force-field pre-relaxation can provide a more suitable starting geometry for subsequent MLIP optimization on a large database of high energy molecular crystals. Three models (MACE, MACE-OFF and UMA) in conjunction with the General Amber Force Field (...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, benchmark, crystal`
+
+
+- **[Reactive Inkjet Printing‐Enabled Combinatorial Synthesis of Metal Oxide Nanomaterials for Accelerated Materials Discovery and Optimization](https://doi.org/10.1002/appl.70260)**
+  <br>*Applied Research | 2026-12-01 | doi:10.1002/appl.70260 | score 17*
+  <br>Hyung Woo Choi, Kyu‐Sung LEE, Jihane Karib, Mehr Khalid Rahmani
+
+  Reactive inkjet printing of oxide nanomaterials, combined with combinatorial synthesis, enables rapid discovery and optimization of novel material systems. Here, “reactive inkjet printing” refers to inkjet‐deposited precursors that undergo in situ reaction during droplet overlap, coalescence, and/or post‐deposition conversion. Reactive inkjet printing differs fundamentally from conventional inkjet printing because chemical synthesis occurs after or during droplet deposition rather than prior to printing. Each droplet therefore functions as a programmable microreactor whose composition is digitally controlled, enabling spatially resolved synthesis of combinatorial libraries. Despite substanti...
+
+  `matched: materials discovery`
+
+
+- **[A multi-objective active learning framework for accelerated identifying the intrinsic magnetic properties of SmCo 5 -based intermetallic compounds](https://www.nature.com/articles/s41524-026-02400-7)**
+  <br>*npj Computational Materials | 2026-12-04 | doi:10.1038/s41524-026-02400-7 | score 13*
+
+  `matched: active learning, magnet`
+
+
+- **[<b>Machine Learning for Geophysical Lithological</b><b> Discrimination and Structural Analysis: A Critical Review</b>](https://doi.org/10.62292//njp.v35(s).2026.771)**
+  <br>*Nigerian Journal of Physics | 2026-12-04 | doi:10.62292//njp.v35(s).2026.771 | score 12*
+  <br>Odigwe, Airen, Ighodalo
+
+  Lithological discrimination and structural analysis are complementary but distinct objectives in geophysical interpretation. Lithological discrimination assigns observations to rock or geological unit classes, whereas structural analysis delineates and characterizes discontinuities such as faults, fractures, shear zones, dykes and geological contacts. This critical narrative review examines the application of conventional machine learning and deep learning to these tasks, with emphasis on aeromagnetic and gravity data and their integration with seismic, electrical, well-log, geological and remote-sensing information. The review synthesizes a selected body of literature represented in the ref...
+
+  `matched: machine learning, deep learning, magnet`
+
+
+- **[Source-Aware Machine Learning for Cross-Source Prediction of Ultimate Tensile Strength in Heterogeneous 7xxx Aluminum-Alloy Data](https://doi.org/10.1007/s11665-026-15675-0)**
+  <br>*Journal of Materials Engineering and Performance | 2026-12-04 | doi:10.1007/s11665-026-15675-0 | score 11*
+  <br>Wu, Chang
+
+  `matched: machine learning, alloy`
+
+
+- **[Introducing physics-informed generative models for targeting structural novelty in the exploration of chemical space](https://www.nature.com/articles/s41524-026-02317-1)**
+  <br>*npj Computational Materials | 2026-12-03 | doi:10.1038/s41524-026-02317-1 | score 11*
+
+  `matched: generative model`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[COF-Landscaper: Structural Modelling and Stacking Analysis of Covalent Organic Frameworks Using Machine Learning Interatomic Potentials](https://doi.org/10.26434/chemrxiv.15013299/v1)**
+  <br>*Crossref | 2026-12-04 | doi:10.26434/chemrxiv.15013299/v1 | score 46*
+  <br>Lauter, Dahlqvist, Asgari, Huang et al.
+
+  The arrangement of layers in two-dimensional covalent organic frameworks (2D COFs) influences their structural and functional properties. However, identifying plausible stacking arrangements remains challenging due to the computational cost of systematic structural exploration and ambiguities in experimental powder X-ray diffraction (PXRD) patterns. Here, we present COF-Landscaper, a Python toolkit developed in this work that integrates automated framework construction, stacking-energy landscape exploration using machine-learning interatomic potentials, geometry optimisation and PXRD sim-ulation. Benchmarking against periodic density functional theory for four COFs shows good agreement in th...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, x-ray diffraction, machine learning, benchmark`
+
+
+- **[Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](http://arxiv.org/abs/2612.05888v1)**
+  <br>*arXiv | 2026-12-03 | score 43*
+  <br>Harveen Kaur, Edgar Olehnovics, Venkat Kapil, Matteo Salvalaglio
+
+  Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, crystal`
+
+
+- **[Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms](http://arxiv.org/abs/2612.05566v1)**
+  <br>*arXiv | 2026-12-03 | score 22*
+  <br>Nancy Semwal, Utkarsh Bhardwaj, Manoj Warrier
+
+  Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improv...
+
+  `matched: metal-organic framework, interatomic potential, machine learning, mof`
+
+
+- **[SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials](http://arxiv.org/abs/2612.04770v1)**
+  <br>*arXiv | 2026-12-03 | score 22*
+  <br>Matthew Raffel, Alex Mote, Aaron Goyal, Lizhong Chen
+
+  We introduce SpeedForce, a highly efficient neural network interatomic potential (NNIP) for molecular dynamics that is up to $72.7\times$ faster at calculating energies and atomic forces than leading NNIPs, with comparable or better accuracy. Molecular dynamics is widely used in chemistry, materials science, and biophysics. Its repeated evaluation of energies and forces makes per-evaluation cost critical. In NNIPs, this cost is dominated by message passing, which often generates large intermediate per-edge tensors. Writing and rereading these tensors in global memory for aggregation can create a major memory bottleneck. SpeedForce addresses this bottleneck by reducing global memory traffic d...
+
+  `matched: interatomic potential, molecular dynamics, neural network`
+
+
+- **[From Self-Driving Laboratories to Connected Experimentation in the Physical Sciences: Lessons from the Critical Materials Value Chain](https://doi.org/10.26434/chemrxiv.15012308/v3)**
+  <br>*Crossref | 2026-12-04 | doi:10.26434/chemrxiv.15012308/v3 | score 20*
+  <br>Qi, Washton, Alexander, Allec et al.
+
+  Self-driving laboratories close the loop between prediction, synthesis, and measurement on individual platforms, yet most physical-science research outside user facilities proceeds through multistage workflows distributed across separate laboratories, with manual handoffs of samples, protocols, and data. This review assesses how autonomous experimentation can extend across such workflows, using the critical minerals and materials value chain for energy technologies as a use case. The chain is a demanding test: dilute, heterogeneous feedstocks require characterization, separations, and materials synthesis performed in different laboratories with different instruments and safety bases. For cap...
+
+  `matched: self-driving lab`
+
+
+- **[Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals](https://doi.org/10.48550/arxiv.2612.02753)**
+  <br>*arXiv | 2026-12-01 | doi:10.48550/arxiv.2612.02753 | score 16*
+  <br>Maxime Dupraz, Guillaume Beutier, Marc Verdier, Steven John Leake
+
+  Understanding three-dimensional (3D) strain and displacement fields in metallic nanocrystals is essential for linking structure to function at the nanoscale. Here, we compare Bragg coherent X-ray diffraction imaging with atomistic modeling to resolve and interpret 3D strain distributions in individual nanocrystals. Bragg coherent X-ray diffraction imaging reveals detailed defect structures and heterogeneous surface relaxation. These features are quantitatively reproduced through simulations of nanocrystals, typically a few tens of nanometres in size, using interatomic potentials, from which diffraction patterns, as well as three-dimensional displacement and strain fields, are computed, enabl...
+
+  `matched: interatomic potential, x-ray diffraction, crystal`
+
+
+- **[Archive-Based Active Learning for Constrained Molecular Generation with DiffSBDD](https://doi.org/10.26434/chemrxiv.15013293/v1)**
+  <br>*Crossref | 2026-12-04 | doi:10.26434/chemrxiv.15013293/v1 | score 15*
+  <br>Dai, Hills, Fornili, Tyzack et al.
+
+  Pocket-conditioned diffusion models can generate structurally diverse molecules, but their outputs do not consistently satisfy desired physicochemical properties or binding-site interaction requirements. This study introduces archive-based active learning to adapt DiffSBDD under stringent selection by retaining successful molecules across rounds for subsequent fine-tuning. The approach was evaluated using dopamine D2 receptor (DRD2) structure 6CM4, containing the co-crystallized antagonist risperidone, with 13 hard selection gates covering physicochemical properties, central nervous system (CNS)-oriented permeability, structural features, docking scores, and protein–ligand interactions. Two...
+
+  `matched: active learning, diffusion model, crystal`
+
+
+- **[Machine Learning Prediction of Resistivity and Hardness in Isothermally Aged β Titanium Alloys: Added Value of Measured Resistivity](https://doi.org/10.26434/chemrxiv.15013302/v1)**
+  <br>*Crossref | 2026-12-04 | doi:10.26434/chemrxiv.15013302/v1 | score 14*
+  <br>Chowdhury, Islam
+
+  This study evaluates temperature resistivity and Vickers hardness from composition and heat treatment data of β titanium alloys at room temperature. The datasets contain 836 resistivity records from nine sources and 568 hardness records from seven sources. A paired subset contains 349 records at matching alloy and processing conditions. We compared random forest, ExtraTrees, gradient boosting, support-vector regression, k-nearest neighbors, ridge regression, and XGBoost against a mean baseline. Each dataset used a fixed 80:20 training–test split. Hyperparameters and models were selected using five-fold cross-validation within the training data. ExtraTrees achieved a resistivity test R² of 0....
+
+  `matched: machine learning, dataset, alloy`
+
+
+- **[pfmd: A GPU simulation engine for molecular dynamics and particle methods](https://doi.org/10.26434/chemrxiv.15013246/v1)**
+  <br>*ChemRxiv | 2026-12-03 | doi:10.26434/chemrxiv.15013246/v1 | score 13*
+  <br>Hodaka Mori
+
+  We present pfmd, a GPU simulation engine for molecular dynamics and particle methods. It supports classical force fields, machine-learning interatomic potentials (MLIPs), the discrete element method (DEM), and smoothed particle hydrodynamics (SPH), with particle data and the main calculations kept on the GPU. We evaluate 18 classical force fields and interaction models, NEP89, moment tensor potentials at levels 12 and 16, and DEM and SPH models. Across four all-atom systems and three GPU models with one CPU core per engine, pfmd achieves speeds 1.76–2.86 times those of OpenMM. A MARTINI 3 membrane system of approximately 66.9 million beads reaches a strong-scaling efficiency of 93.4% on 32 H...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[Chromium reshapes deformation and damage in tungsten carbide-cobalt composites](https://doi.org/10.48550/arxiv.2612.03303)**
+  <br>*arXiv | 2026-12-02 | doi:10.48550/arxiv.2612.03303 | score 12*
+  <br>Zheng Zhong, Jianfeng Cai, Hongjian Chen, Yifan Zheng
+
+  Alloying modifies the chemistry of interfaces and metallic phases in metal-ceramic composites, influencing how these materials deform and fail. Chromium is widely used to inhibit grain growth in tungsten carbide-cobalt, yet its effects on local deformation and damage remain poorly understood. Here, we develop a W-C-Co-Cr machine-learning interatomic potential and employ molecular dynamics simulations to investigate these effects. Chromium preferentially segregates to misfit-dislocation nodes and lines, pinning the interfacial network and impeding sliding, while facilitating partial-dislocation nucleation and emission into cobalt. Under normal tension, increasing chromium content shifts damag...
+
+  `matched: interatomic potential, molecular dynamics, alloy`
+
+
+- **[The Promise and Challenges of Quantum Computing Potential Energy Surfaces](http://arxiv.org/abs/2612.04798v1)**
+  <br>*arXiv | 2026-12-03 | doi:10.25950/5e99f6d5 | score 10*
+  <br>Bryan Clark, Lucas K. Wagner, Brenda M. Rubenstein
+
+  Machine learned interatomic potentials (MLIPs) are now accurate enough that their errors are often smaller than those of the density functional theory data used to train them. Further progress requires more accurate reference data, and quantum computers have been proposed as a source. We frame this proposal as an error budget: quantum data offer advantage for generating potentials only if their total error, including basis set, statistical, and hardware errors, is smaller than that of the best classical method affordable for the same system, and only if enough data can be produced. We review the main quantum algorithms and recent demonstrations of potentials trained on quantum data in this l...
+
+  `matched: density functional theory, interatomic potential`
+
+
+- **[Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$Δ$PDFs)](http://arxiv.org/abs/2612.04650v1)**
+  <br>*arXiv | 2026-12-02 | score 10*
+  <br>Yusu Wang, Zachary W. Anderson, Stephan Rosenkranz, Vishwas Rao et al.
+
+  The three-dimensional difference pair distribution function (3D-$Δ$PDF) provides direct real-space access to short-range correlations in crystalline materials and is a powerful probe of structural inhomogeneity. Although 3D-$Δ$PDF maps can often be interpreted intuitively and used to guide the development of appropriate disorder models without computationally expensive modeling, a detailed visual analysis is hindered by the difficulty of interpreting high-dimensional data, the loss of phase information in the measured scattering data, and the uncertainty of embedded local disorder orientations. To address these challenges, we have developed a symmetry-constrained machine learning architectur...
+
+  `matched: machine learning, crystal`
+
+
+- **[PEFT-SD: Domain-Specific Stable Diffusion XL Personalization for Realistic Olive Leaf Disease Synthesis under Data Scarcity](https://doi.org/10.21203/rs.3.rs-11076358/v1)**
+  <br>*Crossref | 2026-12-04 | doi:10.21203/rs.3.rs-11076358/v1 | score 6*
+  <br>Mansouri, Ammar
+
+  Abstract Data scarcity in agricultural imaging poses a critical challenge for early plant disease diagnosis. While Stable Diffusion XL (SDXL) provides state-of-the-art image synthesis, its domain-agnostic pre-trained weights fail to capture subtle pathological symptoms such as early-stage olive leaf lesions. Adapting large text-to-image foundation models for plant pathology remains largely unexplored. Furthermore, classical full fine-tuning of multi-billion parameter networks is computationally prohibitive. To bridge this gap, we present PEFT-SD, a Parameter-Efficient framework designed for high-fidelity generation of domain-specific olive leaf imagery under severe data scarcity. PEFT-SD per...
+
+  `matched: foundation model`
+
+
+### Industry labs and code releases
+
+- **[microsoft/mattersim v1.3.0](https://github.com/microsoft/mattersim/releases/tag/v1.3.0)**
+  <br>*GitHub: microsoft/mattersim | 2026-12-04 | score 19*
+  <br>Code release
+
+  ## What's Changed * Fix atom self-image detection bug in Torch-based graph construction by @PascalSalzbrenner in https://github.com/microsoft/mattersim/pull/164 * Fix AOTI specialisation bug by @PascalSalzbrenner in https://github.com/microsoft/mattersim/pull/168 * Fix GraphConverter three-body index batching by @Lingyu-Kong in https://github.com/microsoft/mattersim/pull/166 * Pin GitHub Actions to full-length commit SHAs by @danfiedler-msft in https://github.com/microsoft/mattersim/pull/172 * fix: Enforce contiguous storage when compiling for AOTI by @PascalSalzbrenner in https://github.com/microsoft/mattersim/pull/176 * Pin GitHub Actions to full-length commit SHAs by @danfiedler-msft in h...
+
+  `matched: mattersim`
+
+
+---
+
+
 ## 2026-12-03
 
 33 new item(s). Top hit: **Machine-learning interatomic potential-based enhanced sampling simulations reveal dynamic conformations and sm** (score 37, Physical Chemistry Chemical Physics).
