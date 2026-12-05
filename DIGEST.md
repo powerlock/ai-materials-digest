@@ -6,6 +6,136 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-05
+
+13 new item(s). Top hit: **Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning ** (score 43, arXiv).
+
+### Journal articles
+
+- **[Machine Learning Interatomic Potentials for Molecular Simulations: Methods, Applications, Accuracy and Transferability](https://doi.org/10.82471/td713-ey333)**
+  <br>*mVedra | 2026-12-04 | doi:10.82471/td713-ey333 | score 37*
+  <br>Jürgen Bajorath
+
+  The combination of the accuracy of quantum mechanical methods with the speed of classical force fields has made machine learning interatomic potentials (MLIPs) a transformative method in molecular and materials simulations. This review gives a complete picture of the basic principles, methodological advancements, applications, accuracy and transferability of the MLIPs. It first considers the theoretical background of potential energy surfaces, atomic interactions and necessary physical restrictions for a reliable interatomic modelling. The full development workflow is then summarized, from the generation of reference data to the generation of atomic descriptors, the training and validation o...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning`
+
+
+- **[Work Package 3 Machine learning interatomic potentials demonstrator](https://doi.org/10.5281/zenodo.24834964)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-04 | doi:10.5281/zenodo.24834964 | score 37*
+  <br>Irina Piazza, A. Ammothum Kandy
+
+  Updating state of the WP3 focused on MLIP workflow and database
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning`
+
+
+- **[UniPotBench: DFT Reference and uMLIP Benchmark Dataset](https://doi.org/10.5281/zenodo.24809649)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-04 | doi:10.5281/zenodo.24809649 | score 36*
+  <br>Haonan Yang, Qian Yu, hao li, Guang Sun
+
+  This repository archives the Density Functional Theory (DFT) reference calculations and post-processed evaluation outputs for UniPotBench, a comprehensive benchmark evaluating 16 universal machine learning interatomic potentials (uMLIPs) from 7 model families against DFT baselines across four tasks in lithium-containing materials
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning, benchmark, dataset`
+
+
+- **[Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization](https://doi.org/10.1021/acs.jctc.6c01917)**
+  <br>*Journal of Chemical Theory and Computation | 2026-12-04 | doi:10.1021/acs.jctc.6c01917 | score 25*
+  <br>Shi-Yang Chen, Xiao-Ming Cao
+
+  Determining operando surface structures by global optimization with machine learning interatomic potentials (MLIPs) remains challenging because of vast search spaces and inaccuracies in predicted potential energy surfaces (PES). Here, we develop variable-lattice Harmony-search-based Atomic Structural Global Optimization (HASGO) to identify catalyst active phases under reaction conditions. For fixed compositions, HASGO integrates multihead replay fine-tuning, which mitigates PES softening, with a fault-tolerant search that reduces reliance on globally accurate MLIP predictions. Fine-tuning with 100 configurations located the density functional theory global minimum, while 3,000 configurations...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning, catalyst`
+
+
+- **[Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design](https://doi.org/10.1039/d6dd00590j)**
+  <br>*Digital Discovery | 2027-01-01 | doi:10.1039/d6dd00590j | score 22*
+  <br>Sk Md Ahnaf Akif Alvi, Jan Janssen, Danny Pérez, Douglas Allaire
+
+  Closed-loop materials discovery iterates between proposing candidate structures and evaluating their properties, and property evaluation dominates the cost. In the generative variant, a learned prior proposes candidate crystals and a...
+
+  `matched: materials discovery, materials design, crystal`
+
+
+- **[Fine-tuning-free diffusion model with adaptive constraint guidance for inorganic crystal structure generation](https://doi.org/10.1007/s44207-026-00021-y)**
+  <br>*Computational Science and Engineering | 2026-12-04 | doi:10.1007/s44207-026-00021-y | score 19*
+  <br>Auguste De Lambilly, Vladimir S. Baturin, David Portehault, G. Lambard
+
+  Generative diffusion models have emerged as powerful tools for the discovery of inorganic crystal structures, yet steering their sampling process toward user-defined physical and chemical objectives remains challenging. We present a computational framework that integrates adaptive constraint guidance into a pre-trained crystal diffusion model, enabling the generation of candidate structures that satisfy targeted structural and chemical requirements without model retraining. The approach incorporates differentiable constraint functions directly during sampling, providing an interpretable mechanism for expert-driven exploration of the crystal structure space. To assess the reliability of gener...
+
+  `matched: diffusion model, inorganic, crystal`
+
+
+- **[Artificial Intelligence in Pharmacy and Pharmaceutical Sciences: Transforming Drug Discovery, Development, and Clinical Practice](https://doi.org/10.56810/jpbm.004.s1.0375)**
+  <br>*Journal of Pharma and Biomedics | 2026-12-05 | doi:10.56810/jpbm.004.s1.0375 | score 13*
+  <br>Ahmadi, Zolfi
+
+  Artificial intelligence has infiltrated the field of pharmaceutical science faster than any other computational paradigm, but its adoption has been uneven. This review synthesizes evidence on three pillars: discovery and early design, formulation and manufacturing, and clinical pharmacy, making the case that the unevenness can be predicted by one criterion: the capability of AI will be greatest when the target of prediction is a physical or chemical property observed on a large scale, and least when predictions are used to inform an accountable decision about a named individual. In discovery, graph neural networks and graph-based signatures have been found to deliver the best predictive perf...
+
+  `matched: artificial intelligence, graph neural network, neural network`
+
+
+- **[AI-Assisted Spectroscopy and Molecular Structure Elucidation: Recent Progress, Challenges, and Future Research Directions](https://doi.org/10.82471/afyv7-fds15)**
+  <br>*mVedra | 2026-12-04 | doi:10.82471/afyv7-fds15 | score 12*
+  <br>Liang Gao
+
+  Artificial intelligence is increasingly transforming spectroscopy and molecular structure elucidation by enabling automated spectral processing, pattern recognition, molecular property prediction, candidate ranking, and data-driven interpretation across complex analytical platforms. This review examines recent progress in AI-assisted nuclear magnetic resonance, mass spectrometry, infrared, Raman, ultraviolet-visible, fluorescence, and emerging spectroscopies, together with advances in multimodal data fusion, deep learning, generative modelling, and automated structure generation. Current evidence indicates that machine-learning and deep-learning approaches can improve peak detection, chemica...
+
+  `matched: artificial intelligence, generative model, deep learning, magnet`
+
+
+- **[Generative Discovery of 3D Lieb‐Lattice Fluorides and Highly Birefringent Crystals](https://doi.org/10.1002/adma.75951)**
+  <br>*Advanced Materials | 2026-12-04 | doi:10.1002/adma.75951 | score 11*
+  <br>Alexandr Izyurov, Viacheslav A. Korotnev, Liudmila A. Bereznikova, Frederic Arnold
+
+  Generative models can now produce large numbers of potentially stable crystal structures, but the central challenge is shifting from unconstrained structure generation to targeted discovery of candidates with rare functional properties and experimental accessibility. Here, we present a modular, closed-loop diffusion-based framework that bridges this gap by combining broad unconditional structural exploration with property-conditioned fine-tuning. To address the data bottleneck in optics, we applied the developed generation-to-screening workflow to target highly anisotropic crystals within a defined extinction-coefficient screening window. This approach yielded 151 previously unreported, ther...
+
+  `matched: generative model, crystal`
+
+
+- **[Development of a Pan-KRAS Fluorescent Probe for In Situ Inhibitor Synthesis and Screening (ISISS) Toward Lead Discovery](https://doi.org/10.1021/acs.jmedchem.6c02760)**
+  <br>*Journal of Medicinal Chemistry | 2026-12-05 | doi:10.1021/acs.jmedchem.6c02760 | score 6*
+  <br>Yang, Li, Dong, Li et al.
+
+  Abstract The clinical heterogeneity and emerging resistance of oncogenic KRAS demand broad-spectrum therapeutics, highlighting the need for universal high-throughput screening assays across diverse variants. Herein, we report Probe 12, a pan-KRAS fluorescent probe derived from the MRTX1133 scaffold. By modifying its Asp12-interacting moiety, Probe 12 exhibited broad-spectrum, nanomolar binding affinities (Kd = 153.1−601.6 nM) across wild-type KRAS and six prevalent mutants (G12A/C/D/R/S/V) while enabling precise cell membrane co-localization with endogenous KRAS. Furthermore, leveraging Probe 12, we established a universal fluorescence polarization (FP) assay (Z′ > 0.7). Applying this FP pla...
+
+  `matched: high-throughput screening`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](https://doi.org/10.48550/arxiv.2612.05888)**
+  <br>*arXiv | 2026-12-03 | doi:10.48550/arxiv.2612.05888 | score 43*
+  <br>Harveen Kaur, Edgar Olehnovics, Venkat Kapil, Matteo Salvalaglio
+
+  Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, crystal`
+
+
+- **[Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms](https://doi.org/10.48550/arxiv.2612.05566)**
+  <br>*arXiv | 2026-12-03 | doi:10.48550/arxiv.2612.05566 | score 22*
+  <br>Nancy Semwal, Utkarsh Bhardwaj, Manoj Kumar Warrier
+
+  Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improv...
+
+  `matched: metal-organic framework, interatomic potential, machine learning, mof`
+
+
+### Industry labs and code releases
+
+- **[NVIDIA/nvalchemi-toolkit-ops v0.6.0](https://github.com/NVIDIA/nvalchemi-toolkit-ops/releases/tag/v0.6.0)**
+  <br>*GitHub: NVIDIA/nvalchemi-toolkit-ops | 2026-12-05 | score 19*
+  <br>Code release
+
+  ## Added - `langevin_baoab_half_step` and `langevin_baoab_half_step_out` take an optional, read-only `step_offset` (`wp.array(dtype=wp.int32)`). The kernels draw their noise from `random_seed + step_offset[0]`, read when they run, so a CUDA graph that captured the half step draws fresh noise on every replay once the caller advances the counter (for example `step_offset.add_(1)` on the torch tensor behind it). `random_seed` stays the `uint64` launch argument. `None` or an empty array is offset 0; existing callers see no change. - Multipole PME and Ewald accept an optional `total_charge` for the uniform-background correction, so a caller holding part of a system can pass the globally reduced c...
+
+  `matched: alchemi`
+
+
+---
+
+
 ## 2026-12-04
 
 21 new item(s). Top hit: **COF-Landscaper: Structural Modelling and Stacking Analysis of Covalent Organic Frameworks Using Machine Learni** (score 46, Crossref).
