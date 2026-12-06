@@ -1,6 +1,6 @@
 # Needs data - awaiting further input
 
-Generated 2026-12-05. Every field below was blank in the automated sources. Fill any of them in `manual_data.json` and rerun `python build_summary.py`; your values take priority and are never overwritten.
+Generated 2026-12-06. Every field below was blank in the automated sources. Fill any of them in `manual_data.json` and rerun `python build_summary.py`; your values take priority and are never overwritten.
 
 ```jsonc
 // manual_data.json
@@ -40,7 +40,7 @@ Generated 2026-12-05. Every field below was blank in the automated sources. Fill
 | **Voronoi RF** | Phonon kSRME, Geometry-opt RMSD | [10.1103/PhysRevB.96.024104](https://doi.org/10.1103/PhysRevB.96.024104) | [repo](https://github.com/janosh/matbench-discovery) |
 | **ALIGNN FF** | Accuracy (%), MAE (meV/atom), RMSE (meV/atom), F1, R2, Phonon kSRME, Geometry-opt RMSD, Parameter count | [10.1039/D2DD00096B](https://doi.org/10.1039/D2DD00096B) | [repo](https://github.com/usnistgov/alignn) |
 
-## Studies with no numeric performance figure (1250 of 1356)
+## Studies with no numeric performance figure (1252 of 1359)
 
 These need a human to open the paper and read the results table. Highest value first: studies that already name a model and a material, so only the number is missing.
 
@@ -48,7 +48,7 @@ These need a human to open the paper and read the results table. Highest value f
 |---|---|---|---|---|---|
 | [Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interat](https://doi.org/10.26434/chemrxiv.15007478/v1) | MACE | OFF23 | hybrid DFT, MLIP | 2026-08-17 | [10.26434/chemrxiv.15007478/v1](https://doi.org/10.26434/chemrxiv.15007478/v1) |
 | [HIP: Hessian Interatomic Potentials](https://doi.org/10.5281/zenodo.22003592) | EquiformerV2 | molecule / organic | MLIP | 2026-08-19 | [10.5281/zenodo.22003592](https://doi.org/10.5281/zenodo.22003592) |
-| [Integration of Machine Learning and Solid-State Chemistry for the Discovery of Electrochemical Materials for Fuel Cells ](https://doi.org/10.5281/zenodo.22021890) | ALIGNN, MEGNet, CGCNN | Li-ion battery, catalyst, oxide | DFT | 2026-08-20 | [10.5281/zenodo.22021890](https://doi.org/10.5281/zenodo.22021890) |
+| [Integration of Machine Learning and Solid-State Chemistry for the Discovery of Electrochemical Materials for Fuel Cells ](https://doi.org/10.5281/zenodo.22021890) | MEGNet, ALIGNN, CGCNN | Li-ion battery, catalyst, oxide | DFT | 2026-08-20 | [10.5281/zenodo.22021890](https://doi.org/10.5281/zenodo.22021890) |
 | [The CHGNet uMLIP model fine-tuned for 2Hc-WS2](https://doi.org/10.5281/zenodo.22059539) | CHGNet | WS2, MoS2 | DFT, MLIP | 2026-08-22 | [10.5281/zenodo.22059539](https://doi.org/10.5281/zenodo.22059539) |
 | [Equivariance as a Substitutable Resource: A Unified Scaling Law for Machine-Learned Interatomic Potentials](https://doi.org/10.5281/zenodo.22063807) | MACE | molecule / organic | MLIP | 2026-08-23 | [10.5281/zenodo.22063807](https://doi.org/10.5281/zenodo.22063807) |
 | [Cross-Scale Assessment of MACE Foundation Models and from Scratch Trained Potentials for Bi-Pt Systems](https://doi.org/10.26434/chemrxiv.15007985/v1) | MACE | Bi18Pt24 | DFT, phonons, MLIP | 2026-08-27 | [10.26434/chemrxiv.15007985/v1](https://doi.org/10.26434/chemrxiv.15007985/v1) |
@@ -98,7 +98,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reac](http://arxiv.org/abs/2610.41932v1) | MatterGen | catalyst, alloy |  | 2026-10-30 | [link](http://arxiv.org/abs/2610.41932v1) |
 | [Data and code for: Universal machine-learning interatomic potentials reduce magnetostructural energetics to elasticity: ](https://doi.org/10.5281/zenodo.23864936) | SevenNet-0, MACE-MP-0, MatterSim, M3GNet, CHGNet, GRACE | magnetic material | DFT, MLIP | 2026-11-01 | [10.5281/zenodo.23864936](https://doi.org/10.5281/zenodo.23864936) |
 | [Isothermal-Isobaric Molecular Dynamics with a Foundation Interatomic Potential in LAMMPS across NVIDIA and Intel GPUs](https://doi.org/10.48550/arxiv.2611.03892) | UMA | FP64 | MD, MLIP | 2026-11-02 | [10.48550/arxiv.2611.03892](https://doi.org/10.48550/arxiv.2611.03892) |
-| [Data and trained machine learning interatomic potentials supporting publication "Modeling the inner electric double laye](https://doi.org/10.5281/zenodo.18865584) | GRACE, MACE, eSEN | OC25 | DFT, MLIP | 2026-11-02 | [10.5281/zenodo.18865584](https://doi.org/10.5281/zenodo.18865584) |
+| [Data and trained machine learning interatomic potentials supporting publication "Modeling the inner electric double laye](https://doi.org/10.5281/zenodo.18865584) | GRACE, eSEN, MACE | OC25 | DFT, MLIP | 2026-11-02 | [10.5281/zenodo.18865584](https://doi.org/10.5281/zenodo.18865584) |
 | [Quantifying out-of-distribution data severity with Wasserstein distances: benchmarking large language models for alloy p](http://arxiv.org/abs/2611.03767v1) | Gemini | alloy |  | 2026-11-02 | [link](http://arxiv.org/abs/2611.03767v1) |
 | [Temperature-Dependent Ion Dynamics in Argyrodite Superionic Conductor Li$_{6}$PS$_{5}$Cl with Fine-Tuned MACE Foundation](https://doi.org/10.48550/arxiv.2611.05946) | MACE | solid electrolyte | MD, phonons, MLIP | 2026-11-04 | [10.48550/arxiv.2611.05946](https://doi.org/10.48550/arxiv.2611.05946) |
 | [Raw trajectory and configuration data for interfacial Li+ transport in argyrodite Li6PS5Cl solid-state electrolytes](https://doi.org/10.5281/zenodo.23969269) | MACE | solid electrolyte, Li6PS5Cl, CP2K, LiCoO2 | PBE, DFT, DFT-D3, AIMD | 2026-11-05 | [10.5281/zenodo.23969269](https://doi.org/10.5281/zenodo.23969269) |
@@ -110,7 +110,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Elucidation of Mg-Ion Diffusion Factors in Mg–O-Based Materials Using Machine-Learning Interatomic Potentials and Causal](https://doi.org/10.1021/acs.jpcc.6c04722) | M3GNet | oxide | MD, MLIP | 2026-11-10 | [10.1021/acs.jpcc.6c04722](https://doi.org/10.1021/acs.jpcc.6c04722) |
 | [Orientation-Tunable Interfacial Thermal Conductance in Lateral MoSe₂/MoS₂ Heterostructures: A Deep Potential Molecular D](https://doi.org/10.1088/1361-648x/aec07d) | DeePMD | sulfide | DFT, MD, phonons | 2026-11-10 | [10.1088/1361-648x/aec07d](https://doi.org/10.1088/1361-648x/aec07d) |
 | [Unveiling the Phase Transformation Mechanism in BN from Large-Scale Machine Learning Molecular Dynamics](https://doi.org/10.1021/acs.jpclett.6c02892) | MACE | nitride | DFT, AIMD, MD, MLIP | 2026-11-10 | [10.1021/acs.jpclett.6c02892](https://doi.org/10.1021/acs.jpclett.6c02892) |
-| [Modeling the inner electric double layer using short-range machine learning potentials: A critical assessment](https://doi.org/10.1063/5.0359674) | GRACE, MACE, eSEN | catalyst, OC25 | DFT, MD, MLIP | 2026-11-11 | [10.1063/5.0359674](https://doi.org/10.1063/5.0359674) |
+| [Modeling the inner electric double layer using short-range machine learning potentials: A critical assessment](https://doi.org/10.1063/5.0359674) | GRACE, eSEN, MACE | catalyst, OC25 | DFT, MD, MLIP | 2026-11-11 | [10.1063/5.0359674](https://doi.org/10.1063/5.0359674) |
 | [Edge-scaling softening of a universal machine-learned potential: point-defect formation energies in a coronene graphene ](https://doi.org/10.48550/arxiv.2611.16528) | SevenNet | 2D material | PBE, DFT, MLIP | 2026-11-12 | [10.48550/arxiv.2611.16528](https://doi.org/10.48550/arxiv.2611.16528) |
 | [Fine-tuned atomistic foundation model for accurate sodium-carbon chemistry in Na-ion batteries](http://arxiv.org/abs/2611.18490v1) | MACE | glass / amorphous | DFT, MLIP | 2026-11-13 | [link](http://arxiv.org/abs/2611.18490v1) |
 | [IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation](https://doi.org/10.48550/arxiv.2611.19793) | EquiformerV2, Allegro, NequIP, PaiNN, MACE, UMA | OC20, OC22, OC25 | r2SCAN, PBE, DFT, MLIP | 2026-11-15 | [10.48550/arxiv.2611.19793](https://doi.org/10.48550/arxiv.2611.19793) |
@@ -143,8 +143,8 @@ These need a human to open the paper and read the results table. Highest value f
 | [Benchmarking Machine Learning Methods for Predicting Adiabatic Redox Potentials](https://doi.org/10.26434/chemrxiv.15007720/v1) | MACE |  | DFT | 2026-08-21 | [10.26434/chemrxiv.15007720/v1](https://doi.org/10.26434/chemrxiv.15007720/v1) |
 | [Data-Efficient and Fast Machine Learning Molecular Dynamics through Integrated Active Learning and Knowledge Distillatio](https://doi.org/10.1021/acs.jctc.6c00917) | DeePMD, MACE |  | DFT, MD, MLIP | 2026-08-21 | [10.1021/acs.jctc.6c00917](https://doi.org/10.1021/acs.jctc.6c00917) |
 | [Accurate and Efficient NMR Crystallography through Machine-Learning Geometry Optimization and Shielding Prediction](https://doi.org/10.1021/acs.jpclett.6c02446) | UMA |  | PBE, hybrid DFT, DFT | 2026-08-21 | [10.1021/acs.jpclett.6c02446](https://doi.org/10.1021/acs.jpclett.6c02446) |
-| [FastMD](https://doi.org/10.5281/zenodo.22051980) | ALIGNN, CHGNet |  | MD, MLIP | 2026-08-22 | [10.5281/zenodo.22051980](https://doi.org/10.5281/zenodo.22051980) |
-| [PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation](https://doi.org/10.1088/3050-287x/ae9ee4) | MatterSim, MatterGen |  | phonons | 2026-08-26 | [10.1088/3050-287x/ae9ee4](https://doi.org/10.1088/3050-287x/ae9ee4) |
+| [FastMD](https://doi.org/10.5281/zenodo.22051980) | CHGNet, ALIGNN |  | MD, MLIP | 2026-08-22 | [10.5281/zenodo.22051980](https://doi.org/10.5281/zenodo.22051980) |
+| [PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation](https://doi.org/10.1088/3050-287x/ae9ee4) | MatterGen, MatterSim |  | phonons | 2026-08-26 | [10.1088/3050-287x/ae9ee4](https://doi.org/10.1088/3050-287x/ae9ee4) |
 | [Grain-Boundary Premelting in High-Entropy Transition Metal Carbides](https://doi.org/10.48550/arxiv.2608.27273) | MACE |  | MD, Monte Carlo, MLIP | 2026-08-27 | [10.48550/arxiv.2608.27273](https://doi.org/10.48550/arxiv.2608.27273) |
 | [GMD Task 4 composition-support audit - structures and public-checkpoint predictions](https://doi.org/10.5281/zenodo.22215787) | NequIP, MACE |  | DFT, MLIP | 2026-08-31 | [10.5281/zenodo.22215787](https://doi.org/10.5281/zenodo.22215787) |
 | [Realistic Simulations of Energy Materials Using Foundation Models and Electrode-Potential Learning](https://doi.org/10.26434/chemrxiv.15007895/v2) | SevenNet |  | DFT, MLIP | 2026-08-31 | [10.26434/chemrxiv.15007895/v2](https://doi.org/10.26434/chemrxiv.15007895/v2) |
@@ -157,7 +157,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Supporting data for "Multi-fidelity Machine Learning Interatomic Potentials for Charged Point Defects"](https://doi.org/10.5281/zenodo.22756144) | MACE |  | PBE, HSE06, DFT, MLIP | 2026-09-14 | [10.5281/zenodo.22756144](https://doi.org/10.5281/zenodo.22756144) |
 | [Water Layering and Orientation Modulate Lanthanide Hydration in Carbon Nanotubes](https://doi.org/10.26434/chemrxiv.15009104/v1) | MACE |  | MD, MLIP | 2026-09-20 | [10.26434/chemrxiv.15009104/v1](https://doi.org/10.26434/chemrxiv.15009104/v1) |
 | [Isurwars/Correlation: Correlation 3.9.5](https://doi.org/10.5281/zenodo.22882668) | Allegro, NequIP |  | MLIP | 2026-09-21 | [10.5281/zenodo.22882668](https://doi.org/10.5281/zenodo.22882668) |
-| [ase-calculator-kit: a unified ASE calculator factory for MLIP and DFT calculators](https://doi.org/10.5281/zenodo.22885284) | MatterSim, SevenNet, NequIP, CHGNet, MACE, eSEN |  | DFT, MLIP | 2026-09-22 | [10.5281/zenodo.22885284](https://doi.org/10.5281/zenodo.22885284) |
+| [ase-calculator-kit: a unified ASE calculator factory for MLIP and DFT calculators](https://doi.org/10.5281/zenodo.22885284) | MatterSim, SevenNet, NequIP, CHGNet, eSEN, MACE |  | DFT, MLIP | 2026-09-22 | [10.5281/zenodo.22885284](https://doi.org/10.5281/zenodo.22885284) |
 | [Machine Learned Interatomic Forces as Inference-Time Physical Guidance for All-Atom Diffusion Peptide Design](https://doi.org/10.26434/chemrxiv.15009322/v1) | MACE |  | MLIP | 2026-09-23 | [10.26434/chemrxiv.15009322/v1](https://doi.org/10.26434/chemrxiv.15009322/v1) |
 | [A Comparative Study of Multiwalled WS 2 Nanotubes Using Universal Machine Learning Interatomic Potentials and an Atomist](https://doi.org/10.1002/cphc.70575) | CHGNet |  | MLIP | 2026-09-23 | [10.1002/cphc.70575](https://doi.org/10.1002/cphc.70575) |
 | [A System-Independent Metadynamics Strategy for Reactive Training Data: Application to Gas-Phase Organic Reactions](https://doi.org/10.48550/arxiv.2609.29105) | MACE |  | DFT, MLIP | 2026-09-24 | [10.48550/arxiv.2609.29105](https://doi.org/10.48550/arxiv.2609.29105) |
@@ -1293,15 +1293,17 @@ These need a human to open the paper and read the results table. Highest value f
 | [UniPotBench: DFT Reference and uMLIP Benchmark Dataset](https://doi.org/10.5281/zenodo.24809649) |  |  | DFT, MLIP | 2026-12-04 | [10.5281/zenodo.24809649](https://doi.org/10.5281/zenodo.24809649) |
 | [A multi-objective active learning framework for accelerated identifying the intrinsic magnetic properties of SmCo 5 -bas](https://www.nature.com/articles/s41524-026-02400-7) |  |  |  | 2026-12-04 | [10.1038/s41524-026-02400-7](https://doi.org/10.1038/s41524-026-02400-7) |
 | [Development of a Pan-KRAS Fluorescent Probe for In Situ Inhibitor Synthesis and Screening (ISISS) Toward Lead Discovery](https://doi.org/10.1021/acs.jmedchem.6c02760) |  |  |  | 2026-12-05 | [10.1021/acs.jmedchem.6c02760](https://doi.org/10.1021/acs.jmedchem.6c02760) |
+| [Validation cards and scripts for machine learning interatomic potentials of bcc Fe and W (v1.0)](https://doi.org/10.5281/zenodo.24852297) |  |  | MLIP | 2026-12-05 | [10.5281/zenodo.24852297](https://doi.org/10.5281/zenodo.24852297) |
+| [cholin01/LiTEN-PKA: LiTEN-pKa v1.0.0](https://doi.org/10.5281/zenodo.24861720) |  |  | MLIP | 2026-12-05 | [10.5281/zenodo.24861720](https://doi.org/10.5281/zenodo.24861720) |
 | [NVIDIA/nvalchemi-toolkit-ops v0.6.0](https://github.com/NVIDIA/nvalchemi-toolkit-ops/releases/tag/v0.6.0) |  |  |  | 2026-12-05 | [link](https://github.com/NVIDIA/nvalchemi-toolkit-ops/releases/tag/v0.6.0) |
 | [A data-efficient machine-learning approach for modeling the photodynamics of all- trans hexatriene based on multireferen](https://doi.org/10.1039/d6fd00061d) |  |  | MD, MLIP | 2027-01-01 | [10.1039/d6fd00061d](https://doi.org/10.1039/d6fd00061d) |
 | [Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design](https://doi.org/10.1039/d6dd00590j) |  |  |  | 2027-01-01 | [10.1039/d6dd00590j](https://doi.org/10.1039/d6dd00590j) |
 
 ## Summary of gaps
 
-- Studies with no identifiable model name: **1162**
-- Studies with no identifiable calculation method: **585**
-- Studies with no numeric metric: **1250**
+- Studies with no identifiable model name: **1165**
+- Studies with no identifiable calculation method: **586**
+- Studies with no numeric metric: **1252**
 - Benchmarked models missing at least one field: **15**
 
 The dominant cause is structural, not fixable by better parsing: abstracts rarely quote error values, and full text is usually paywalled.

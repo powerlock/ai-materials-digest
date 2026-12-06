@@ -6,6 +6,42 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-06
+
+3 new item(s). Top hit: **Validation cards and scripts for machine learning interatomic potentials of bcc Fe and W (v1.0)** (score 37, Zenodo (CERN European Organization for Nuclear Research)).
+
+### Journal articles
+
+- **[Validation cards and scripts for machine learning interatomic potentials of bcc Fe and W (v1.0)](https://doi.org/10.5281/zenodo.24852297)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-05 | doi:10.5281/zenodo.24852297 | score 37*
+  <br>Yingjie Shan
+
+  Machine-readable validation cards for 32 machine learning interatomic potentials of bcc iron and tungsten (204 published tests, each stored with its source), and the Python scripts that rate them under an application-dependent L0–L4 validation hierarchy and reproduce all tables, figures and counts of the accompanying manuscript "Auditing Defect-Scale Validation of Machine Learning Interatomic Potentials for Iron and Tungsten". Requires Python 3 with NumPy and Matplotlib.
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning`
+
+
+- **[Hybrid kinetic–machine learning modeling of drug release rate in polymeric system through unique mathematical analysis](https://doi.org/10.1038/s41598-026-81774-6)**
+  <br>*Scientific Reports | 2026-12-06 | doi:10.1038/s41598-026-81774-6 | score 11*
+  <br>Ghazwani, Alghazwani, Hani
+
+  Abstract Accurate prediction of drug release from polymeric delivery systems remains challenging because release behavior is governed by nonlinear interactions among drug properties, polymer characteristics, formulation composition, and time-dependent transport processes. Although machine learning models have demonstrated considerable potential for predicting pharmaceutical release profiles, their performance can be substantially affected by data heterogeneity and inappropriate validation strategies. This study develops a hybrid kinetic–machine learning framework for predicting and characterizing drug release from poly(lactic-co-glycolic acid) (PLGA) microparticles. A literature-derived data...
+
+  `matched: machine learning, polymer`
+
+
+- **[cholin01/LiTEN-PKA: LiTEN-pKa v1.0.0](https://doi.org/10.5281/zenodo.24861720)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-05 | doi:10.5281/zenodo.24861720 | score 7*
+  <br>cholin01
+
+  Official release accompanying the manuscript entitled "Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction".
+
+  `matched: interatomic potential`
+
+
+---
+
+
 ## 2026-12-05
 
 13 new item(s). Top hit: **Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning ** (score 43, arXiv).
