@@ -6,6 +6,71 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-08
+
+6 new item(s). Top hit: **Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response** (score 68, Crossref).
+
+### Journal articles
+
+- **[Data and code for: A systematic review of distribution shift and data leakage in machine learning for drug discovery](https://doi.org/10.5281/zenodo.24736399)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-07 | doi:10.5281/zenodo.24736399 | score 22*
+  <br>Md Ariful Islam Mozumder, Khwaja Jawad, Hayat Ullah, Nada Mohamed Yassein Farih
+
+  Extraction matrix, coding rules, headline statistics and analysis and figure code for a systematic review of 153 primary studies of machine-learning generalization claims in drug discovery, at three scales: machine-learned interatomic potentials, molecular property and ADMET prediction, and protein-ligand structure, affinity and interaction prediction. Contents: the coded extraction matrix (xlsx and CSV), excluded reports with reasons, the coding rules, the headline statistics, the PRISMA 2020 checklist, the scripts that recompute every statistic and draw every figure, and the blinded double-coding worksheet builder and scorer, together with both coders' returned sheets and the reconciled cl...
+
+  `matched: machine-learned interatomic potential, interatomic potential, machine learning`
+
+
+- **[Inverse design across phononic and magnonic metamaterials - A Review](https://doi.org/10.35848/1882-0786/aecb14)**
+  <br>*Applied Physics Express | 2026-12-07 | doi:10.35848/1882-0786/aecb14 | score 19*
+  <br>Meo, Basit, Li, Garescì et al.
+
+  Abstract The inverse design of wave-based metamaterials optimizes unit cell geometry and material property together with the metamaterial topology to achieve a target response. This review compares gradient-based, gradient-free, surrogate-assisted, learned and differentiable-physics approaches applied to the inverse design of acoustic, underwater acoustic and magnonic metamaterials. The comparison considers the forward problem, design variables, system-specific physical constraints and non-uniqueness of the inverse problem where different structures can produce similar responses. Examples illustrate illustrates the cross-system comparison, and highlight challenges associated with computation...
+
+  `matched: inverse design, phonon`
+
+
+- **[Fast magnetic field reconstruction for parallel-connected generator circuit breaker based on residual-connected physics-informed neural network](https://doi.org/10.1088/1361-6501/aecaef)**
+  <br>*Measurement Science and Technology | 2026-12-07 | doi:10.1088/1361-6501/aecaef | score 11*
+  <br>Li, Han, Diao, Sun et al.
+
+  Abstract Large-capacity generator circuit breaker (GCB) is key protection equipment for million-kilowatt-class generator units and plays an important role in ensuring the security of power systems. Vacuum multi-breakers in parallel provide a critical technical route for the reliable interruption of the large short-circuit current. Fast reconstruction of the magnetic field distribution in the parallel topology is crucial for evaluating the current-sharing characteristics and enabling early fault warning. First, a finite element simulation model of the parallel-connected GCB was established to investigate the magnetic field distribution characteristics under different branch current-carrying s...
+
+  `matched: neural network, magnet`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response](https://doi.org/10.26434/chemrxiv.15013442/v1)**
+  <br>*Crossref | 2026-12-07 | doi:10.26434/chemrxiv.15013442/v1 | score 68*
+  <br>Yang, Yu, Li, Sun et al.
+
+  Reliable atomistic simulations of solid-state electrolytes must simultaneously capture lithium-ion transport and lattice response, yet how universal machine learning interatomic potentials (uMLIPs) perform across these distinct regimes remains unclear. Here, we introduce UniPotBench to benchmark 16 uMLIPs across seven model families against density functional theory (DFT) baselines for diffusion, migration barriers, phonons, and elasticity. For lithium-ion transport, models pretrained solely on non-equilibrium OMat24 data underperform those trained on broader relaxation corpora (MPTrj+Alexandria, MPA) or combined datasets, with MatterSim and Orb-v3 conservative inf (MPA) achieving the strong...
+
+  `matched: machine learning interatomic potential, density functional theory, solid-state electrolyte, interatomic potential, machine learning, electrolyte`
+
+
+- **[Decoupling Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials](https://doi.org/10.26434/chemrxiv.15013453/v1)**
+  <br>*Crossref | 2026-12-07 | doi:10.26434/chemrxiv.15013453/v1 | score 17*
+  <br>Picha, Boresch
+
+  In this work, we present a general approach for performing relative solvation free energy (RSFE) calculations using a dual-coordinate (DC) scheme with explicit solvent for both empirical force fields (FFs) and machine-learned interatomic potentials (MLIPs). In the DC paradigm, two solutes or ligands are present in the simulation system simultaneously and represented independently. While the first solute S1 is gradually decoupled from the solvent, the second solute S2 is coupled to the solvent. To keep the two solutes aligned throughout the simulations, we introduce a set of six restraints defined with respect to three artificial, non-interacting helper atoms. The choice of the helper atoms a...
+
+  `matched: machine-learned interatomic potential, interatomic potential`
+
+
+- **[TautLearn: Fast Aqueous Tautomer Prediction Combining Semi-Empirical Quantum Chemistry and Machine Learning](https://doi.org/10.26434/chemrxiv.15013430/v1)**
+  <br>*Crossref | 2026-12-07 | doi:10.26434/chemrxiv.15013430/v1 | score 14*
+  <br>Chen, Liang, Moitessier
+
+  Tautomeric equilibria in aqueous solution affect ligand binding and are therefore important for structure-based virtual screening, yet challenging to predict. Quantum chemical calculations are too costly for large libraries, while machine learning (ML) models rely on scarce training data. Here we present TautLearn, a fast tool for predicting aqueous tautomer free energy differences and equilibrium populations. TautLearn combines semi-empirical quantum calculations with an ML model trained to predict the energy difference relative to density functional theory (DFT). Before any quantum calculation, a 2D structure check uses aromaticity and bond conservation to sort pairs into three confidence...
+
+  `matched: density functional theory, machine learning, dft`
+
+
+---
+
+
 ## 2026-12-06
 
 3 new item(s). Top hit: **Validation cards and scripts for machine learning interatomic potentials of bcc Fe and W (v1.0)** (score 37, Zenodo (CERN European Organization for Nuclear Research)).
