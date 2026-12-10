@@ -6,6 +6,209 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-10
+
+23 new item(s). Top hit: **GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properti** (score 44, arXiv).
+
+### Journal articles
+
+- **[Charge-aware distillation of machine learning interatomic potentials for large-scale simulations](https://doi.org/10.5281/zenodo.24976434)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-08 | doi:10.5281/zenodo.24976434 | score 37*
+  <br>Jinuk Moon, Jeong Woo Han
+
+  First public release of chargedistill, the code accompanying "Charge-aware distillation of machine learning interatomic potentials for large-scale simulations" (J. Moon and J. W. Han). Distils energies, forces and explicit per-atom charges from a charge-aware teacher (QET) into a fast NN-MTP student, with a LAMMPS pair style (nnmtp2) that writes every atom's charge at every step.
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning`
+
+
+- **[Molecular dynamics simulations of MXenes: interatomic potentials, predictive reliability, and machine-learning opportunities](https://doi.org/10.1039/d6na00908e)**
+  <br>*Nanoscale Advances | 2027-01-01 | doi:10.1039/d6na00908e | score 31*
+  <br>Md Ashikur Rahman, Ning Zhang
+
+  Molecular dynamics links interatomic interactions to MXene structure, chemistry, mechanics, and thermal and transport properties. Machine learning advances active learning, mechanism discovery, high-entropy exploration, and inverse design.
+
+  `matched: interatomic potential, molecular dynamics, machine learning, active learning, inverse design`
+
+
+- **[Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials](https://doi.org/10.1021/acs.jctc.6c01618)**
+  <br>*Journal of Chemical Theory and Computation | 2026-12-08 | doi:10.1021/acs.jctc.6c01618 | score 28*
+  <br>Ashique Lal, Rik S. Breebaart, Peter G. Bolhuis, Evert Jan Meijer
+
+  Machine-learned interatomic potentials (MLPs) provide near density functional theory (DFT) accuracy at reduced computational cost, but their reliability depends on representative training data and often deteriorates in transition-state regions governing rare events. We introduce an active-learning framework in which Transition Path Sampling (TPS) serves as a targeted data-generation engine for constructing MLPs accurate in barrier regions. TPS generates ensembles of unbiased reactive trajectories, and a committee-based uncertainty estimate identifies configurations for selective DFT labeling and retraining. Iterating this cycle systematically refines the potential energy surface in dynamical...
+
+  `matched: machine-learned interatomic potential, density functional theory, interatomic potential, active learning, dft`
+
+
+- **[Automated Machine Learning Framework for Frequency-Conditioned Free-Form Antenna Topology Generation and Graph Neural Network-Based Refinement](https://doi.org/10.1016/j.jocs.2026.103107)**
+  <br>*Journal of Computational Science | 2026-12-10 | doi:10.1016/j.jocs.2026.103107 | score 23*
+  <br>Czaplewski, Dhaene
+
+  `matched: graph neural network, machine learning, neural network`
+
+
+- **[AutoSolvate 2.0: Automated preparation of chemically diverse explicit-solvent systems for multiscale molecular simulation](https://doi.org/10.1063/5.0355483)**
+  <br>*The Journal of Chemical Physics | 2026-12-08 | doi:10.1063/5.0355483 | score 21*
+  <br>Sangni Xun, Fangning Ren, Pinyuan Li, Xu Chen
+
+  Advanced quantum mechanics/molecular mechanics (QM/MM), machine-learned interatomic potentials (MLIPs), and hybrid methods provide powerful engines for modeling solution-phase chemistry. Yet, before production begins, chemically diverse explicit-solvent systems must be parameterized, assembled at the desired composition, relaxed, equilibrated, and sampled. This preparatory "first mile" remains labor-intensive, requiring multiple software packages and manual customization, in particular for transition-metal complexes, solvent mixtures, and multicomponent electrolytes. Here, we present AutoSolvate 2.0, a modular, open-source framework that converts molecular structures and solution composition...
+
+  `matched: machine-learned interatomic potential, interatomic potential, open-source, electrolyte`
+
+
+- **[Decision Reliability in Molecular-Crystal Energy Ranking](https://doi.org/10.5281/zenodo.24977445)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-08 | doi:10.5281/zenodo.24977445 | score 19*
+  <br>Dennis Obinna Orji
+
+  This release accompanies the study Decision Reliability in Molecular-Crystal Energy Ranking: Evaluating Machine-Learning Potentials, Acquisition Strategies, and Physical Validation. The repository contains computational methods, research notebooks, numerical results and visualization scripts for investigating molecular-crystal energy ranking through geometry-based descriptors, machine learning, sequential energy acquisition and independent periodic density functional theory calculations. The study evaluates decision reliability across 1,154 candidate configurations comprising 348 crystal ranking groups, alongside pretrained interatomic potential comparisons and external crystal structure pre...
+
+  `matched: density functional theory, interatomic potential, machine learning, crystal`
+
+
+- **[Equivariant spin-flow resolves silent spin-symmetry locking in reactive chemistry](https://doi.org/10.5281/zenodo.24976750)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-08 | doi:10.5281/zenodo.24976750 | score 18*
+  <br>Yang Li
+
+  Reactive machine-learning interatomic potentials (MLIPs) and reaction databases rely heavily on restricted Kohn–Sham density functional theory (RKS). Across stretched transition states, however, RKS solvers silently lock onto unstable closed-shell saddle points above broken-symmetry singlets, biasing 10.7–16.4% of non-overlapping RGD1 barriers by > 5 kcal mol−1 , leaving 11 published OMol25 wavefunctions 1.68–42.89 kcal mol−1 above ground states, and injecting a +8.10 kcal mol−1 bias into equivariant PaiNN potentials. Predicting open-shell singlet (MS = 0) spin densities from geometry alone faces an exact Z 2 spin-flip degeneracy that collapses deterministic equivariant regressors toward zer...
+
+  `matched: density functional theory, interatomic potential, equivariant`
+
+
+- **[Predicting activities in aqueous electrolyte solutions with hybrid machine learning](https://doi.org/10.1016/j.dche.2026.100363)**
+  <br>*Digital Chemical Engineering | 2026-12-10 | doi:10.1016/j.dche.2026.100363 | score 13*
+  <br>Romero, Kohns, Jirasek
+
+  `matched: machine learning, electrolyte`
+
+
+- **[Rapid prediction of displacement and stress fields in a CFRP component: finite element database-driven machine learning surrogate models](https://doi.org/10.1016/j.rineng.2026.114692)**
+  <br>*Results in Engineering | 2026-12-10 | doi:10.1016/j.rineng.2026.114692 | score 13*
+  <br>Lin, Zhou, Wan, He et al.
+
+  `matched: machine learning, surrogate model`
+
+
+- **[From environmental degradation to inverse design: An AI-guided framework for durable radiative cooling](https://doi.org/10.1016/j.cej.2026.185279)**
+  <br>*Chemical Engineering Journal | 2026-12-10 | doi:10.1016/j.cej.2026.185279 | score 13*
+  <br>Cai, Jin, Fan, Zhou et al.
+
+  `matched: inverse design`
+
+
+- **[A generative active learning approach to accelerate discovery of refractory high-entropy alloys with high strength-ductility synergy](https://www.nature.com/articles/s41524-026-02426-x)**
+  <br>*npj Computational Materials | 2026-12-09 | doi:10.1038/s41524-026-02426-x | score 13*
+
+  `matched: active learning, alloy`
+
+
+- **[Artificial intelligence for calibrating epidemic spreading models: Metaheuristic optimisation, inverse learning, and surrogate modelling](https://doi.org/10.1016/j.nls.2026.100265)**
+  <br>*Nonlinear Science | 2026-12-10 | doi:10.1016/j.nls.2026.100265 | score 11*
+  <br>Schimit, Sergio, Fontoura
+
+  `matched: artificial intelligence, surrogate model`
+
+
+- **[Heat Transfer Enhancement in Magnetized Tri-Hybrid Nanofluid Flow Over a Hot Wedge: A Recurrent Neural Network–Levenberg–Marquardt Prediction Model](https://doi.org/10.1016/j.matchemphys.2026.133225)**
+  <br>*Materials Chemistry and Physics | 2026-12-10 | doi:10.1016/j.matchemphys.2026.133225 | score 11*
+  <br>Zee shan, Masood, Afzal, Shah et al.
+
+  `matched: neural network, magnet`
+
+
+- **[Artificial intelligence in pharmaceutical co-crystal prediction](https://doi.org/10.1080/0889311x.2026.2771882)**
+  <br>*Crystallography Reviews | 2026-12-08 | doi:10.1080/0889311x.2026.2771882 | score 11*
+  <br>Marwah Aljohani
+
+  The discovery and design of pharmaceutical co-crystals is one of the most active frontiers in solid-state materials science and has great potential to improve drug physicochemical properties, such as dissolution rate, stability, bioavailability and compactability, without chemical modification of the drug molecule. A co-crystal is a single-phase crystalline material composed of two or more different molecular and/or ionic components, generally in a defined stoichiometric ratio. Co-crystals are distinct from solvates, while their distinction from salts depends on the extent of ionization or proton transfer between the components. Traditional approaches to co-crystal discovery remain widely em...
+
+  `matched: artificial intelligence, crystal`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties](http://arxiv.org/abs/2612.12825v1)**
+  <br>*arXiv | 2026-12-08 | score 44*
+  <br>Jiangnan Zheng, Tenglong Lu, Fankai Xie, Qingchen Li et al.
+
+  Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV Å^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predictions for selected systems generally agree with DFT or...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, alloy, dft`
+
+
+- **[Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties](http://arxiv.org/abs/2612.13390v1)**
+  <br>*arXiv | 2026-12-08 | score 35*
+  <br>Ibrahim Buba Garba, Frew Gashaw Asefa, Saadi Chabane, Abdulgaffar Abdurrazaq et al.
+
+  Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pn...
+
+  `matched: crystal structure prediction, density functional theory, interatomic potential, band gap, crystal`
+
+
+- **[Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction](http://arxiv.org/abs/2612.12548v1)**
+  <br>*arXiv | 2026-12-08 | score 29*
+  <br>Masih Bagheri, Peyman Sahebsara
+
+  The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates improved predictive performance across the evaluated...
+
+  `matched: materials discovery, formation energy, machine learning, perovskite, benchmark, band gap`
+
+
+- **[Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://doi.org/10.48550/arxiv.2612.11173)**
+  <br>*arXiv | 2026-12-07 | doi:10.48550/arxiv.2612.11173 | score 27*
+  <br>Hiuyu Ting, Zhilong Song, Lixue Cheng
+
+  Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs across experimental and crystal benchmarks, whi...
+
+  `matched: large language model, graph neural network, materials discovery, neural network, benchmark, crystal`
+
+
+- **[Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction](https://doi.org/10.48550/arxiv.2612.10687)**
+  <br>*arXiv | 2026-12-07 | doi:10.48550/arxiv.2612.10687 | score 23*
+  <br>채예림, Sung Eun Jerng, Jung-Hoon Lee, Yang Jeong Park
+
+  According to the Hohenberg-Kohn theorem, the ground-state electron density determines all ground-state properties of materials. Computing this density with Kohn-Sham density functional theory (DFT) scales cubically with system size. Existing machine-learning models trained from scratch on Materials Project PBE densities now reach normalized mean absolute errors (NMAEs) below 0.7%, yet whether such small differences in density error translate into faster or more accurate property calculations has rarely been tested, and each model remains tied to the exchange-correlation functional and pseudopotential of its training data. Here we present SevenNet-Charge, which reuses the frozen representatio...
+
+  `matched: density functional theory, interatomic potential, materials project, dft`
+
+
+- **[Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework](https://doi.org/10.48550/arxiv.2612.11138)**
+  <br>*arXiv | 2026-12-07 | doi:10.48550/arxiv.2612.11138 | score 22*
+  <br>Wendi Cai, Fanyang Mo
+
+  Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models-...
+
+  `matched: x-ray diffraction, deep learning, inorganic, crystal, agentic`
+
+
+- **[Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals](http://arxiv.org/abs/2612.11853v1)**
+  <br>*arXiv | 2026-12-07 | score 20*
+  <br>Chenglong Qin, Xiangyan Luo, Zhixiang Fan, Qunchao Fan
+
+  Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trained on nearly 18,000 surface samples, the model...
+
+  `matched: surrogate model, neural network, inorganic, crystal`
+
+
+- **[Raman-Active Modes and Doping Effects in Boron Nitride Nanotubes](https://doi.org/10.48550/arxiv.2612.10273)**
+  <br>*arXiv | 2026-12-07 | doi:10.48550/arxiv.2612.10273 | score 15*
+  <br>Masoud Ataei, I. Abdolhosseini Sarsari
+
+  We have carried out density functional theory (DFT) and density functional tight-binding (DFTB) calculations to study the Raman-active modes of boron nitride nanotubes (BNNTs). We also predict the interatomic forces using machine-learning interatomic potentials (MLIPs) to determine the force constants and obtain the vibrational modes. We benchmark DFTB and MLIP calculations against DFT for high-symmetry armchair $(n,n)$ and zigzag $(n,0)$ nanotubes to examine the accuracy, flexibility, and constraints of these computationally efficient approaches. We leverage the scalability of the MLIPs to investigate large-diameter chiral $(n,n/2)$ and $(n,n/4)$ BNNTs which are problematic to study with st...
+
+  `matched: density functional theory, interatomic potential, benchmark, dft`
+
+
+- **[Configurational spread and machine-learning potential error in a defective calcium silicate hydrate](https://doi.org/10.48550/arxiv.2612.11308)**
+  <br>*arXiv | 2026-12-07 | doi:10.48550/arxiv.2612.11308 | score 10*
+  <br>Seung Cho, D. ChangMo Yang, Hyun Gyu Park, Seyoon 윤세윤Yoon
+
+  The error of machine-learning interatomic potentials (MLIPs) is rarely compared with the uncertainty from choosing the structure of a disordered material. Every bridging-vacancy configuration of tobermorite 9 Å, a calcium silicate hydrate, is computed with density functional theory (PBE-D3) at two fixed formulas, with hydrogens searched. Hydrogen orientation alone changes the bulk modulus K of one configuration by 7.2 GPa. The spread of K across configurations, 1.8 and 3.3 GPa, is comparable to the error of four MLIPs on the same structures (bias-removed root-mean-square error 0.7--4.2 GPa). The spread about halves in a 236-atom cell for three potentials and shrinks two- to eightfold if vaca...
+
+  `matched: density functional theory, interatomic potential`
+
+
+---
+
+
 ## 2026-12-08
 
 18 new item(s). Top hit: **Equivariant Machine-Learned Interatomic Potential for the Mg 2+ –CO 3 2- –H 2 O System: CCSD(T)-Calibrated Dis** (score 44, Crossref).
