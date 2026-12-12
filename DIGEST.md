@@ -6,6 +6,165 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-12
+
+18 new item(s). Top hit: **Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enha** (score 55, The Journal of Physical Chemistry Letters).
+
+### Journal articles
+
+- **[Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations](https://doi.org/10.1021/acs.jpclett.6c03194)**
+  <br>*The Journal of Physical Chemistry Letters | 2026-12-10 | doi:10.1021/acs.jpclett.6c03194 | score 55*
+  <br>Dhananjay, Nishtha Sharma, Tarak Karmakar
+
+  Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits. Computational studies, predominantly gas-phase density functional theory (DFT) calculations, have been used to study MOF-catalyzed reactions, but typically rely on reduced cluster models of the metal center that neglect confinement effects or treat the framework as rigid during the reaction, limiting realistic modeling of catalysis at finite temperature. Here, we investigate, as a prototypical reaction, CO2 hydrogenation inside Ni-MOF-74 using machine lear...
+
+  `matched: machine learning interatomic potential, density functional theory, metal-organic framework, interatomic potential, machine learning, catalyst`
+
+
+- **[Theoretical analysis of structural phase transitions and dielectric properties of BaTiO 3 using on-the-fly machine learning interatomic potentials](https://doi.org/10.1080/27660400.2026.2762808)**
+  <br>*Science and Technology of Advanced Materials Methods | 2026-12-10 | doi:10.1080/27660400.2026.2762808 | score 37*
+  <br>Daisuke Hirai, Tomosato Kanagawa
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning`
+
+
+- **[Can Universal Machine-Learning Interatomic Potentials Capture Small Polarons? A Geometry-Based Benchmark in Transition-Metal Oxides — Dataset](https://doi.org/10.6084/m9.figshare.33758275)**
+  <br>*Figshare | 2026-12-10 | doi:10.6084/m9.figshare.33758275 | score 24*
+  <br>Vladislav O. Korostelev, Konstantin Klyukin, Pjotrs Žguns
+
+  DFT+U relaxed structures (VASP POSCAR format) and figure data tables supporting the manuscript "Can Universal Machine-Learning Interatomic Potentials Capture Small Polarons? A Geometry-Based Benchmark in Transition-Metal Oxides" (Korostelev, Žguns, Klyukin). This deposit contains the DFT+U geometries used to validate a geometric Z-score descriptor for small polaron localization, and to benchmark four universal machine-learning interatomic potentials (CHGNet, MACE, MatRIS, UMA) across a set of transition-metal oxides including TiO2, Sr2Fe2O5, Sr2Co2O5, V2O5, CeO2, Co3O4, Cr2O3, CrO2, MnO2, NiO, Fe2O3, Fe3O4, FePO4, and LiFePO4. Each material folder contains pristine and H-doped (or Li-doped/O...
+
+  `matched: interatomic potential, benchmark, dataset, dft`
+
+
+- **[kvorum: committee-based active learning for NequIP interatomic potentials](https://doi.org/10.5281/zenodo.25050547)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-10 | doi:10.5281/zenodo.25050547 | score 22*
+  <br>Oleksandr Parfionov, Vladyslav Bilyi, Oleksandr Vasiliev
+
+  kvorum runs committee-based active learning for NequIPinteratomic potentials. A committee (kvorum, "quorum") of models trained on the same data from different seeds runs molecular dynamics and flags the configurations its members disagree on. Those are labelled with a reference method and added to the training set, and the loop repeats until the disagreement falls below the thresholds you set. Features Unattended loop: train, compile, sample, select, label, merge and check convergence, restartable at any phase and controllable while it runs. Sampling: NPT molecular dynamics over a temperature and pressure grid, plus strained sampling for elastic properties, for one or several structures. Sel...
+
+  `matched: interatomic potential, molecular dynamics, active learning`
+
+
+- **[Supporting Information and Rapid Trust-Verification Reporting Card for: Systematic Diagnosis of Failure Modes in Universal Machine-Learning Interatomic Potentials and DFT-Guided Correction Strategies](https://doi.org/10.5281/zenodo.25071418)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-10 | doi:10.5281/zenodo.25071418 | score 21*
+  <br>Sabir Makhlouf
+
+  This repository archives the Supporting Information, verified BibTeX bibliography, and open machine-readable reporting standard accompanying the critical review "Systematic Diagnosis of Failure Modes in Universal Machine-Learning Interatomic Potentials and DFT-Guided Correction Strategies" (Makhlouf, 2026). Included files:1. supporting_info_search_audit.md (and .csv) — Complete reproducible literature search audit across OpenAlex and Crossref REST APIs (seven query pillars), PRISMA screening ledger (168 records identified, 14 duplicates removed, 154 screened, 56 excluded, 98 Crossref-verified peer-reviewed studies included, and 18/18 dedicated 2025–2026 uMLIP benchmarks verified via 100% dir...
+
+  `matched: interatomic potential, benchmark, dft`
+
+
+- **[Magnetic-Moment-Conditioned Machine Learning Potentials for Electronic-State-Dependent Surfaces in Catalytic Systems](https://doi.org/10.1021/acs.jctc.6c01679)**
+  <br>*Journal of Chemical Theory and Computation | 2026-12-10 | doi:10.1021/acs.jctc.6c01679 | score 21*
+  <br>Zhihong Wu, Jincheng Liu
+
+  Geometry-only machine learning potentials do not provide an explicit label for distinguishing multiple self-consistent electronic solutions associated with identical or closely related atomic structures. This limitation is particularly relevant for magnetic catalytic and reducible oxide systems, where different spin-polarized or localized-electron states may exhibit distinct energies, forces, and local magnetic moments. Here, we introduce MagPES-MACE, an E(3)-equivariant interatomic potential in which atomic magnetic initialization is incorporated as a continuous conditioning variable through feature-wise linear modulation. The model jointly predicts total energy, atomic forces, and converge...
+
+  `matched: interatomic potential, machine learning, equivariant, magnet`
+
+
+- **[Target-oriented generative inverse design of thermoelectric generators](https://www.cell.com/joule/fulltext/S2542-4351(26)00441-1?rss=yes)**
+  <br>*Joule | 2026-12-11 | doi:10.1016/j.joule.2026.102757 | score 20*
+
+  Introducing TEGGen, an AI-guided approach that generates multiple thermoelectric generator designs to meet desired voltage, power, and efficiency. By accounting for operating conditions and using latent-space optimization, TEGGen identifies diverse, feasible configurations. Two fabricated modules demonstrate nearly 2-fold enhancement of output power, highlighting a route toward application-matched waste-heat harvesting.
+
+  `matched: thermoelectric, inverse design`
+
+
+- **[Comparative evaluation of machine learning and neural network models for photocatalytic hydrogen prediction using static experimental descriptors](https://doi.org/10.1002/jctb.70328)**
+  <br>*Journal of Chemical Technology &amp; Biotechnology | 2026-12-12 | doi:10.1002/jctb.70328 | score 18*
+  <br>Bakır, Orak, Bakır
+
+  Abstract BACKGROUND Accurate prediction of photocatalytic hydrogen production may support experimental screening and the prioritization of candidate operating conditions. This study evaluated whether complex deep‐learning architectures provide a practical advantage over conventional machine‐learning methods when only a limited number of static experimental descriptors are available. A previously published experimental dataset containing 1370 observations was used, with solution pH, catalyst amount, and hydrogen peroxide concentration as predictors of hydrogen yield. Six neural architectures—MLP, CNN, GRU, LSTM, CNN–GRU, and CNN–LSTM—were compared with random forest, support vector regression...
+
+  `matched: machine learning, neural network, catalyst, dataset`
+
+
+- **[The new alchemists: AI-driven discovery of functional molecules and catalytic materials](https://doi.org/10.1007/s40828-026-00233-x)**
+  <br>*ChemTexts | 2026-12-10 | doi:10.1007/s40828-026-00233-x | score 17*
+  <br>Tamás Kégl, Tímea R. Kégl
+
+  `matched: alchemi`
+
+
+- **[Machine learning–driven design of polymer nanocomposites: A narrative review of predictive modelling of interfacial properties, mechanical performance and thermal stability](https://doi.org/10.1016/j.nxnano.2026.100990)**
+  <br>*Next Nanotechnology | 2026-12-12 | doi:10.1016/j.nxnano.2026.100990 | score 11*
+  <br>Ekengwu, Okafor, Okafor
+
+  `matched: machine learning, polymer`
+
+
+- **[Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model](https://www.nature.com/articles/s43588-026-01087-6)**
+  <br>*Nature Computational Science | 2026-12-11 | doi:10.1038/s43588-026-01087-6 | score 11*
+
+  `matched: diffusion model`
+
+
+- **[Dynamic metal–ligand coordination in solution: a ligand-exchange relay mechanism for gold(i) sulfido complex transformation](https://doi.org/10.1039/d6sc06455h)**
+  <br>*Chemical Science | 2026-12-09 | doi:10.1039/d6sc06455h | score 10*
+  <br>Yining Zhang, Guoao Li, Manyi Yang, 李树华
+
+  Understanding dynamic metal-ligand interactions in polynuclear metal complexes is essential to control their structures and reactivities, yet the underlying mechanisms remain elusive because key intermediates are short-lived and often spectroscopically silent. Here we combine ab initio-accurate machine-learning interatomic potentials (MLPs) with on-the-fly probability enhanced sampling (OPES) in molecular dynamics (MD) simulations to resolve such solution-phase transformations. Using the interconversion of phosphine-ligated gold(i) sulfido complexes, [Au10S4(L)4]2+ ⇌ 2 [Au5S2(L)2]+ (L = LPh or LTh), as a prototypical system, we uncover a ligand-exchange relay mechanism mediated by (µ4-S)-Au-...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[Cartesian tensor equivariant machine-learning force field for spin-dependent atomistic simulations](https://doi.org/10.1360/css-20260002)**
+  <br>*Computational and Simulation Science | 2026-12-12 | doi:10.1360/css-20260002 | score 9*
+  <br>Wang, Zhu, Zhang, Guo et al.
+
+  `matched: equivariant`
+
+
+- **[A continual learning surrogate model based on Neural ODEs for 3D reservoir flow prediction](https://doi.org/10.1016/j.aei.2026.105593)**
+  <br>*Advanced Engineering Informatics | 2026-12-12 | doi:10.1016/j.aei.2026.105593 | score 7*
+  <br>Wang, Li, Shu
+
+  `matched: surrogate model`
+
+
+- **[Generative-predictive models enable the discovery of topological materials](https://doi.org/10.1038/s41524-026-02407-0)**
+  <br>*npj Computational Materials | 2026-12-10 | doi:10.1038/s41524-026-02407-0 | score 7*
+  <br>Luis Brocai, Thomas D. Kühne, Andreas Knüpfer, Hossein Mirhosseini
+
+  We present a unified generative-predictive framework for the discovery of topological materials, in which the same pretrained generative representation is reused for both topology-conditioned sampling and transfer-learned predictive filtering. We show that representations learned during large-scale structural pretraining encode chemically and structurally meaningful features correlated with topological character and can be directly repurposed for downstream prediction tasks. We implement this strategy by combining classifier-free guided generation with transfer-learned predictors derived from the same latent representation. By fine-tuning a diffusion model on topological classifications obta...
+
+  `matched: diffusion model`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials](https://doi.org/10.48550/arxiv.2612.14588)**
+  <br>*arXiv | 2026-12-09 | doi:10.48550/arxiv.2612.14588 | score 49*
+  <br>Abhishek Ojha, Hafijullah Rajaullah Khan, Shubham Sharma, Michael Wolloch
+
+  Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential softening. Finite-temperature configurations reduce this softening and are obtained either by rattling the atoms at random or by selecting snapshots from millions of molecular dynamics (MD) steps. In this work, we show that MD sampling can be replaced by a single configuration per material, which we generate with the one-shot frozen-phonon method. The atoms of each material are displaced along all pho...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, molecular dynamics, machine learning, phonon`
+
+
+- **[How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten](https://doi.org/10.48550/arxiv.2612.15024)**
+  <br>*arXiv | 2026-12-09 | doi:10.48550/arxiv.2612.15024 | score 16*
+  <br>Suchandrima Das
+
+  Molecular dynamics (MD) simulations are the main source of obstacle strengths for crystal plasticity and dislocation dynamics models of irradiated tungsten, yet published critical stresses for nominally similar obstacles differ by factors of four or more. We ask how much of a reported MD obstacle strength reflects the obstacle and how much the simulation. We compiled 869 critical resolved shear stresses from 23 MD studies of W with their full simulation setups, and added controlled simulations of 2 and 3 nm voids with three interatomic potentials and two strain rates. As reported, void and bubble strengths show no relation to size ($R^2$ = 0.05); Bacon-Kocks-Scattergood normalisation by the...
+
+  `matched: interatomic potential, molecular dynamics, crystal`
+
+
+- **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)**
+  <br>*arXiv | 2026-12-10 | score 8*
+  <br>Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas, Franco Pellegrini et al.
+
+  All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid predict...
+
+  `matched: machine learning, equivariant`
+
+
+---
+
+
 ## 2026-12-11
 
 29 new item(s). Top hit: **MatterGen2: Inverse design of inorganic materials with up to 100 atoms** (score 49, arXiv).
