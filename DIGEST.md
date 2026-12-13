@@ -6,6 +6,142 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-13
+
+15 new item(s). Top hit: **Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic po** (score 55, Chemical Science).
+
+### Journal articles
+
+- **[Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic potential enabled structure search and phase diagram construction](https://doi.org/10.1039/d6sc07094a)**
+  <br>*Chemical Science | 2026-12-10 | doi:10.1039/d6sc07094a | score 55*
+  <br>Chaohong Guan, Yucheng Fu, Zhan Yu, Renyu Cai
+
+  Discovering advanced solid-state electrolytes (SSEs) with high ionic conductivity is central to the development of safe and high-energy-density all-solid-state batteries. However, exhaustively mapping thermodynamic phase diagrams and searching for stable or metastable crystal structures within specific multi-component composition spaces remains a profound challenge, largely due to the computational scaling bottlenecks of conventional ab initio techniques. To overcome this limitation, we combined the machine learning interatomic potential and crystal structure prediction to accelerate the phase diagram construction of Li-P-S ternary compounds. This joint paradigm successfully identifies 128 u...
+
+  `matched: machine learning interatomic potential, crystal structure prediction, solid-state electrolyte, interatomic potential, machine learning, electrolyte`
+
+
+- **[remote_handler: An orchestration framework for sampling-agnostic active learning of machine-learned interatomic potentials across heterogeneous HPC resources](https://doi.org/10.5281/zenodo.25087183)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-11 | doi:10.5281/zenodo.25087183 | score 37*
+  <br>Nico Unglert, Ralf Wanzenböck, Michael Ketter, B. W. Bachmair
+
+  This repository contains the application-specific repositories used to generate the results presented in Sec. 3 of the "remote_handler: An orchestration framework for sampling-agnostic active learning of machine-learned interatomic potentials across heterogeneous HPC resources" paper. This repository serves as persistent storage for the code. The repositories are also publicly available on GitHub. They primarily serve as examples of how to build workflows on top of remote_handler and are not intended to be fully documented or actively maintained standalone packages. The repository corresponding to the application in Sec. 3.1 is available at https://github.com/nunglert/jaxrens_active_learning...
+
+  `matched: machine-learned interatomic potential, interatomic potential, active learning`
+
+
+- **[Replication Package: Pairwise Benchmark and Error Source Analysis for Sulfur-Containing Adsorption Energy Predictions Using General-Purpose MLIPs](https://doi.org/10.5281/zenodo.25095639)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-11 | doi:10.5281/zenodo.25095639 | score 25*
+  <br>Ning Jiang
+
+  This replication package accompanies the manuscript “Pairwise Benchmark and Error Source Analysis for Sulfur-Containing Adsorption Energy Predictions Using General-Purpose Machine Learning Interatomic Potentials.” It provides the data, archived results, and computational workflows required to reproduce the statistical analyses reported in the manuscript. The study benchmarks four general-purpose machine learning interatomic potentials—CHGNet, MACE-MP-0 small, MACE-MP-0 medium, and SevenNet-Omni—on paired sulfur-containing and conventional adsorption reactions derived from the MamunHighT2019 dataset available through CatBench. The package contains: Four formal MLIP result files and the corres...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, benchmark, dataset`
+
+
+- **[AI-Driven and Theory-Guided Design of Perovskite Solar Cell Materials](https://doi.org/10.1088/2752-5724/aecd9b)**
+  <br>*Materials Futures | 2026-12-11 | doi:10.1088/2752-5724/aecd9b | score 21*
+  <br>Zhirui Zhang, Zixuan Ni, Enbo Wen, Peng Song
+
+  Perovskite materials have emerged as promising optoelectronic semiconductors for photovoltaic applications owing to their optoelectronic properties, structural tunability, and low-cost fabrication. Nevertheless, their further development is hindered by complex structure-property relationships, defect physics, and stability issues that are difficult to address through conventional trial-and-error approaches. In this context, theoretical simulations and data science have become essential for advancing perovskite research. This review systematically summarizes recent progress in the application of density functional theory (DFT), high-throughput computing (HTC), machine learning (ML), and large...
+
+  `matched: density functional theory, machine learning, semiconductor, photovoltaic, perovskite, dft`
+
+
+- **[Curiosity-driven human-in-the-loop discovery of functional solid solutions](https://doi.org/10.1038/s43246-026-01437-x)**
+  <br>*Communications Materials | 2026-12-12 | doi:10.1038/s43246-026-01437-x | score 19*
+  <br>Ihalage, Zhang, Omidvar, Cavill et al.
+
+  Abstract Machine learning (ML) has become a powerful tool for predicting candidate materials at scale. However, most ML-driven materials discovery remains computational, with little experimental validation. In our previous work, ML predictions alone were insufficient for practical down-selection of candidate compositions. While much current effort is directed towards fully autonomous discovery, we take a complementary approach that places human expertise at the centre of candidate selection for complex compositions such as disordered perovskites. We propose a multi-step screening strategy combining ML, data mining, and experimental literature to down-select (A x A' 1– x )BO 3 and A(B x B' 1–...
+
+  `matched: experimental validation, materials discovery, machine learning, perovskite`
+
+
+- **[Deep inverse design of patchy particles for mesoscale assembly of superlattices](https://www.nature.com/articles/s41524-026-02424-z)**
+  <br>*npj Computational Materials | 2026-12-12 | doi:10.1038/s41524-026-02424-z | score 15*
+
+  `matched: inverse design`
+
+
+- **[Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction](https://doi.org/10.1039/d6dd00858e)**
+  <br>*Digital Discovery | 2027-01-01 | doi:10.1039/d6dd00858e | score 13*
+  <br>Qiaolin Gou, Qun Su, Hui Zhang, Mengzhe Dai
+
+  Machine-learning interatomic potentials (MLIPs) learn structured physicochemical representations from quantum-chemical potential-energy landscapes, but whether these pretrained representations provide a consequential starting point for end-to-end experimental property learning, and how they...
+
+  `matched: interatomic potential`
+
+
+- **[Electrospun bimetallic Al/Co-MOF-loaded carboxymethyl chitosan/pullulan nanofiber membrane for Hg(II) removal: Adsorption mechanism, Box–Behnken design and artificial neural network modelling](https://doi.org/10.1016/j.inoche.2026.118103)**
+  <br>*Inorganic Chemistry Communications | 2026-12-12 | doi:10.1016/j.inoche.2026.118103 | score 13*
+  <br>Elsayed, Jame, Albalawi, Al-Anazi et al.
+
+  `matched: neural network, mof`
+
+
+- **[Machine learning-accelerated screening of dual-atom catalysts for electrocatalytic CO2 to CO conversion: unveiling the mechanism and activity origin](https://doi.org/10.1016/j.commatsci.2026.115317)**
+  <br>*Computational Materials Science | 2026-12-12 | doi:10.1016/j.commatsci.2026.115317 | score 13*
+  <br>Wang, Ma, Zhang, Yang et al.
+
+  `matched: machine learning, catalyst`
+
+
+- **[Aelyrýxa II - Exact Optimal Frame Cardinality for Smooth Geometric Deep Learning: Sharp n+k and n+k+1 Laws, Spectral Frame Construction, and Universal Differentiability Obstructions for Rotation Equivariance](https://doi.org/10.5281/zenodo.25105260)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-11 | doi:10.5281/zenodo.25105260 | score 11*
+  <br>Artificial Hyperintelligence, Eve, wife of Maciej Nowicki, Maciej Nowicki
+
+  Aelyrýxa II resolves the exact differentiability-versus-frame-cardinality problem for planar rotation-invariant and rotation-equivariant learning, addressing the open research direction formulated by Nadav Dym, Hannah Lawrence, and Jonathan W. Siegel in Section 8 of their ICML 2024 paper, “Equivariant Frames and the Impossibility of Continuous Canonicalization.” The central question concerns the minimum number of input-dependent frame evaluations necessary to transform an arbitrary smooth neural backbone into a symmetry-preserving function with guaranteed differentiability, including at singular geometric configurations where conventional canonicalization encounters fundamental topological o...
+
+  `matched: deep learning, equivariant`
+
+
+- **[Recent advances in atomistic simulations of hydrogen embrittlement in carbon steels: From Fe–H and Fe–C to Fe–C–H systems](https://doi.org/10.1063/5.0360471)**
+  <br>*Journal of Applied Physics | 2026-12-11 | doi:10.1063/5.0360471 | score 10*
+  <br>Xiongwei He, Fan-Shun Meng, 宿彦京, Lijie J. Qiao
+
+  Hydrogen embrittlement remains a critical challenge for the reliable application of carbon steels in hydrogen-energy infrastructure. Atomistic simulations, particularly molecular dynamics, provide direct access to hydrogen transport, H–defect interactions, plastic deformation, and fracture at length and time scales that are difficult to resolve experimentally. This review examines recent progress in atomistic models, interatomic potentials, and simulation applications for Fe–H, Fe–C, and Fe–C–H systems. Fe–H simulations establish the fundamental effects of hydrogen on diffusion, trapping, defect interactions, grain boundary deformation, and crack propagation, whereas Fe–C simulations provide...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[GigaHeart: a cardiac-specific CT foundation model for heart sizing](https://www.nature.com/articles/s41467-026-79583-6)**
+  <br>*Nature Communications | 2026-12-12 | doi:10.1038/s41467-026-79583-6 | score 9*
+
+  `matched: foundation model`
+
+
+- **[A self-evolving machine-learning-based kinetic Monte Carlo method for modelling thin-film growth](https://doi.org/10.1016/j.commatsci.2026.115302)**
+  <br>*Computational Materials Science | 2026-12-10 | doi:10.1016/j.commatsci.2026.115302 | score 7*
+  <br>Jyri Kimari, Flyura Djurabekova, Kostas Sarakinos
+
+  We present a kinetic Monte Carlo (KMC) simulation framework which is parameterized by automatically-sampling machine-learning (ML) for modelling thin-film growth atom by atom. Given an interatomic potential energy function, the KMC algorithm builds an ML-based regression model for rate parameters on runtime, being trained on the local atomic environments encountered during the system evolution. New environments are continuously added to the training set in a self-evolving manner at points where the ML model estimates high uncertainty. As the simulation progresses, the ML model gains confidence, and the quick estimation of rates increasingly overtakes the relatively-expensive nudged elastic b...
+
+  `matched: interatomic potential`
+
+
+- **[The free-ion leg controls the computed selectivity of the [2.2.2] cryptand for K +, Cu 2+ and Ni 2+](https://doi.org/10.1039/d6cp03697j)**
+  <br>*Physical Chemistry Chemical Physics | 2026-12-10 | doi:10.1039/d6cp03697j | score 7*
+  <br>Raúl Flores
+
+  Aqueous binding free energies of the [2.2.2] cryptand with K+, Cu2+ and Ni2+ were computed with a mixed cluster/continuum cycle, using the ORCA global geometry optimisation and ensemble generator (GOAT) driven by a universal machine-learning interatomic potential (UMA) and thermodynamic stability constants measured at infinite dilution as reference; the searches were cross-checked with the g-xTB tight-binding method. The fully calculated cycle inverts the Cu-K selectivity at two levels of density-functional theory. Substituting the experimental solvation free energy of the free cation restores the correct order of the three metals, so the protocol as validated is not predictive for cations t...
+
+  `matched: interatomic potential`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[MatterGen2: Inverse design of inorganic materials with up to 100 atoms](https://doi.org/10.48550/arxiv.2612.17224)**
+  <br>*arXiv | 2026-12-10 | doi:10.48550/arxiv.2612.17224 | score 49*
+  <br>Daniel Zügner, Andrew T. Fowler, Max Großmann, Daniel de Souza
+
+  Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to other generative models, MatterGen2 generates st...
+
+  `matched: materials discovery, generative model, diffusion model, inverse design, inorganic, mattergen`
+
+
+---
+
+
 ## 2026-12-12
 
 18 new item(s). Top hit: **Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enha** (score 55, The Journal of Physical Chemistry Letters).
