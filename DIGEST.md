@@ -6,6 +6,51 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-14
+
+4 new item(s). Top hit: **A Review of Machine Learning for Solid-Adsorbent-Based CO2 Capture: From Material Discovery to Process Deploym** (score 13, Energy & Fuels).
+
+### Journal articles
+
+- **[A Review of Machine Learning for Solid-Adsorbent-Based CO2 Capture: From Material Discovery to Process Deployment](https://doi.org/10.1021/acs.energyfuels.6c04998)**
+  <br>*Energy & Fuels | 2026-12-14 | doi:10.1021/acs.energyfuels.6c04998 | score 13*
+  <br>Richa Vinayak, Shreenath Krishnamurthy, Hyungwoong Ahn, Jyoti Shanker Pandey
+
+  Solid adsorbents, including metal−organic frameworks (MOFs), zeolites, porous carbons, and amine-functionalized materials, are leading candidates for post-combustion CO2 capture and for direct air capture, but their development is slowed by two linked bottlenecks: the size of the candidate material space and the cost of evaluating each material inside a working separation process. Machine learning has become a practical way to address both. This review is organized around the pipeline that a real capture technology must traverse, from material discovery through property and dynamics prediction to process design and, increasingly, autonomous experimentation. We first summarize the supervised,...
+
+  `matched: machine learning, zeolite, mof`
+
+
+- **[A load forecasting method for multiple buildings based on time-series foundation model](https://doi.org/10.1007/s12273-026-1515-z)**
+  <br>*Building Simulation | 2026-12-14 | doi:10.1007/s12273-026-1515-z | score 9*
+  <br>Su, Zhang, Xu, Dong et al.
+
+  `matched: foundation model`
+
+
+- **[Developing ESP Materials for First-Year Non-English Major Students: A Case Study](https://doi.org/10.53348/nea13sa21)**
+  <br>*Journal of Northern Europe Academy for Studies and Research | 2026-12-13 | doi:10.53348/nea13sa21 | score 6*
+  <br>Mohammed
+
+  This study critically examines the development of language learning materials designed for non-English majors. The term “non-English majors” will be used throughout this study to refer to students of medicine, Engineering, business and science who attend the English class as a university requirement during the first year, previously referred as preparatory-year students. The study is descriptive in nature and based on a reflection of personal experience along with a theoretical perspective of material development as suggested by ESP and EAP experts. The researcher’s experience working with non-English majors for many years in as a language instructor has driven him to undertake this research...
+
+  `matched: materials design`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[ASTRID: An Atlas-Guided Brain Foundation Model with Shared-Token Representation and Intermodal Disentanglement](https://doi.org/10.64898/2026.12.10.26370188)**
+  <br>*Crossref | 2026-12-14 | doi:10.64898/2026.12.10.26370188 | score 12*
+  <br>Rieu, Choi, Lee, Seo et al.
+
+  Brain magnetic resonance imaging (MRI) is acquired routinely in older adults, and much of its clinical value lies in the size, shape and signal of specific anatomical structures. Most brain MRI foundation models, however, follow natural-image practice and summarize a scan without explicit reference to its anatomy. Here we present ASTRID, a 39-million-parameter network that reads the T1-weighted and fluid-attenuated inversion recovery images of a visit in a common template space. It is trained to reconstruct hidden image regions, translate between contrasts and reproduce automated segmentations of 48 brain regions and white matter hyperintensities (WMH). Each scan becomes a regional anatomy-i...
+
+  `matched: foundation model, magnet`
+
+
+---
+
+
 ## 2026-12-13
 
 15 new item(s). Top hit: **Unlocking a ternary sulfide superionic conductor with liquid-like dynamics via machine learning interatomic po** (score 55, Chemical Science).
