@@ -8,6 +8,200 @@ Newest entries appear directly below this line.
 
 ## 2026-12-16
 
+21 new item(s). Top hit: **CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous ** (score 54, arXiv).
+
+### Journal articles
+
+- **[Soft and chiral phonons in the chiral phase of K 3 NiO 2](https://doi.org/10.1103/mbnk-ywkw)**
+  <br>*Physical review. B./Physical review. B | 2026-12-15 | doi:10.1103/mbnk-ywkw | score 31*
+  <br>Hong Dang Nguyen, Fedir Borodavka, Miroslav Lebeda, Nazar Zaremba
+
+  Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochran’s law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in individual phonon branches within the Brillouin zone. At...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, crystal, phonon, dft`
+
+
+- **[Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.115314)**
+  <br>*Computational Materials Science | 2026-12-15 | doi:10.1016/j.commatsci.2026.115314 | score 28*
+  <br>Houssem Rezgui, Catalina Coll Benejam, Clivia Marfa Sotomayor Torres, Miguel Pruneda
+
+  Understanding phonon-mediated heat transport in structurally complex materials remains a central challenge for next-generation electronic and nanomechanical devices, where grain boundaries and interfacial disorder strongly limit thermal dissipation. Although classical interatomic potentials enable large-scale simulations, their limited transferability can lead to inaccuracies in vibrational properties and interfacial phonon scattering. In this work, we develop a machine learning-based framework for modeling thermal transport in bulk and nanocrystalline silicon by combining Gaussian approximation potential and multi-atomic cluster expansion models with lattice-dynamical calculations and molec...
+
+  `matched: interatomic potential, machine learning, crystal, phonon`
+
+
+- **[ML property atlas of 21,966 superconductor-database materials (71 models, 8.3 M values, no DFT), production and analysis code, and 40 DFT-ready superconductor candidate predictions](https://doi.org/10.5281/zenodo.25223858)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-15 | doi:10.5281/zenodo.25223858 | score 26*
+  <br>Idrys Uryby
+
+  Dataset and software deposit (not a paper). Every value produced by applying 71 machine-learning models (39 universal interatomic potentials, 32 direct property heads) and Magpie/matminer descriptors to the 3DSC superconductor database: 21,966 materials (5,773 with crystal structure), 277 properties, 8,319,408 values, no DFT. Provided as four CSV tables (superconductors and controls, with structure and composition-only) and as the original Parquet atlas with SHA-256 checksums. Also included: the production (measurement) code, the analysis code with its preregistration and tests, the predictions (79 stable designed compounds evaluated with MACE-MP-0 and ORB-v3, of which 40 tier-A candidates a...
+
+  `matched: interatomic potential, superconductor, dataset, crystal, dft`
+
+
+- **[Making molecular simulation predictive for water treatment: from idealized models to materials that work in real waters](https://doi.org/10.3389/fceng.2026.2028400)**
+  <br>*Frontiers in Chemical Engineering | 2026-12-15 | doi:10.3389/fceng.2026.2028400 | score 19*
+  <br>Dhara J. Trivedi, Mario Wriedt
+
+  Molecular simulation and computational screening can now evaluate far more adsorbent and catalyst candidates than experiments can, and universal machine-learned interatomic potentials are lowering the cost of near-quantum accuracy. Yet a highly ranked computational candidate does not always predict performance in real water. Existing workflows often connect computation and experiment unidirectionally, using experimental observations to rationalize performance retrospectively or testing predictions against targeted outcomes without systematically incorporating results into subsequent predictions. This Perspective examines the limitations of this approach under complex, non-ideal water treatme...
+
+  `matched: machine-learned interatomic potential, interatomic potential, catalyst`
+
+
+- **[Cation Arrangement Tunes the Band Gap within a Narrow Energy Window in α -LiFeO2](https://doi.org/10.1021/acsaem.6c02757)**
+  <br>*ACS Applied Energy Materials | 2026-12-15 | doi:10.1021/acsaem.6c02757 | score 18*
+  <br>João Fonseca, Alejandro Molina‐Sánchez, Juan F. Sánchez‐Royo, M. C. Asensio
+
+  Cation disorder can tune electronic properties at fixed composition, but its structural mechanisms and energetic costs remain poorly understood. We investigate α-LiFeO2, an earth-abundant lithium-ion electrode material whose reported band gaps vary with synthesis temperature. We screen 452 Li/Fe configurations not related by symmetry with machine-learning interatomic potentials, UMA (Universal Models for Atoms) and ORB, and with Ewald electrostatics. We examine 51 selected configurations and a special quasirandom structure with DFT+U in ferromagnetic (FM) and antiferromagnetic (AFM) order. Within this subset, UMA and ORB recover 30 and 29 of the 30 lowest-energy FM configurations, compared w...
+
+  `matched: interatomic potential, band gap, magnet, dft`
+
+
+- **[Synthesis-constrained molecular design with direct optimization of reaction conditions](https://doi.org/10.1039/d6dd00391e)**
+  <br>*Digital Discovery | 2027-01-01 | doi:10.1039/d6dd00391e | score 17*
+  <br>Victor Sabanza Gil, Matéo Tatzber, Jeff Guo, Jeremy S. Luterbacher
+
+  Generative molecular design promises to accelerate drug and materials discovery through the proposal of optimized candidates for given molecular properties. However, current models still struggle to incorporate key synthetic constraints like reaction conditions in their designs, which may introduce friction during experimental validation. In this work, we show it is possible to directly optimize reaction conditions as part of the molecular optimization process. We utilize a reaction condition prediction model to annotate the retrosynthetic pathways of generated molecules. The generative model is then rewarded based on the alignment of these predicted conditions with user-defined constraints....
+
+  `matched: experimental validation, materials discovery, generative model`
+
+
+- **[Unlocking battery futures with chemistry-aware foundation models](https://www.nature.com/articles/s43588-026-01101-x)**
+  <br>*Nature Computational Science | 2026-12-16 | doi:10.1038/s43588-026-01101-x | score 17*
+
+  `matched: foundation model, battery`
+
+
+- **[Physics-Guided Inverse Design of Programmable Voronoi Metamaterials Enabled by Shape Memory Polymers](https://doi.org/10.1021/acsami.6c19421.s001)**
+  <br>*Crossref | 2026-12-16 | doi:10.1021/acsami.6c19421.s001 | score 17*
+
+  `matched: inverse design, polymer`
+
+
+- **[Code and data for "Quantifying the Limitations of Force RMSE in Machine-Learned Liquid Water"](https://doi.org/10.5281/zenodo.25227326)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-15 | doi:10.5281/zenodo.25227326 | score 14*
+  <br>Souichi Oka, Ichigo Endo, Yoshiyasu Takefuji
+
+  This archive contains the code and data for the paper "Quantifying the Limitations of Force RMSE in Machine-Learned Liquid Water", submitted to Applied Sciences (MDPI). It is openly available for peer review. The study measures how force errors of machine-learning interatomic potentials (MLIPs) change the first peak of the oxygen–oxygen radial distribution function of liquid water, by molecular dynamics with perturbations added to a reference MLIP and by first-order thermodynamic perturbation theory. It uses the dataset and the CACE-LR models of Đào et al. (https://doi.org/10.5281/zenodo.17509496 and https://github.com/namdao2404/water-benchmark), which are not redistributed here. The archiv...
+
+  `matched: interatomic potential, molecular dynamics, benchmark, dataset`
+
+
+- **[Evaluating the Impacts of Generative AI as a Catalyst or Barrier in Growth of Digital Literacy and Self-Directed Learning in Pakistan’s Adult Education Sector](https://doi.org/10.83925/jcsie.3)**
+  <br>*Journal of Comparative Studies and International Education (JCSIE) | 2026-12-16 | doi:10.83925/jcsie.3 | score 13*
+  <br>Yameen, Imtiaz
+
+  This study examines the dual role of generative AI (GenAI) as both a catalyst and a barrier to digital literacy and self-directed learning in Pakistan’s adult education sector. Using a qualitative theoretical approach, the study critically evaluates literature, policy documents, and online sources through the lens of critical media theory. The analysis focuses on three integrated issues: adult learners’ increasing reliance on GenAI for self-directed learning, barriers to developing digital and AI literacy, and the potential of GenAI to address socioeconomic, regional, and linguistic disparities in adult education. The analysis highlights that GenAI can support learner autonomy, personalize l...
+
+  `matched: generative ai, catalyst`
+
+
+- **[Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer TiSe2](https://doi.org/10.1021/acs.nanolett.6c05073)**
+  <br>*Nano Letters | 2026-12-15 | doi:10.1021/acs.nanolett.6c05073 | score 13*
+  <br>Luka Benić, Dino Novko, Ivor Lončarić
+
+  The exact microscopic origin, symmetry, and thermal melting mechanism of the charge density wave (CDW) phase in TiSe2 remain intensely debated, particularly regarding chiral structural order and multistep phase transitions. Using large-scale molecular dynamics driven by an accurate machine-learning interatomic potential, we resolve the finite-temperature structural dynamics of monolayer TiSe2. We demonstrate that CDW melting deviates from conventional mean-field second-order behavior, undergoing a two-step process characterized by an extended fluctuation region (200-250 K) with proliferating domain walls, phase decoherence, component-selective melting, and an overdamped soft optical phonon....
+
+  `matched: interatomic potential, molecular dynamics, phonon`
+
+
+- **[Prediction of coronary revascularisation from exercise stress test ECGs using a fine-tuned foundation deep learning model](https://doi.org/10.1093/ehjdh/ztag188.116)**
+  <br>*European Heart Journal - Digital Health | 2026-12-16 | doi:10.1093/ehjdh/ztag188.116 | score 11*
+  <br>Paquaij, Ahmetagic, Nijkamp, Dickinson et al.
+
+  Abstract Abstract The exercise stress test (EST) is a widely used non-invasive tool for detecting ischaemia and exercise-induced arrhythmias. However, conventional electrocardiogram (ECG) interpretation during EST shows limited diagnostic accuracy, with a reported sensitivity of 58% and specificity of 62% for obstructive coronary artery disease (CAD) (Knuuti et al., 2019). This has led to decline of EST application in clinical practice. Deep learning applied to exercise ECG waveforms may improve diagnostic accuracy beyond conventional visual interpretation. Purpose We investigate whether a fine-tuned ECG foundation model can predict coronary revascularisation using 12 lead ECGs obtained duri...
+
+  `matched: foundation model, deep learning`
+
+
+- **[Replacing the people who promised to replace clinicians: autonomous AI-agents for cardiac MRI segmentation](https://doi.org/10.1093/ehjdh/ztag188.196)**
+  <br>*European Heart Journal - Digital Health | 2026-12-16 | doi:10.1093/ehjdh/ztag188.196 | score 10*
+  <br>Seyfarth, Engelhardt, Dar
+
+  Abstract Background In 2016, Geoffrey Hinton, Nobel laureate, argued that training new radiologists should stop because deep learning would soon outperform them in image interpretation. Radiologists were not replaced; the nearer question is whether large language model (LLM) coding agents can replace AI specialists who build medical imaging pipelines. Purpose To test whether state-of-the-art LLM coding agents, given the same prompt, could autonomously build, train, cross-validate, and benchmark a deployable short axis cardiac magnetic resonance (CMR) segmentation pipeline. Methods Two independent LLM coding agents, Agent A and Agent B, were deployed on 300 training subjects and 60 held-out t...
+
+  `matched: large language model, deep learning, benchmark, magnet`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis](https://doi.org/10.48550/arxiv.2612.21401)**
+  <br>*arXiv | 2026-12-14 | doi:10.48550/arxiv.2612.21401 | score 54*
+  <br>Taishiro Wakamiya, Atsushi Ishikawa
+
+  We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement periodic systems in an atomic orbital basis. We pretrained CatHamIP on energies, forces, and stresses from a large-scale density-functional theory (DFT) dataset and on spin-independent Hamiltonian matrices distilled from a general-purpose machine-learning Hamiltonian model, and fine-tuned it on spin-polarized DFT data, mainly for metal surfaces and adsorbates. On surface test structures, CatHamIP predicted adsorption energies, band energies, and d-band centers with accuracy close to that of two stan...
+
+  `matched: machine learning interatomic potential, interatomic potential, graph neural network, machine learning, neural network, equivariant`
+
+
+- **[DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials](https://doi.org/10.26434/chemrxiv.15014096/v1)**
+  <br>*Crossref | 2026-12-16 | doi:10.26434/chemrxiv.15014096/v1 | score 38*
+  <br>Seo
+
+  Large-scale molecular dynamics (MD) simulations require efficient parallel force evaluation, but their scalability is often limited by inter-GPU communication and synchronization. Machine-learning interatomic potentials (MLIPs) introduce additional challenges arising from model-specific software dependencies, redundant computations across domain boundaries, and increasing memory requirements. To address these challenges, we developed DeepScaleMD, a parallel MD engine that integrates classical force fields and MLIPs within a common simulation framework. DeepScaleMD separates simulation control and distributed particle management from force evaluation, enabling hardware-optimized CPU and CUDA...
+
+  `matched: machine-learned interatomic potential, interatomic potential, molecular dynamics`
+
+
+- **[CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://doi.org/10.48550/arxiv.2612.22296)**
+  <br>*arXiv | 2026-12-14 | doi:10.48550/arxiv.2612.22296 | score 30*
+  <br>Ke-Xin Pang, Ze-Feng Gao, Zhong-Yi Lu, Yan Gao
+
+  Crystal generative models hold the potential to expand materials space, yet their overall capacity to translate plausible sampling into effective materials discovery remains unclear. Here we introduce CrystalGenBench, integrating yield, efficiency, predicted synthesizability, innovation and diversity (YESID) under unified energetic, harmonic-phonon and structural-matching protocols. Twelve representative models spanning major generative paradigms are trained from scratch on 1.16 million Crystoria structures screened for thermodynamic and dynamical viability and evaluated alongside a conventional substitution-relaxation method. Physical and structural evaluation reveals fivefold differences i...
+
+  `matched: materials discovery, generative model, benchmark, crystal, phonon`
+
+
+- **[Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$](https://doi.org/10.48550/arxiv.2612.21778)**
+  <br>*arXiv | 2026-12-14 | doi:10.48550/arxiv.2612.21778 | score 25*
+  <br>Mohamed Abdelilah Fadla, Miryam Arredondo, David M. Wilkins, Gareth A. Tribello
+
+  A series of machine learning interatomic potentials (MLIPs) were trained by calculating energies, forces and stresses for BaTiO$_3$ configurations using density functional theory calculations and the PBEsol functional. These potentials have different effective interaction radii and some also include an explicit description of the electrostatic interaction. Metadynamics calculations performed using these potentials reveal that the transition temperature between the tetragonal and cubic phases of this material depends on the choice of potential. In particular, the shortest-ranged potentials without explicit electrostatics predict a $T_\mathrm{C}$ value that is approximately 55 K lower than tha...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning`
+
+
+- **[Machine Learning-Accelerated Search for Half-Heusler Compounds with Low Lattice Thermal Conductivity](https://doi.org/10.48550/arxiv.2612.20982)**
+  <br>*arXiv | 2026-12-13 | doi:10.48550/arxiv.2612.20982 | score 21*
+  <br>Rustam I. Arabov, Konstantin Sozykin, Alexander Shapeev, Nikita Rybin
+
+  Half-Heusler compounds are promising candidates for thermoelectric applications, where low lattice thermal conductivity (LTC) is one of the key performance criteria. In this work, we perform a multistage search for half-Heusler compounds with intrinsically low LTC. First, we apply the SISSO algorithm to derive an analytical expression for rapid LTC estimation. Second, we generate a set of 23,769 half-Heusler compounds and prescreen them for potentially low LTC using the SISSO-derived expression. Third, we compute LTCs for the selected materials with higher accuracy using an approach based on the solution of the Boltzmann transport equation for phonons with the MatterSim machine-learned inter...
+
+  `matched: machine learning, thermoelectric, mattersim, phonon`
+
+
+- **[Beyond the Static Picture of Area-Selective Atomic Layer Deposition with Machine Learning Potentials](https://doi.org/10.26434/chemrxiv.15014067/v1)**
+  <br>*Crossref | 2026-12-16 | doi:10.26434/chemrxiv.15014067/v1 | score 17*
+  <br>Wellmann, Westermayr, Tonner-Zech
+
+  Area-selective atomic layer deposition (ALD) with small-molecule inhibitors promises bottom-up, self-aligned nanofabrication. In practice, however, selectivity is lost over successive ALD cycles through rare atomistic events that static quantum-chemical models cannot capture. Here, we resolve these events from tens of thousands of molecular dynamics trajectories made affordable by machine-learned potentials finetuned from a foundational model on broadly sampled, actively refined density functional theory (DFT) data. Mimicking the precursor pulse in an ALD reactor, our modeling approach fires precursor molecules at inhibitor‑covered surfaces at process temperature, using deliberately energeti...
+
+  `matched: density functional theory, molecular dynamics, machine learning, dft`
+
+
+- **[Geometry-Preserving Radio Map: Generating Radio Map without Building Deformation via Geometry-Sensitive Diffusion Model](https://doi.org/10.21203/rs.3.rs-12138734/v1)**
+  <br>*Crossref | 2026-12-16 | doi:10.21203/rs.3.rs-12138734/v1 | score 13*
+  <br>Chen, Yang, Chen, Zhang et al.
+
+  Abstract Accurate radio map generation is crucial for optimizing wireless networks in complex urban environments. However, existing deep learning-based approaches often rely on extensive measurement sampling and tend to produce unrealistic building deformation in spatial layout. They also frequently overlook weak signals in shadowed regions, which are critical for modeling coverage and diffraction phenomena. To address these limitations, we propose a novel lightweight geometry-sensitive diffusion model (GeoDM) that embeds building geometry and urban layout as a strict constraint, enabling the generation of high-fidelity, sampling-free radio maps without structural distortion. GeoDM explicitl...
+
+  `matched: diffusion model, deep learning`
+
+
+- **[Simulating Long Timescale Processes with a Force-Free Integrator](https://doi.org/10.48550/arxiv.2612.20905)**
+  <br>*arXiv | 2026-12-13 | doi:10.48550/arxiv.2612.20905 | score 9*
+  <br>Johannes Spies, Andrea Corradini, Sanggyu Chong, Filippo Bigi
+
+  Interatomic potentials based on machine-learning (ML) techniques have greatly extended the size and time scales accessible to molecular-dynamics simulations. A complementary approach to accelerate simulations uses an ML model to predict the evolution of an atomic-scale system with much longer strides than permissible with conventional trajectory methods. The recently proposed FlashMD [arXiv:2505.19350] force-free integrator can reach one or two orders of magnitude longer time steps, and works transferably across chemical composition and thermodynamic conditions. We present a high-quality training dataset of trajectories computed with an r2SCAN-trained ML potential, and a FlashMD model traine...
+
+  `matched: interatomic potential, dataset`
+
+
+---
+
+
+## 2026-12-16
+
 24 new item(s). Top hit: **FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electroly** (score 50, arXiv).
 
 ### Journal articles
