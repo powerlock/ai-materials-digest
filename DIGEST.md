@@ -6,6 +6,231 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-16
+
+24 new item(s). Top hit: **FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electroly** (score 50, arXiv).
+
+### Journal articles
+
+- **[Specialized machine learning force fields for materials dynamics](https://doi.org/10.1088/3050-287x/aece26)**
+  <br>*AI for Science | 2026-12-14 | doi:10.1088/3050-287x/aece26 | score 34*
+  <br>Yue Wu, Haoyu Wan, Yuan Tian, Deng Pan
+
+  Machine learning interatomic potentials (MLIPs) are transforming atomistic simulations by accessing unprecedented length and time scales. While pretrained equivariant graph neural networks achieve robust zero-shot performance for near-equilibrium properties across broad chemical spaces, their translation to complex materials dynamics remains fundamentally challenged by out-of-distribution reactive states, representation biases, and computational scaling limits. In this Review, we examine how physics-driven specialization extends the applicability of MLIPs to complex dynamical systems. We systematically evaluate the structural trade-offs in MLIP design: the undersampling of highly strained co...
+
+  `matched: machine learning interatomic potential, interatomic potential, graph neural network, machine learning, neural network, equivariant`
+
+
+- **[Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories](https://doi.org/10.1021/acs.jcim.6c02807)**
+  <br>*Journal of Chemical Information and Modeling | 2026-12-14 | doi:10.1021/acs.jcim.6c02807 | score 31*
+  <br>Jonas Hänseroth, Christian Dreßler
+
+  Large-scale pretrained machine-learning interatomic potentials, so-called universal or foundation models, provide an appealing starting point for atomistic simulations, but their accuracy for material-specific observables often remains limited without additional reference data (fine-tuning). Here, we systematically quantify how much first-principles data are required to convert universal models into ab initio-accurate material-specific potentials, and we ask whether fine-tuning is necessarily preferable to training models from scratch. We compare five universal MLIP frameworks, MACE-MP-0 (small), SevenNet-0, GRACE-1L-OAM, MatterSim-v1.0.0-5M, and ORB-v2, across seven chemically diverse syste...
+
+  `matched: interatomic potential, molecular dynamics, foundation model, mattersim`
+
+
+- **[Extreme Periodic-Table Contrasts in Heptagonal Quantum Materials: Atomistic Discovery of ThBi2B14H14, Halogen-Doped LaNb2B14C7N7F7I2H14, and Ultra-Rigid OsIrB14C7H14 via USPEX 26.5 + MatterSim, Single-Atom Pt1Ru1 Catalysis, Tl-Doped Quantum Thermoelectrics, and Er/Yb Room-Temperature Optical Quantum](https://doi.org/10.5281/zenodo.25207915)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-14 | doi:10.5281/zenodo.25207915 | score 26*
+  <br>Rosario Tondi
+
+  Conventional solid-state materials science typically explores narrow chemical neighborhoods around well-known transition-metal oxides, cuprates, or binary hydrides. Here we systematically investigate extreme atomic contrasts across the Periodic Table—juxtaposing the lightest, highest-frequency quantum oscillators (1H, 5B, 6C, 7N) against the heaviest relativistic nuclei (83Bi, 90Th), extreme electronegativity/polarizability halogens (9F, 53I), and ultra-incompressible platinum-group metals (76Os, 77Ir)—within heptagonal (Z_7) clathrate-schwarzite lattices. Using first-principles evolutionary crystal-structure prediction (USPEX 26.5 coupled with the MatterSim universal machine-learning potent...
+
+  `matched: thermoelectric, mattersim, crystal`
+
+
+- **[Machine-learning models and reference data for Li10GeP2S12 molecular dynamics under electric fields (GRACE potential and Equivar Born-effective-charge model)](https://doi.org/10.5281/zenodo.25180592)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-14 | doi:10.5281/zenodo.25180592 | score 23*
+  <br>Haruka Doyu, Kari E. Laasonen
+
+  GRACE-2L-OAM interatomic potential and Equivar (BM1) equivariant neural network for per-atom Born effective charge tensors, both fine-tuned on Li10GeP2S12 (LGPS) DFT and DFPT data, with the DFT/DFPT training and test data, an example script for molecular dynamics under an electric field, and the equilibrated 2x2x2 production cell.
+
+  `matched: interatomic potential, molecular dynamics, neural network, equivariant, dft`
+
+
+- **[Can Universal Machine-Learning Interatomic Potentials Capture Small Polarons? A Geometry-Based Benchmark in Transition-Metal Oxides](https://doi.org/10.1021/acs.jpclett.6c03411)**
+  <br>*The Journal of Physical Chemistry Letters | 2026-12-14 | doi:10.1021/acs.jpclett.6c03411 | score 17*
+  <br>Vladislav O. Korostelev, Pjotrs Žguns, Konstantin Klyukin
+
+  Small polarons, formed by electron localization coupled to lattice distortions, influence charge transport, catalysis, and degradation in transition-metal (TM) oxides. Universal machine-learning interatomic potentials (uMLIPs) lack explicit electronic degrees of freedom, leaving their ability to model these defects uncertain. We investigate electron localization in H-doped TM oxides using a geometric descriptor of TM–O bond expansion (Z-score). Despite lacking explicit polaronic-state encoding, some uMLIPs capture both localized and delocalized states, enabling estimates of polaron formation energies and even coupled proton–polaron transfer barriers. Performance varies across models, but all...
+
+  `matched: interatomic potential, benchmark`
+
+
+- **[Multilingual Foundation Model-Based Framework for Low-Resource North Eastern Indian Languages](https://doi.org/10.55248/gengpi.07.1226.41031)**
+  <br>*International Journal of Research Publication and Reviews | 2026-12-16 | doi:10.55248/gengpi.07.1226.41031 | score 11*
+  <br>Janani, Kanchanadevi
+
+  Many north eastern Indian languages such as Bodo and Manipuri (Meitei) have very few machine translation training data sets, particularly parallel ones. Hence machine translation systems for such languages lag far behind systems for Hindi and Bengali. A relatively new system, IndicTrans2, utilizes about 230 million pairs of sentences in various Indian languages to construct a multilingual Transformer model to translate across the 22 languages of India. This paper outlines a Multilingual Foundation Model-Based approach to cross-lingual knowledge transfer to adapt IndicTrans2, NLLB-200 and mBART-50 to translate north eastern Indian languages with parameter efficient LoRA fine tuning and adapte...
+
+  `matched: foundation model, transformer`
+
+
+- **[Optical microscopy images as inputs for machine learning prediction of the tensile properties of Al–Mg–Si alloy extrusions](https://doi.org/10.1016/j.mtcomm.2026.116932)**
+  <br>*Materials Today Communications | 2026-12-16 | doi:10.1016/j.mtcomm.2026.116932 | score 11*
+  <br>Hayashi, Sugio, Sasaki, Okuno et al.
+
+  `matched: machine learning, alloy`
+
+
+- **[SAFE: Structure-Assisted Feature Enhancement for End-to-End Adsorption-Energy Prediction](https://doi.org/10.1021/acs.jctc.6c01654)**
+  <br>*Journal of Chemical Theory and Computation | 2026-12-14 | doi:10.1021/acs.jctc.6c01654 | score 10*
+  <br>Nianzhi Liu, Haifeng Wang
+
+  Adsorption energy is a fundamental descriptor in heterogeneous catalysis and a key target for high-throughput catalyst screening. Unlike machine-learning interatomic potential approaches that require iterative energy- and force-driven structural relaxation, the initial-structure-to-relaxed-energy (IS2RE) task provides a direct end-to-end route to predict relaxed energies from unrelaxed structures. However, achieving accurate IS2RE prediction remains challenging because relaxation-induced structural and energetic changes must be inferred solely from the initial atomic configuration. Here we introduce Structure-Assisted Feature Enhancement (SAFE), a backbone-compatible training strategy that i...
+
+  `matched: interatomic potential, catalyst`
+
+
+- **[Integration of interpretable machine learning and multilevel feature fusion for clinical decision support in glioma survival prediction](https://doi.org/10.1186/s12911-026-04073-0)**
+  <br>*BMC Medical Informatics and Decision Making | 2026-12-16 | doi:10.1186/s12911-026-04073-0 | score 9*
+  <br>Lv, Ren, Chang, Wang et al.
+
+  Abstract Background Accurate preoperative survival prediction is crucial for guiding individualized treatment plans and supporting clinical decision-making. This study aimed to develop an interpretable machine learning framework that integrates multi-level features, including intratumoral and peritumoral radiomics features, deep transfer learning (DTL) representations, and Shapley Additive Explanations (SHAP), to enhance model performance and transparency. Methods A retrospective analysis was conducted on preoperative magnetic resonance imaging (MRI) scans of 275 patients with histopathologically confirmed gliomas. Radiomics features were extracted from the tumor core and peritumoral regions...
+
+  `matched: machine learning, magnet`
+
+
+- **[ORION: A Reactive Machine‐Learning Potential From Integrated Top‐Down and Bottom‐Up Chemical‐Space Sampling](https://doi.org/10.1002/advs.78930)**
+  <br>*Advanced Science | 2026-12-13 | doi:10.1002/advs.78930 | score 9*
+  <br>Zherui Chen, Jiayu Zhang, Yuxuan Tian, Zhoulin Liu
+
+  Empirical force fields remain the primary tool for large-scale molecular simulation, yet their limited flexibility and transferability often hinder predictive modeling in chemically complex condensed-phase systems. Here, we present ORION, a computationally efficient reactive machine-learning interatomic potential for systems containing C, H, O, N, S, and P, developed within the neuroevolution potential (NEP) framework. To enhance transferability across diverse chemical environments, ORION was trained on a chemically rich dataset constructed through an integrated top-down and bottom-up strategy, enabling descriptions of complex organic configurations, reactive intermediates, and weak intermol...
+
+  `matched: interatomic potential, dataset`
+
+
+- **[Energetic Frustration Quenching and Protein Structure Network Topology Track AI-Driven Protein–Ligand Pose Convergence Across Orthosteric and Allosteric Binding Landscapes](https://doi.org/10.3390/ijms272411325)**
+  <br>*International Journal of Molecular Sciences | 2026-12-13 | doi:10.3390/ijms272411325 | score 9*
+  <br>Lucas Turano, Brandon Foley, Ryan Dennis, Will Gatlin
+
+  Deep learning co-folding and docking models accurately reproduce experimental ligand poses at orthosteric sites yet systematically lose accuracy at allosteric pockets, creating a major bottleneck for structure-based drug discovery. Here, we demonstrate that this performance gap closely tracks fundamental statistical–mechanical descriptors of the underlying binding energy landscape—specifically, the magnitude of ligand-induced energetic frustration quenching (ΔMF) and unbound protein structure network (PSN) centrality—rather than representing an isolated defect of any single predictive framework. Benchmarked directly against experimental X-ray crystal structures across curated orthosteric (n...
+
+  `matched: deep learning, benchmark, crystal`
+
+
+- **[Offline based AI Learning System](https://doi.org/10.55248/gengpi.07.1226.41024)**
+  <br>*International Journal of Research Publication and Reviews | 2026-12-16 | doi:10.55248/gengpi.07.1226.41024 | score 6*
+  <br>Shivashimpar, D, Vaibhav, Y et al.
+
+  The integration of Artificial Intelligence (AI) into education has significantly transformed digital learning by enabling intelligent tutoring, personalized instruction, and interactive learning systems. However, modern AI-powered educational platforms rely heavily on continuous internet connectivity and cloud-based infrastructure, making them inaccessible in rural and low-resource environments. This paper presents Offline Based AI Learning System, a low-cost smart classroom system designed to provide intelligent educational assistance entirely without internet connectivity. The proposed system utilizes a local server architecture based on Raspberry Pi 5 (8GB RAM, quad-core ARM Cortex-A76),...
+
+  `matched: artificial intelligence, active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces](http://arxiv.org/abs/2612.23832v1)**
+  <br>*arXiv | 2026-12-15 | score 50*
+  <br>Taiping Hu, Runze Liu, Li Fu, Chang Han et al.
+
+  Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, equivariant, electrolyte, battery`
+
+
+- **[Revisiting delta-learning for reliable adaptation of universal interatomic potentials](http://arxiv.org/abs/2612.23782v1)**
+  <br>*arXiv | 2026-12-15 | score 24*
+  <br>Wenwen Li, Nontawat Charoenphakdee, Yuta Tsuboi, So Takamoto
+
+  Adapting universal machine-learned interatomic potentials requires both accurate predictions and reliable behavior in atomistic simulations. Here we revisit delta-learning as a simple adaptation strategy, adding an independent, lightweight moment tensor correction to a frozen pretrained MACE potential. We compare this approach with five fine-tuning strategies through benchmarks spanning the thermodynamic and transport properties of liquid water, defect and dislocation behavior in tungsten, and equations of state and phase transitions in silica. Delta-learning achieves competitive accuracy across these diverse applications. Both delta-learning and replay-based fine-tuning successfully complet...
+
+  `matched: machine-learned interatomic potential, interatomic potential, benchmark`
+
+
+- **[Geometric Deep Learning of Molecular Mechanisms and Transition States of Protein Conformational Changes](https://doi.org/10.26434/chemrxiv.15013682/v2)**
+  <br>*Crossref | 2026-12-15 | doi:10.26434/chemrxiv.15013682/v2 | score 23*
+  <br>Liu, Lao, Sunderapandyan, Cao et al.
+
+  Understanding functional conformational changes in proteins requires not only characterizing their thermodynamics and kinetics but also identifying the molecular interactions underlying these transitions. Here, we develop eqDAR, a unified framework that integrates geometric representation learning, mechanistic interpretation, and transition-state analysis directly from molecular dynamics (MD) simulations. By combining equivariant graph neural networks with variational learning of slow dynamics, eqDAR learns kinetically relevant molecular representations without manually selected descriptors, while geometric attention reveals molecular interactions associated with conformational transitions....
+
+  `matched: graph neural network, molecular dynamics, neural network, deep learning, equivariant`
+
+
+- **[Multitechnique Structure Solution of an Organic Electrode Material](https://doi.org/10.26434/chemrxiv.15013859/v1)**
+  <br>*ChemRxiv | 2026-12-13 | doi:10.26434/chemrxiv.15013859/v1 | score 23*
+  <br>Harshan Reddy Gopidi, Alae Eddine Lakraychi, Jue Liu, Monal Bhatt
+
+  Understanding crystal structure–property relationships in organic electrode materials (OEMs) is often hindered by the lack of reliable structural information. Here, we determine the crystal structure of the β polymorph of dilithium (2,3-dilithium-oxy)-terephthalate (β-Li4-o-DHT), an organic positive electrode material, whose redox potential is ~250 mV higher than that of its a polymorph. This is achieved through a multitechnique workflow integrating constrained machine-learning interatomic potential (MLIP)-assisted crystal structure prediction with synchrotron X-ray diffraction (SXRD), neutron diffraction (ND), solid-state nuclear magnetic resonance (ssNMR), and infrared (IR) spectroscopy. S...
+
+  `matched: crystal structure prediction, interatomic potential, x-ray diffraction, crystal, magnet`
+
+
+- **[Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](http://arxiv.org/abs/2612.23354v1)**
+  <br>*arXiv | 2026-12-14 | score 21*
+  <br>Julian Schmid, Aaditya Rau, Teddy Koker, Spencer Wyant et al.
+
+  Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existing GNN approaches do not exploit the symmetry of t...
+
+  `matched: graph neural network, machine learning, neural network, crystal`
+
+
+- **[Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements](http://arxiv.org/abs/2612.24245v1)**
+  <br>*arXiv | 2026-12-15 | score 18*
+  <br>Shiladitya Karmakar, Miroslav Iliaš, Dipayan Sen
+
+  Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as the test system. Reference data are computed with Quantum ESPRESSO at the PBE+D4 level, which reproduce the site ordering of all-electron results. Seven representative architectures, namely GAP, DeePM...
+
+  `matched: interatomic potential, dataset, dft`
+
+
+- **[Machine-learned Interacting Quantum Atoms: A transferable model for real-space atomic interactions](https://doi.org/10.26434/chemrxiv.15013911/v2)**
+  <br>*Crossref | 2026-12-15 | doi:10.26434/chemrxiv.15013911/v2 | score 16*
+  <br>Hoffmann, Kazimir, Marche, Stephan et al.
+
+  Interactions between atoms determine molecular structure and behavior. While machine-learned potentials now reproduce quantum-chemical energies accurately, most do not partition them into meaningful contributions. To address this, we present a dataset of 131,265 structures covering eight elements, annotated with interacting quantum atoms (IQA) energies, atomic charges and dipoles from electron density partitioning. On these data we train MIQA (Machine-learned IQA), an equivariant graph neural network that predicts the full IQA energy decomposition, together with atomic charges and dipoles, about a million times faster than numerical IQA. MIQA generalizes to unseen organic molecules and is be...
+
+  `matched: graph neural network, neural network, equivariant, dataset`
+
+
+- **[The fate of a grain boundary is governed by its network environment](http://arxiv.org/abs/2612.24899v1)**
+  <br>*arXiv | 2026-12-15 | score 12*
+  <br>V. S. Venkatesh, Y. Zhang, W. Ludwig, P. Staublin et al.
+
+  Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84%...
+
+  `matched: graph neural network, neural network, crystal`
+
+
+- **[Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models](http://arxiv.org/abs/2612.24484v1)**
+  <br>*arXiv | 2026-12-15 | score 12*
+  <br>Greta Lupi, Kasper Vesala, Anouar Moustaj, Ziying Wang et al.
+
+  Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a square-lattice family of band structures, showing th...
+
+  `matched: machine learning, diffusion model`
+
+
+- **[A compact physical representation for learning the Kohn-Sham potential](http://arxiv.org/abs/2612.23659v1)**
+  <br>*arXiv | 2026-12-15 | score 12*
+  <br>Jialin Li, Zechen Tang, Yang Li, Yuxiang Wang et al.
+
+  Developing universal materials models is central to AI-driven materials discovery, yet transferable learning of electronic structures across vast chemical and structural spaces remains a major challenge. Here we introduce a compact physical representation of the Kohn-Sham potential based on the resolution-of-identity (RI) method, reducing the data size by two orders of magnitude with negligible loss of accuracy. By integrating this representation with the deep-learning density functional theory Hamiltonian (DeepH) framework, we develop DeepH-RI and demonstrate highly accurate, efficient, and transferable electronic-structure learning for both density functional theory and density functional...
+
+  `matched: density functional theory, materials discovery`
+
+
+- **[How many dimensions does chemical identity need? Learned element spaces from structures and compositions](https://doi.org/10.21203/rs.3.rs-11923127/v1)**
+  <br>*Research Square | 2026-12-14 | doi:10.21203/rs.3.rs-11923127/v1 | score 12*
+  <br>Gian‐Marco Rignanese
+
+  Machine-learning models represent chemical elements as vectors, but how many dimensions this representation needs has not been measured across the periodic table. We force all chemical information through a bottleneck of learned pseu-doelements and measure held-out accuracy as its dimension grows, along two routes: from crystal structures, with an alchemically compressed atomic density, and from compositions alone. On the Alexandria database, with whole chemical systems held out, both routes agree for 86 elements. Four learned dimensions capture most of what formation energies need and eight to twelve capture nearly all of it, an optimum that does not move when the training set grows from 10...
+
+  `matched: crystal, alchemi`
+
+
+- **[On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models](http://arxiv.org/abs/2612.24153v1)**
+  <br>*arXiv | 2026-12-15 | score 9*
+  <br>Marco Bertolini, Tuan Le, Djork-Arné Clevert
+
+  We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schrödinger Bridge algorithms. Crucially, by training a single joi...
+
+  `matched: diffusion model`
+
+
+---
+
+
 ## 2026-12-15
 
 25 new item(s). Top hit: **CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous ** (score 54, arXiv).
