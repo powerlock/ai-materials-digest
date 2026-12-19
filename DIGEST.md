@@ -6,6 +6,96 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-19
+
+9 new item(s). Top hit: **Configurational clustering before first principles labeling enables compact machine-learning interatomic poten** (score 23, arXiv).
+
+### Journal articles
+
+- **[Explainable machine learning driven and feature importance optimization approaches of crystalline admixture incorporated concrete](https://doi.org/10.1016/j.nxmate.2026.104293)**
+  <br>*Next Materials | 2026-12-19 | doi:10.1016/j.nxmate.2026.104293 | score 13*
+  <br>Sobuz, Kabbo, Akon, Mazumder et al.
+
+  `matched: machine learning, crystal`
+
+
+- **[Machine Learning and Explainable AI for Photocatalyst Design: A Critical Review](https://doi.org/10.3390/catal16121162)**
+  <br>*Catalysts | 2026-12-18 | doi:10.3390/catal16121162 | score 13*
+  <br>Md Arifuzzaman, Mohammad Anwar Parvez, Ziad Nayef Shatnawi, Afzal Haq Asif
+
+  Photocatalyst discovery still leans on trial and error. Machine learning (ML) can cut that cost, but the field has grown faster than its habits for checking results. This review follows the path from data to the deployed model. It covers the descriptors that models use, the databases behind them, nine method families, explainable AI (XAI), inverse and generative design, and applications in pollutant degradation, hydrogen evolution, and CO2 reduction. Earlier reviews map the models well. This one adds a second lens: how far each result can be trusted. We audited 17 studies. Seven reported random splits of rows, none split by source paper, and six tested predictions in the lab. Two reported un...
+
+  `matched: machine learning, catalyst`
+
+
+- **[MAD-SOL: a dataset of solvated configurations at the r²SCAN level](https://doi.org/10.24435/materialscloud:je-1b)**
+  <br>*NCCR MARVEL | 2026-12-18 | doi:10.24435/materialscloud:je-1b | score 11*
+  <br>Markus Fasching, Qianjun Xu, Natalie E. Hooven, Rosa Verni
+
+  MAD-SOL is a dataset of 38 909 condensed-phase configurations (5 746 889 atoms) for training machine-learning interatomic potentials for solvation chemistry. It combines 78 cations and 35 anions with 17 solvents, spanning 80 elements, in periodic boxes of 131 to 200 atoms. It contains three subsets: solvated ions (36 144 configurations, one per cation/anion/solvent system, at the smallest neutral stoichiometry), a mixture of all 17 solvents sampled in bulk and at a liquid-vacuum interface (2 000), and binary solvent-solvent and solvent-vacuum interfaces (765). Total energies, atomization energies and forces are computed with FHI-aims and the r²SCAN functional, with settings identical to the...
+
+  `matched: interatomic potential, dataset`
+
+
+- **[Machine-learning forcefield molecular dynamics simulations of TMAO zwitterion solvation](https://doi.org/10.1039/d6cp02437h)**
+  <br>*Physical Chemistry Chemical Physics | 2027-01-01 | doi:10.1039/d6cp02437h | score 10*
+  <br>Xufeng Liu, Pranab Sarker, Size Zheng, Yi Liu
+
+  Elucidating the hydration behaviors of zwitterionic materials is critical to their performance in fouling resistance and anti-icing applications; however, modeling their unique behaviors remains challenging due to intrinsic amphiphilicity and quantum effects, including polarization and subtle charge transfer. Although machine learning forcefield molecular dynamics (ML-MD) simulations can achieve quantum-mechanical accuracy over extended timescales, they have not yet been applied to investigate the hydration of zwitterionic materials. Here, we utilized ML-MD simulations to study the hydration behavior and structural rigidity of a zwitterion called trimethylamine N-oxide (TMAO) under ambient c...
+
+  `matched: molecular dynamics, machine learning`
+
+
+- **[Structural performance of multilayer PrinTimber composite beams: numerical and machine learning analysis](https://doi.org/10.54113/j.suem.2026.000027)**
+  <br>*Sustainable Engineering Materials | 2026-12-19 | doi:10.54113/j.suem.2026.000027 | score 10*
+  <br>Hematabadi, A. Ibrahim
+
+  The bending behavior of multilayer beams made of an extrusion-printed wood–sodium silicate composite (PrinTimber) was investigated using previously published experimental data, finite element (FE) simulations, and interpretable numerical surrogate models. An extended finite element method (XFEM) formulation for bulk cracking was coupled with cohesive surface interactions for interlayer separation, and its responses were compared with one- and two-layer bending experiments over five span-to-depth ratios (6–30). Peak-load mean absolute percentage errors were 4.67% for one-layer beams and 13.67% for two-layer beams; two-layer cases outside cohesive-parameter calibration yielded 15.00% error. Th...
+
+  `matched: machine learning, surrogate model`
+
+
+- **[Explainable Early Prediction of MOOC Non-Completion Using Temporal Multi-View Graphs](https://doi.org/10.37251/jetlc.v4i2.3932)**
+  <br>*Journal of Educational Technology and Learning Creativity | 2026-12-19 | doi:10.37251/jetlc.v4i2.3932 | score 9*
+  <br>Betaitia, Chefrour, Khedairia, Namoun et al.
+
+  Purpose of the study: This study develops an explainable early-warning model that predicts MOOC non-completion (withdrawal or failure) from week 3 to week 10 using only information available at prediction time, and audits its fairness across learner groups. Methodology: MT-GNN-CF, a multi-view temporal graph neural network, was trained on OULAD. Weekly behavioral, performance, and contextual graphs are encoded by relational graph convolutional networks, modeled by a window-constrained BiLSTM, and fused through attention. Evaluation used course-presentation GroupKFold with causal weekly windows, eight baselines, three explainability levels (attention, occlusion, SHAP), and a fairness audit. M...
+
+  `matched: graph neural network, neural network`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets](https://doi.org/10.48550/arxiv.2612.27597)**
+  <br>*arXiv | 2026-12-16 | doi:10.48550/arxiv.2612.27597 | score 23*
+  <br>Raphael Matozo Tromer, Jhionathan de Lima, Carlos M. O. Bastos, Alexandre Cavalheiro Dias
+
+  Constructing compact, representative datasets is a key challenge in developing machine-learning interatomic potentials (MLIPs), as their accuracy depends strongly on the configurational space sampled during training. Here, we introduce phonon-inspired $k$-means (PI-kmeans), a workflow for systematically reducing large configurational ensembles before expensive first-principles labeling. The method generates stochastic, phonon-like configurations through correlated perturbations of atomic positions and simulation-cell geometry, then identifies representative structures using $k$-means clustering. We then label the selected configurations with density functional theory and use them to train ML...
+
+  `matched: density functional theory, interatomic potential, dataset, phonon`
+
+
+- **[PxD-Echo: Universal Electroatomic Potentials Closing the Electron–Lattice Loop in Latent Space](https://doi.org/10.5281/zenodo.25364024)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-18 | doi:10.5281/zenodo.25364024 | score 10*
+  <br>Xin Chen
+
+  Universal machine-learning interatomic potentials accurately map nuclear coordinates to adiabatic energies, yet they integrate out the electronic degrees of freedom that govern functional matter—remaining blind to Fermi-surface instabilities, superconducting electron–phonon coupling and macroscopic polarization. Conversely, machine-learned electronic-structure models remain open-loop with no conservative force pathway back to nuclear motion. Here we introduce universal electroatomic potentials (UEAPs)—realized through PxD-Echo and its regime-unified extension PxD-Echo-Uni atop a periodic-table foundation encoder—which establish a differentiable latent electronic world model that closes the e...
+
+  `matched: interatomic potential, phonon`
+
+
+- **[A conditional flow matching model for heterogeneous catalyst design](https://doi.org/10.48550/arxiv.2612.27756)**
+  <br>*arXiv | 2026-12-17 | doi:10.48550/arxiv.2612.27756 | score 9*
+  <br>Dean M. Sweeney, Weichi Yao, Varun Madhavan, Yixin Wang
+
+  Designing heterogeneous catalysts requires identifying stable materials with targeted adsorbate-surface interactions. Yet, the vast chemical design space is difficult to navigate with traditional experimental and computational approaches. We present GACE (Generative Adsorbate-Catalyst Engineer), a conditional flow matching model that generates adsorbate-catalyst structures with target binding energies. Trained on 460,000 adsorbate-catalyst pairs, GACE uses a transformer with adsorbate-catalyst cross-attention to achieve rapid generation with state-of-the-art validity, uniqueness, and novelty. Within a discovery pipeline that ensures valid, unique, and relaxed structures, GACE proposes 109 me...
+
+  `matched: transformer, catalyst`
+
+
+---
+
+
 ## 2026-12-18
 
 29 new item(s). Top hit: **Supporting Data for "Discovery of Battery Cathode Materials using Universal Machine Learning Interatomic Poten** (score 53, Figshare).
