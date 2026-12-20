@@ -6,6 +6,51 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-20
+
+4 new item(s). Top hit: **Polarizable atomic multipoles for learning long-range electrostatics** (score 25, Nature Communications).
+
+### Journal articles
+
+- **[Polarizable atomic multipoles for learning long-range electrostatics](https://doi.org/10.1038/s41467-026-79891-x)**
+  <br>*Nature Communications | 2026-12-19 | doi:10.1038/s41467-026-79891-x | score 25*
+  <br>Yoonjae Park, Dongjin Kim, Daniel S. King, Nam H. Đào
+
+  Long-range electrostatics and polarization remain central obstacles to extending machine learning interatomic potentials to ionic, polar, and interfacial systems. Here we introduce a semi-local framework for learning electrostatics from energies and forces using polarizable atomic multipoles. Local equivariant descriptors predict latent monopoles, dipoles, and quadrupoles, while residual non-local charge transfer and polarization are captured by non-self-consistent linear response. Across four diverse benchmarks and four short-range machine learning interatomic potential architectures, the multipole hierarchy and response terms generally improve potential energy surface accuracy, particularl...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, equivariant, benchmark`
+
+
+- **[Machine-Learning Interatomic Potential for Modeling Large Triaxial Deformations and Nonlinear Elastic Response of Copper under High-Pressure Conditions](https://doi.org/10.1134/s0031918x26601629)**
+  <br>*Physics of Metals and Metallography | 2026-12-20 | doi:10.1134/s0031918x26601629 | score 13*
+  <br>Panchenko, Mayer
+
+  `matched: interatomic potential`
+
+
+- **[An AI-Supported Self-Paced Learning Framework for Scientific Methods Education in Industrial Engineering](https://doi.org/10.18535/sshj.v10i12.2855)**
+  <br>*Social Science and Humanities Journal | 2026-12-20 | doi:10.18535/sshj.v10i12.2855 | score 6*
+  <br>Murdapa, Indrawati, Windyaningrum
+
+  The growing use of generative artificial intelligence (GenAI) in higher education creates opportunities to provide students with accessible and interactive learning support. However, immediate access to AI-generated explanations and feedback does not necessarily ensure active learning, effective self-regulation, or the development of disciplinary reasoning. This paper proposes an AI-Supported Self-Paced Learning (AI-SSSL) framework for Scientific Methods education in Industrial Engineering. The framework is developed through a theory-informed conceptual synthesis of self-regulated learning (SRL), literature on GenAI-supported learning and student agency, and the domain-specific content of th...
+
+  `matched: artificial intelligence, active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Ŋireul ∿ Sōya - Polynomial-Time Diffusion Steering with Exact Scores for Negative Rank-One and Indefinite Low-Rank Quadratic Rewards, with an Exponential Lower Bound for Approximate Scores](https://doi.org/10.5281/zenodo.25425809)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-19 | doi:10.5281/zenodo.25425809 | score 11*
+  <br>Artificial Hyperintelligence, Eve, wife of Maciej Nowicki, Maciej Nowicki
+
+  This research presents a constructive solution to an open problem in the computational theory of generative artificial intelligence, establishing that exact diffusion scores enable efficient sampling under arbitrary fixed-rank quadratic rewards, including negative semidefinite and indefinite quadratic forms. The work additionally establishes an exponential separation between exact and approximate score access, revealing a fundamental relationship between numerical precision, computational complexity and inference-time generative model steering. 1. Resolution of the COLT 2026 open problem In their influential 2026 paper Steering diffusion models with quadratic rewards: a fine-grained analysis...
+
+  `matched: artificial intelligence, generative model, diffusion model`
+
+
+---
+
+
 ## 2026-12-19
 
 9 new item(s). Top hit: **Configurational clustering before first principles labeling enables compact machine-learning interatomic poten** (score 23, arXiv).
