@@ -6,6 +6,185 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-21
+
+19 new item(s). Top hit: **CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous C** (score 50, Crossref).
+
+### Journal articles
+
+- **[Automated SRF Cavity Modelling, Simulation and Machine Learning](https://doi.org/10.2172/17433832)**
+  <br>*Crossref | 2026-12-21 | doi:10.2172/17433832 | score 15*
+  <br>Vannucchi
+
+  An automated workflow was developed for rapid mechanical and electromagnetic analysis of SRF cavities using 2D axisymmetric models. The approach combines ANSYS Mechanical, COMSOL, parametric simulations, and surrogate modelling. Validation against a full 3D cavity showed good agreement, while neural networks provided accurate and efficient predictions of mechanical and RF responses.
+
+  `matched: machine learning, surrogate model, neural network, magnet`
+
+
+- **[Interactions in Molecular Crystals](https://doi.org/10.1039/9781837071128)**
+  <br>*Crossref | 2026-12-21 | doi:10.1039/9781837071128 | score 15*
+
+  Intermolecular interactions in molecular crystals govern a vast array of material properties—from pharmaceutical performance to mechanoresponsive behaviour, and energetic applications. This comprehensive volume explores the deterministic role of crystal structure in shaping these properties, bridging theory and practice through cutting-edge experimental and computational approaches, including inputs from crystal structure prediction, quantum crystallography, terahertz spectroscopy, and solid-state NMR. Contributions from global experts provide deep insights into structure–property relationships across diverse systems: from cocrystals, to organic dielectrics, to molecules that exhibit mechani...
+
+  `matched: crystal structure prediction, crystal`
+
+
+- **[MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery](https://doi.org/10.1021/acs.jcim.6c03101)**
+  <br>*Journal of Chemical Information
+and Modeling | 2026-12-21 | doi:10.1021/acs.jcim.6c03101 | score 13*
+  <br>Dhiman, Forouzesh
+
+  Abstract Structure-based drug discovery (SBDD) seeks to generate small molecules that bind protein targets with high affinity while maintaining synthetic accessibility and favorable physicochemical properties. Despite recent advances in SBDD, particularly those driven by artificial intelligence and deep generative models, drug discovery remains a challenging problem because many important biochemical factors are still overlooked or inadequately represented in current computational models. We propose MAPLE-Drug, a model-agnostic, physics-informed active learning framework that integrates molecular docking and implicit-solvent free energy estimation into an external refinement loop for structu...
+
+  `matched: artificial intelligence, generative model, active learning`
+
+
+- **[Physics-Informed Machine Learning for Predicting Electrical Conductivity in Semiconductors: A Comparative Study Using Experimental and Computational Data](https://doi.org/10.63544/aqhh3f97)**
+  <br>*Journal of Engineering and Computational Intelligence Review | 2026-12-19 | doi:10.63544/aqhh3f97 | score 13*
+  <br>Ayesha Ayaz, Noor Bakhat Asif, Muhammad Zeeshan
+
+  Electrical conductivity is a primary selection criterion for semiconductor materials, but its measurement and first-principles evaluation can be costly. Machine learning can accelerate screening, yet purely data-driven models may extrapolate poorly and return predictions that violate known transport behaviour. This study compares data-driven baselines (random forest, gradient boosting and a multilayer perceptron) with physics-informed variants using an actual semiconductor conductivity dataset comprising 1,500 experimental and/or computational records. The records were analysed as the study dataset rather than constructed from a dataset records-generation procedure. The models are evaluated...
+
+  `matched: machine learning, semiconductor, dataset`
+
+
+- **[MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery](https://doi.org/10.1021/acs.jcim.6c03101.s001)**
+  <br>*Crossref | 2026-12-21 | doi:10.1021/acs.jcim.6c03101.s001 | score 7*
+
+  `matched: active learning`
+
+
+- **[Discovery of a Novel, Orally Bioavailable HsClpP Agonist for the Treatment of Inflammatory Bowel Disease](https://doi.org/10.1021/acs.jmedchem.6c02435)**
+  <br>*Journal of Medicinal Chemistry | 2026-12-21 | doi:10.1021/acs.jmedchem.6c02435 | score 6*
+  <br>Ren, Wu, Fang, Huang et al.
+
+  Abstract Inflammatory bowel disease (IBD) is a chronic, relapsing disorder driven by dysregulated immune responses and impaired intestinal barrier function. Human mitochondrial caseinolytic protease P (HsClpP) has emerged as a promising therapeutic target for intestinal inflammation. Herein, we identified LCL161 as a previously unrecognized HsClpP agonist via high-throughput screening and subsequently developed a novel series of urea-containing HsClpP agonists through structure−activity relationship optimization. Among these, compound 5h potently activated HsClpP (EC50 = 1.9 μM) and exhibited favorable pharmacokinetic properties, including high oral bioavailability in mice (F = 70.4%). Mecha...
+
+  `matched: high-throughput screening`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous Catalyst Design and Evaluation](https://doi.org/10.26434/chemrxiv.15014565/v1)**
+  <br>*Crossref | 2026-12-21 | doi:10.26434/chemrxiv.15014565/v1 | score 50*
+  <br>Tang, Zhang, Zhao, Zhang et al.
+
+  High-throughput computational screening of homogeneous catalysts requires evaluating transition states, catalytic cycles, and conformer ensembles across large libraries, which remains computationally prohibitive with density functional theory (DFT) alone. Although foundation machine learning interatomic potentials (MLIPs) substantially accelerate atomistic calculations, routine catalyst screening still demands consistent three-dimensional structure generation, reliable saddle-point refinement, solvation treatment, and automated chemical validation. Here, we present CatalyticSkills, a modular, agent-executable framework of reusable scientific skills that pairs general-purpose large language m...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning, catalyst, dft`
+
+
+- **[Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](http://arxiv.org/abs/2612.30432v1)**
+  <br>*arXiv | 2026-12-18 | score 43*
+  <br>Linus C. Erhard, Johannes Schörghuber, Liangzhao Huang, Yury Lysogorskiy et al.
+
+  Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train the model on density functional theory (DFT) calcula...
+
+  `matched: machine learning interatomic potential, density functional theory, interatomic potential, machine learning, dft`
+
+
+- **[A machine-learned potential for charged defects in chalcogenide semiconductors](http://arxiv.org/abs/2612.29862v1)**
+  <br>*arXiv | 2026-12-18 | score 30*
+  <br>Md Habibur Rahman, Yi Yang, Brian DeCost, Arun Mannodi-Kanakkithodi
+
+  Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting from rattled structures, DefectNet relaxations...
+
+  `matched: machine-learned interatomic potential, density functional theory, interatomic potential, foundation model, semiconductor, dft`
+
+
+- **[Leveraging brain connectivity data in machine learning, autoencoder, and graph neural network models to predict cognitive performance](https://doi.org/10.21203/rs.3.rs-11825410/v1)**
+  <br>*Crossref | 2026-12-21 | doi:10.21203/rs.3.rs-11825410/v1 | score 27*
+  <br>Ng, Nkansah, Chin, Hartwick et al.
+
+  Abstract Cognitive performance varies substantially across older adults and declines with aging, yet the neuroimaging features and modelling strategies that best capture this variation remain unclear. Here, we leveraged the large-scale UK Biobank imaging cohort to predict four cognitive assessments from demographic, structural, and functional brain features. We systematically compared classical machine learning models, consisting of regularized linear models and non-linear tree-based models, and deep learning models, consisting of age-guided autoencoders and graph neural networks, within a unified modelling framework. Functional connectivity provided the strongest and most consistent improve...
+
+  `matched: graph neural network, machine learning, neural network, deep learning`
+
+
+- **[Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials](http://arxiv.org/abs/2612.30008v1)**
+  <br>*arXiv | 2026-12-18 | score 27*
+  <br>Haobo Wang, Fan Zheng
+
+  Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different...
+
+  `matched: machine-learned interatomic potential, interatomic potential, graph neural network, molecular dynamics, neural network`
+
+
+- **[Separating Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials](https://doi.org/10.26434/chemrxiv.15013453/v2)**
+  <br>*Crossref | 2026-12-21 | doi:10.26434/chemrxiv.15013453/v2 | score 25*
+  <br>Picha, Boresch
+
+  Relative alchemical free energy calculations usually rely on hybrid topologies, in which the atoms of one molecule are gradually turned into those of another. Machine-learned interatomic potentials (MLIPs) offer no general way to construct such hybrids. For MLIPs, the most direct route to relative free energies is therefore a dual-coordinate (DC) approach: both molecules are present simultaneously, each with its own coordinates and without interacting with each other, while one is decoupled from and the other coupled to the environment. To keep the perturbation local, the two molecules must stay on top of each other. We restrain the position and orientation of each solute by six restraints t...
+
+  `matched: machine-learned interatomic potential, interatomic potential, alchemi`
+
+
+- **[Uni-Macro2: Compact and Accurate Cross-Scale Polymer Deep Learning](https://doi.org/10.26434/chemrxiv.15009049/v3)**
+  <br>*Crossref | 2026-12-21 | doi:10.26434/chemrxiv.15009049/v3 | score 19*
+  <br>Wu, Shan, Zhang
+
+  Polymer properties emerge from interactions across scales, yet most existing polymer models capture either detailed monomer chemistry or explicit polymer structural information, but not both within a unified framework. We present Uni-Macro2, in which two Transformers jointly learn atom-informed monomer semantics and chain topology within a unified framework. Despite its extremely low computational cost and lack of pretraining, Uni-Macro2 achieves state-of-the-art (SOTA) performance on the VIPEA benchmark. To evaluate Uni-Macro2 beyond linear polymers, we construct a molecular dynamics (MD) benchmark of 1,640 data points spanning diverse monomer chemistries and chain topologies. Uni-Macro2 ac...
+
+  `matched: molecular dynamics, deep learning, transformer, benchmark, polymer`
+
+
+- **[A comprehensive benchmark for water with foundation machine learned interatomic potentials](http://arxiv.org/abs/2612.31292v1)**
+  <br>*arXiv | 2026-12-18 | score 17*
+  <br>Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay et al.
+
+  Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, liquid structure, transport, and collective orientational correlations. Agreement with experiment var...
+
+  `matched: interatomic potential, benchmark`
+
+
+- **[PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields](http://arxiv.org/abs/2612.30066v1)**
+  <br>*arXiv | 2026-12-18 | score 14*
+  <br>Shuang Hu, Ruoyu Wang, Yuxiang Gao, Hongyu Wu et al.
+
+  Computational studies of phonon-related properties face two major challenges: the high computational cost of accounting for anharmonicity even in simple bulk crystals, and the expertise required to obtain physically relevant configurations and reference labels in structurally complex systems. Here, we introduce PhononAgent, a framework that combines few-shot fine-tuning of machine-learned force fields (MLFFs) with a large language model (LLM)-based agent. PhononAgent employs fine-tuned MLFFs for force constant evaluation while autonomously orchestrating and adapting phonon calculation workflows without substantial expert intervention. We first benchmark PhononAgent on bulk AgI for anharmonic...
+
+  `matched: large language model, benchmark, crystal, phonon`
+
+
+- **[Active learning in chemical space accelerates sampling of molecules with target physicochemical properties](https://doi.org/10.26434/chemrxiv.15014532/v1)**
+  <br>*Crossref | 2026-12-21 | doi:10.26434/chemrxiv.15014532/v1 | score 13*
+  <br>Korotkevich, Robinson
+
+  Selecting formulation ingredients with suitable physicochemical properties is a central challenge in formulation development due to the large, discrete chemical space of potential candidates. Here, we systematically investigate catalog-based active learning for efficient sampling of molecules with properties within user-defined target ranges. We compare Ridge regression, random forest regression, and Gaussian process regression as surrogate models evaluated on search tasks within critical micelle concentration and aqueous solubility datasets. Model-based acquisition consistently outperformed similarity search and random sampling across six target intervals. Gaussian process regression provid...
+
+  `matched: surrogate model, active learning, dataset`
+
+
+- **[Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials](http://arxiv.org/abs/2612.30420v1)**
+  <br>*arXiv | 2026-12-18 | score 13*
+  <br>Alexander Raßloff, Max Rosenkranz, Tom Schneider, Alexandra Otto et al.
+
+  We design spinodoid metamaterials inversely for fatigue resistance, using an improved Bayesian optimization (BO) framework for the small-data regime. Their smooth, bone-like morphologies vary widely within a design space that is only 4D, which makes them attractive for inverse design. Fatigue resistance is assessed by a ranking parameter based on fatigue indicator parameters, which is expensive to evaluate and thus calls for a data-efficient approach. To quantify the data efficiency of the BO, we compare it on 53 design goals with a global approach that trains a neural-network surrogate once and reuses it to solve any design goal. The BO designs spinodoids that are simultaneously fatigue-res...
+
+  `matched: inverse design`
+
+
+- **[Generative Data Augmentation for Adaptive Surrogate Reliability Models: Addressing Data Scarcity in Pipeline Integrity Assessment](https://doi.org/10.14293/pr2199.005079.v1)**
+  <br>*Crossref | 2026-12-21 | doi:10.14293/pr2199.005079.v1 | score 11*
+  <br>Campbell
+
+  Reliability assessment of buried and in-service pipelines depends on failure and defect data that are costly to collect, unevenly distributed across defect types, and rarely available in the quantities that data-driven models require. Adaptive surrogate models offer a way to predict failure-related quantities such as mean time to failure while limiting the number of expensive evaluations. However, their accuracy remains bound to the coverage and quality of the data on which they are trained. Generative models offer a complementary route: Recent studies show that cross-attention conditional diffusion can synthesize magnetic flux leakage signals and support pipeline defect uncertainty analysis...
+
+  `matched: generative model, surrogate model, magnet`
+
+
+- **[BW-MOL-PRISM: Multi-Modal Molecular Kernel–Graph–Language Learning with Zero-Leakage Cross-ADMET Transfer and In-Silico Lead Discovery for Type 1 Diabetes Beta-Cell Regeneration](https://doi.org/10.26434/chemrxiv.15014528/v1)**
+  <br>*Crossref | 2026-12-21 | doi:10.26434/chemrxiv.15014528/v1 | score 6*
+  <br>Coleman
+
+  Accurate prediction of Absorption, Distribution, Metabolism, Excretion, and Toxicity (ADMET) properties under out-of-distribution Bemis–Murcko scaffold splits remains a central bottleneck in translational small-molecule drug discovery. Existing approaches typically rely on either single-modality descriptor trees or massive foundation models pretrained on proprietary multi-thousand-assay corpora that lack transparent scaffold-level leakage guarantees. We introduce BW-MOL-PRISM, a bio-weighted multi-modal molecular representation and learning framework unifying four complementary inductive biases on a single GPU: (i) molecule-intrinsic 2D/3D geometry (217 RDKit 2D descriptors, 22 medicinal-che...
+
+  `matched: foundation model`
+
+
+---
+
+
 ## 2026-12-20
 
 4 new item(s). Top hit: **Polarizable atomic multipoles for learning long-range electrostatics** (score 25, Nature Communications).
