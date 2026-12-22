@@ -6,6 +6,271 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-22
+
+29 new item(s). Top hit: **Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials** (score 47, Chemical Reviews).
+
+### Journal articles
+
+- **[Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](https://doi.org/10.1021/acs.chemrev.6c00401)**
+  <br>*Chemical Reviews | 2026-12-21 | doi:10.1021/acs.chemrev.6c00401 | score 47*
+  <br>Tsz Wai Ko, Runze Liu, Atul C. Thakur, Zihan Yu
+
+  Machine learning interatomic potentials (MLIPs) have matured from narrow, system-specific models into general-purpose tools that combine near–ab initio accuracy with the scalability of classical IPs, enabling atomistic simulations of diverse materials at length and time scales previously inaccessible to electronic-structure methods. This review provides a comprehensive, practitioner-oriented survey of MLIPs, with an emphasis on architectures, data and training, benchmarking, and application in materials science. We trace the evolution of MLIP architectures from local-environment descriptors and complete basis expansions through graph neural networks to the graph atomic cluster expansion fram...
+
+  `matched: machine learning interatomic potential, interatomic potential, graph neural network, machine learning, neural network, benchmark`
+
+
+- **[Foundation Models and Generative AI for Renewable Energy Systems: A Critical Review and Research Agenda](https://doi.org/10.3390/technologies14120893)**
+  <br>*Technologies | 2026-12-21 | doi:10.3390/technologies14120893 | score 39*
+  <br>Bilel Benjdira
+
+  Foundation models (FMs) and generative artificial intelligence (GenAI) offer new ways to analyze renewable energy data, but their advantages over simpler or task-specific methods remain uncertain. This critical narrative review examines five model families: large language models, diffusion models, variational autoencoders, generative adversarial networks, and graph neural networks. Analyses of solar, wind, and power-grid applications are complemented by studies on storage-coupled systems, renewable hydrogen, materials discovery, and policy analysis. For zero-shot energy forecasting, the review examines whether foundation-model benefits depend on operating conditions: broad pre-training may s...
+
+  `matched: artificial intelligence, graph neural network, large language model, materials discovery, foundation model, diffusion model`
+
+
+- **[Phonon-informed joint flow matching for dynamically stable inorganic crystal discovery](https://doi.org/10.6084/m9.figshare.35446588)**
+  <br>*Figshare | 2026-12-21 | doi:10.6084/m9.figshare.35446588 | score 29*
+  <br>Congsheng Xu
+
+  Discovering viable inorganic crystals requires simultaneous thermodynamic and mechanical stability, yet first-principles phonon screening across chemical spaces remains prohibitive. Existing generative models prioritize static convex-hull proximity while neglecting lattice dynamics: across 180,000 generated proposals from 12 configurations (~99.5% relaxed), 37.6–47.0% of public metastable crystals () fail harmonic stability () under single machine-learning interatomic potentials (MLIPs), and up to 59.1% fail dual-potential confirmation. Here we introduce PhonoFlow, a 177.1-million-parameter multimodal flow-matching transformer trained on 606,449 Alex-MP-20 phonon records (673,833 total) join...
+
+  `matched: interatomic potential, generative model, transformer, inorganic, crystal, phonon`
+
+
+- **[Dataset for "Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets"](https://doi.org/10.5281/zenodo.25501715)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-21 | doi:10.5281/zenodo.25501715 | score 17*
+  <br>Jhionathan de Lima
+
+  This repository provides the datasets presented in the manuscript Configurational clustering before first-principles labeling enables compact machine-learning interatomic potential datasets, available at https://doi.org/10.48550/arXiv.2612.27597. The datasets were generated using the PIkmeans methodology for the development and validation of machine-learning interatomic potentials for four materials: graphene, hexagonal boron nitride (h-BN), diamond, and graphite. For each material, the repository includes the following files: - nep.in: Input file specifying the NEP model configuration and training parameters.- nep.txt: Trained NEP model.- train.xyz: Training dataset containing atomic config...
+
+  `matched: interatomic potential, dataset`
+
+
+- **[Electronic and geometric effects of dual-atom catalysts on C−C coupling: insights from interpretable machine learning](https://www.nature.com/articles/s41524-026-02430-1)**
+  <br>*npj Computational Materials | 2026-12-22 | doi:10.1038/s41524-026-02430-1 | score 15*
+
+  `matched: machine learning, catalyst`
+
+
+- **[Generative AI as a Catalyst for Student-Centered and Self-Regulated Learning in Higher Education](https://doi.org/10.4018/979-8-3373-9459-6.ch003)**
+  <br>*Advances in Computational Intelligence and Robotics | 2026-12-22 | doi:10.4018/979-8-3373-9459-6.ch003 | score 15*
+  <br>Saha, Singh
+
+  This chapter explores how generative artificial intelligence (GenAI) may be used as a catalyst of student-centered and self-regulated learning in higher education. It is based on constructivist, self-determination, and self-regulated learning theories and examines how GenAI facilitates personalized learning, adaptive content generation, formative feedback, Metacognitive scaffolding, and reflective practice. The discussion refers to GenAI ability to improve the learner autonomy, strategic planning, self-monitoring and adaptive self-evaluation with the significance of balance between the technological support and independence. Ethical issues, such as an academic honesty problem, data confident...
+
+  `matched: artificial intelligence, generative ai, catalyst`
+
+
+- **[From MOF Sensor Responses toward Field Decisions: Machine Learning for Decentralized Chemical Analysis](https://doi.org/10.1016/j.trac.2026.119384)**
+  <br>*TrAC Trends in Analytical Chemistry | 2026-12-22 | doi:10.1016/j.trac.2026.119384 | score 13*
+  <br>Zhang, Fu, Yang, Limjuco et al.
+
+  `matched: machine learning, mof`
+
+
+- **[An on-demand inverse design method for curvilinearly stiffened cylindrical shells subjected to local axial compression](https://doi.org/10.1016/j.tws.2026.116180)**
+  <br>*Thin-Walled Structures | 2026-12-22 | doi:10.1016/j.tws.2026.116180 | score 13*
+  <br>Xu, Jiao, Yao, Huang et al.
+
+  `matched: inverse design`
+
+
+- **[Generative AI and Knowledge Co-Creation](https://doi.org/10.4018/979-8-3373-9459-6.ch002)**
+  <br>*Advances in Computational Intelligence and Robotics | 2026-12-22 | doi:10.4018/979-8-3373-9459-6.ch002 | score 12*
+  <br>Nguyen
+
+  Generative artificial intelligence is reshaping creativity, learning, and knowledge co-creation across contemporary learning and work contexts. In hybrid environments that combine digital and face to face interaction, generative AI functions as a mediating agent in creative and collaborative practice rather than merely a tool for efficiency. This chapter examines generative AI as a catalyst for creativity and knowledge co-creation, not a substitute for human imagination or judgment. Drawing on theories of creativity, distributed cognition, activity systems, and ethical AI, it introduces an Augmented Creativity framework to conceptualize human-AI collaboration across stages of inspiration, id...
+
+  `matched: artificial intelligence, generative ai, catalyst`
+
+
+- **[Electric field–skin interface engineering in electrically assisted transdermal drug delivery: mechanisms, materials design, and intelligent control](https://doi.org/10.1016/j.matdes.2026.117893)**
+  <br>*Materials &amp; Design | 2026-12-22 | doi:10.1016/j.matdes.2026.117893 | score 11*
+  <br>Yang, Chen, Han, Zhang et al.
+
+  `matched: materials design`
+
+
+- **[Protocol Rather Than Accuracy Limits Ionic Conductivity from Machine-Learning Potentials](https://doi.org/10.1021/acs.jctc.6c01718)**
+  <br>*Journal of Chemical Theory and Computation | 2026-12-21 | doi:10.1021/acs.jctc.6c01718 | score 10*
+  <br>Fuming Wu, Wenda Zhang, Yujie Cheng, Ding Zhang
+
+  Halide solid electrolytes are among the most intensively pursued sodium-ion conductors, with chloride, amorphous and high-entropy compositions reaching 10-3 S/cm, and machine-learning interatomic potentials (MLIPs) are now widely used to obtain their transport properties. A predicted conductivity, however, is often limited not by the potential's global accuracy - the energy and force errors on a held-out set - but by the protocol built around it. We separate three protocol decisions and make each measurable. First, transition-state-aware correction: 150 density-functional-theory single points that deliberately include nudged-elastic-band (NEB) images cut the transition-state relative-energy...
+
+  `matched: interatomic potential, electrolyte`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)](http://arxiv.org/abs/2612.33421v1)**
+  <br>*arXiv | 2026-12-20 | score 24*
+  <br>Igor Gabriel Ito Iwakiri, Luana P. Queiroz, Rafael Bessa Loureiro, Nuno M. Delgado et al.
+
+  The development of solid-state electrolytes (SSEs) is increasingly driven by data-centric screening and machine-learning approaches, yet the experimental conductivity record remains difficult to reuse at scale because it is fragmented and often not machine-linkable to a specific crystal structure. Generalist databases such as the Materials Project (MP) provide curated structures and computed descriptors, but typically lack experimentally measured ionic conductivities. Conversely, specialist SSE datasets curate conductivity measurements but frequently provide only coarse or inconsistent structural descriptors (e.g. family labels, space group), leaving it ambiguous which polymorph a reported c...
+
+  `matched: solid-state electrolyte, materials project, electrolyte, crystal, dataset`
+
+
+- **[Machine-Learned Polymorph Energetics and Phase Selection in Hafnia](http://arxiv.org/abs/2612.34090v1)**
+  <br>*arXiv | 2026-12-21 | score 23*
+  <br>Sukriti Manna, Shola Folarin, Sraddha Agrawal, Abibat Adekoya-Olowofela et al.
+
+  Hafnium oxide (HfO2) is a leading silicon-compatible ferroelectric, but which polymorph forms in a device depends on energy differences of a few meV per atom that shift with strain, field, and temperature. Machine-learned interatomic potentials promise to resolve this competition at density-functional accuracy, yet whether that accuracy yields correct phase prediction has rarely been tested. We test it with an equivariant message-passing potential (MACE) trained on density-functional theory (DFT) data from the Perdew-Burke-Ernzerhof (PBE) functional. For structures outside its training set, the model reproduces DFT polymorph energies with a mean absolute error (MAE) of 0.8 meV/atom, phase-cr...
+
+  `matched: machine-learned interatomic potential, interatomic potential, equivariant, dft`
+
+
+- **[Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery](http://arxiv.org/abs/2612.33361v1)**
+  <br>*arXiv | 2026-12-20 | score 23*
+  <br>Jiaqi Wan, Zhennan Zhang, Haoting Zhang, Junjie Wang et al.
+
+  Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone...
+
+  `matched: crystal structure prediction, materials discovery, crystal`
+
+
+- **[Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity](http://arxiv.org/abs/2612.33792v1)**
+  <br>*arXiv | 2026-12-21 | score 19*
+  <br>Muhammad Nawaz Qaisrani, Jonas Hänseroth, Mark E. Tuckerman, Christian Dreßler
+
+  Hydroxide ions move through water largely by proton transfer, but successive transfers often cancel one another. Such cancellation may matter most where water is scarce, as in concentrated alkaline electrolytes and poorly hydrated anion-exchange membranes (AEMs), where hydroxide diffusion slows sharply. It is unclear how much of this slowdown comes from less frequent transfers and how much from stronger cancellation. We analyze multi-nanosecond simulations with machine-learned interatomic potentials of near first-principles accuracy for aqueous KOH at six concentrations (0.56-17.89 M, 333 K) and an AEM at six hydration levels (lambda = 5-50 aqueous oxygens per cationic group, 350 K). We comp...
+
+  `matched: machine-learned interatomic potential, interatomic potential, electrolyte`
+
+
+- **[FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation](http://arxiv.org/abs/2612.31873v1)**
+  <br>*arXiv | 2026-12-19 | score 19*
+  <br>Haowei Hua, Wanyu Lin
+
+  Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source distribution that enables elemental family control thr...
+
+  `matched: materials discovery, generative model, crystal`
+
+
+- **[MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters](http://arxiv.org/abs/2612.34656v1)**
+  <br>*arXiv | 2026-12-21 | score 18*
+  <br>Vikas Tiwari, Rishu, Vishwas Tiwari, Tarak Karmakar
+
+  Monolayer-protected metal nanoclusters exhibit diverse structural and functional properties, yet their chemical complexity and limited reference data hinder the development of transferable machine-learning interatomic potentials. Here we introduce MACE-MPC, a transferable short-range machine-learning potential trained on a chemically diverse dataset of Au-, Ag- and Cu-based nanoclusters, heterometallic compositions, and diverse ligand chemistries. Reference configurations were generated with an active-learning workflow that combines machine-learning molecular dynamics with locality-sensitive-hashing selection of structurally distinct configurations. On a held-out test set comprising 98 MPCs,...
+
+  `matched: interatomic potential, molecular dynamics, dataset`
+
+
+- **[Agentic Nanoindentation](http://arxiv.org/abs/2612.35516v1)**
+  <br>*arXiv | 2026-12-21 | score 18*
+  <br>Vivek Chawla, Prasad Iyer, Yang Ho, Ryan R. Wixom et al.
+
+  Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomous experimentation. We apply this capability to nanoindentation, where material hardness and modulus can be extracted by Oliver-Pharr analysis from every load-displacement curve, even when pile-up, thermal drift, indentation size effects, or spatial heterogeneity confound interpretation. We develop an agentic nanoindenter in which an LLM agent plans, executes, and analyzes campaigns on a Bruker TI 990 through the open-source Atlas harness. We evaluate four open-weight and proprietary LLMs on seven emulator-based benc...
+
+  `matched: large language model, self-driving lab, open-source, agentic`
+
+
+- **[Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](http://arxiv.org/abs/2612.34393v1)**
+  <br>*arXiv | 2026-12-21 | score 17*
+  <br>Tao Xia, Qiangqiang Gu
+
+  Machine learning of electronic Hamiltonians commonly relies on $E(3)$-equivariant neural networks to predict Kohn--Sham Hamiltonian matrix elements in localized atomic-orbital bases. However, in nonorthogonal bases, electronic spectra depend jointly on the Hamiltonian matrix $H$ and the overlap matrix $S$. Even sub-meV errors in the predicted elements of $H$ can be dramatically amplified by an ill-conditioned $S$, leading to substantial spectral distortions and spurious in-gap states. Paradoxically, enlarging the orbital basis to improve first-principles accuracy can further exacerbate the ill-conditioning of $S$. Here we introduce DeePTB-V, an equivariant framework that learns the Kohn--Sha...
+
+  `matched: machine learning, neural network, deep learning, equivariant`
+
+
+- **[Federated Learning for Atom-Wise Chemical Property Prediction: Effects of Dataset Size and Data Heterogeneity in NMR Shift Prediction](https://doi.org/10.26434/chemrxiv.15006850/v2)**
+  <br>*Crossref | 2026-12-22 | doi:10.26434/chemrxiv.15006850/v2 | score 14*
+  <br>Kuhn, Kara, Altındağ
+
+  Purpose: Federated learning (FL) is an established method to preserve privacy of training data in machine learning. Chemical data, often in a pharmaceutical context, have also been used for FL. So far, this has concentrated on per-molecule data. In this paper, we use per-atom data, specifically nuclear magnetic resonance (NMR) data, and examine the quality of the results obtained. Furthermore, we study how the number of overall data used for training influences the results. Methods: We use a deep-learning based neural network model to predict NMR shifts. We run this centralized and in a federated learning setting using FedN with random and skewed data distribution. For comparison, we also us...
+
+  `matched: machine learning, neural network, dataset, magnet`
+
+
+- **[SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](http://arxiv.org/abs/2612.35441v1)**
+  <br>*arXiv | 2026-12-21 | score 14*
+  <br>Kevin Zhang, Magnus Ma, Luke Menezes, Yutong Liu et al.
+
+  Self-driving laboratories (SDLs) produce materials in large batches and require fast, automated characterization to match their high throughput. Scanning electron microscopy (SEM) is a popular and fundamental technique for surface morphology analysis, making autonomous SEM an attractive solution for high-throughput characterization. However, because focus and astigmatism must be tuned before every micrograph capture, autonomous SEM depends on reliable autofocus and automated stigmator correction (autostig). Existing autofocus and autostig methods are largely calibrated on reference standard specimens or developed in simulation, and the only public SEM aberration dataset consists of isolated...
+
+  `matched: self-driving lab, dataset`
+
+
+- **[Measuring progress in embodied AI for autonomous scientific experimentation](http://arxiv.org/abs/2612.35038v1)**
+  <br>*arXiv | 2026-12-21 | score 14*
+  <br>Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen et al.
+
+  Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of...
+
+  `matched: artificial intelligence, self-driving lab, benchmark`
+
+
+- **[Curvature-adaptive equivariant neural surrogate for cross-scale hydrodynamics and topological shape design](https://doi.org/10.21203/rs.3.rs-12208903/v1)**
+  <br>*Crossref | 2026-12-22 | doi:10.21203/rs.3.rs-12208903/v1 | score 13*
+  <br>Zhao
+
+  Abstract Predicting macroscopic physical functionals directly from arbitrary three-dimensional geometries across dynamical regimes remains a central challenge in scientific machine learning. Volumetric neural operators and PDE-residual surrogates reconstruct dense interior fields only to integrate them over surfaces compounding quadrature errors that obscure weak transverse forces whereas direct load regressors remain restricted to fixed topologies, uniform point budgets or dimensional inputs that break under spatial scaling. Here we introduce CurvNet, a mesh-free, curvature-adaptive and O(2)-equivariant neural surrogate mapping watertight surface point clouds directly to unsteady three-dime...
+
+  `matched: machine learning, equivariant`
+
+
+- **[Ab initio learning of electronic ground states and responses](http://arxiv.org/abs/2612.34181v1)**
+  <br>*arXiv | 2026-12-21 | score 11*
+  <br>Tianyu Zhang, Roy Liu, Tong Su, Yongqiang Cheng et al.
+
+  Electronic structure underlies many materials properties and provides a fundamental basis for understanding and discovering materials. Ab initio methods such as density functional theory (DFT) and density functional perturbation theory (DFPT) provide predictive access to electronic ground states and their responses, but their computational cost limits the exploration of vast configurational and compositional spaces, a challenge further amplified by generative models. Here, we introduce Implicit Neural Electronic Structure (INES), a framework for the ab initio learning of electronic ground states and first-order responses directly from the governing variational and perturbative equations, wit...
+
+  `matched: density functional theory, generative model, dft`
+
+
+- **[Structural origin of the positive sound dispersion in liquid iron](http://arxiv.org/abs/2612.33019v1)**
+  <br>*arXiv | 2026-12-20 | score 10*
+  <br>Noel Jakse, Andreas Meyer
+
+  In order to interpret the positive sound dispersion (PSD) in liquid iron first-principles spin-polarized molecular dynamics are performed to train a machine-learning interatomic potential, enabling simulations of liquid Fe near melting with large cells to extend the longitudinal dispersion down to $q = 0.118\text{ Å}^{-1}$, where calculated frequencies agree closely with inelastic X-ray scattering. A good agreement with self-diffusion coefficient and static structure factor obtained from neutron scattering is equally realized. Common-neighbor analysis shows that the persistence time $τ$ of local icosahedral environments is comparable to the inverse longitudinal frequency near PSD onset $ω_Lτ...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[Chemistry-aware in-context learning enables low-data molecular property prediction](https://doi.org/10.26434/chemrxiv.15014752/v1)**
+  <br>*Crossref | 2026-12-22 | doi:10.26434/chemrxiv.15014752/v1 | score 8*
+  <br>Chitturi, Frick, Elbrecht, Ookhin et al.
+
+  Accurately predicting molecular properties from limited experimental data is a central challenge in medicinal chemistry. Each campaign explores a small region of chemical space, thus it is difficult to balance the transfer of global molecular knowledge with adaptation to locally generated data. Recent advances in tabular foundation models (TFMs) enable predictions from small general datasets without task-specific training. However, how to incorporate chemical domain knowledge into these general-purpose models remains an open question. Here, we introduce MolecularICL, a three-pronged approach to adapting in-context learning to molecular property prediction: a chemistry-specific pretraining pr...
+
+  `matched: foundation model, dataset`
+
+
+- **[Foundation force fields as thermodynamic potentials](http://arxiv.org/abs/2612.32585v1)**
+  <br>*arXiv | 2026-12-19 | score 8*
+  <br>Samuel Sahel-Schackis, Ken-ichi Nomura, Aiichiro Nakano, Matthias F. Kling et al.
+
+  Universal machine-learned force fields predict ground-state properties across the periodic table at near density functional theory accuracy. However, experiments impose conditions such as added charge, hot electrons, and applied fields, each currently requiring a purpose-built model. We introduce DIAL, a Differentiable Input Adapter for Learned potentials, which feeds any number of scalar or vector conditions into a pretrained equivariant network through fine-tuning. The resulting model is a thermodynamic potential of experimental conditions: its derivatives give the response to each condition, and its mixed derivatives the couplings between them, which separate models cannot capture. Respon...
+
+  `matched: density functional theory, equivariant`
+
+
+- **[What Do Foundation Potentials Know About XANES and EXAFS?](http://arxiv.org/abs/2612.32636v1)**
+  <br>*arXiv | 2026-12-19 | score 7*
+  <br>Xiangyu Yin, Nina Andrejevic, Juanjuan Huang, Shelly Kelly et al.
+
+  Foundation interatomic potentials are becoming a unified representation of atomic structure, but what they capture remains unclear. X-ray absorption spectroscopy (XAS) can offer a direct test of what these models learn. The near-edge region (XANES) of XAS is sensitive to local chemical environment, while the extended fine structure (EXAFS) depends on precise interatomic geometry. In this study, we train one multilayer perceptron (MLP) per region to predict simulated K-edge XANES and EXAFS of eight transition metals from frozen features of three foundation potentials, neighbor distances around each absorber atom, and multiple-scattering paths. With these inputs, all MLPs outperform a graph ne...
+
+  `matched: interatomic potential`
+
+
+### Industry labs and code releases
+
+- **[NVIDIA/nvalchemi-toolkit v0.4.0](https://github.com/NVIDIA/nvalchemi-toolkit/releases/tag/v0.4.0)**
+  <br>*GitHub: NVIDIA/nvalchemi-toolkit | 2026-12-22 | score 22*
+  <br>Code release
+
+  NVIDIA ALCHEMI Toolkit 0.4.0 adds in-flight batching and distributed execution for NEB paths, fixes CUDA graph replay for molecular dynamics, and improves reliability in distributed simulations. ### Highlights - **Batched reaction paths.** Nudged elastic band (NEB) runs can replace completed paths while the remaining paths continue optimizing. Use `NEB.run(sampler=..., sinks=...)` with `SizeAwareSampler(by_group=True)` for single-device batching. `DistributedPipeline` transfers whole paths between stages and preserves optimizer state. - **CUDA graph replay.** NVE velocity Verlet and `NVTLangevin` now replay both integration half-steps. Langevin draws fresh noise on each replay and saves its...
+
+  `matched: molecular dynamics, alchemi`
+
+
+---
+
+
 ## 2026-12-21
 
 19 new item(s). Top hit: **CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous C** (score 50, Crossref).
