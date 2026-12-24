@@ -1,6 +1,6 @@
 # Needs data - awaiting further input
 
-Generated 2026-12-23. Every field below was blank in the automated sources. Fill any of them in `manual_data.json` and rerun `python build_summary.py`; your values take priority and are never overwritten.
+Generated 2026-12-24. Every field below was blank in the automated sources. Fill any of them in `manual_data.json` and rerun `python build_summary.py`; your values take priority and are never overwritten.
 
 ```jsonc
 // manual_data.json
@@ -40,7 +40,7 @@ Generated 2026-12-23. Every field below was blank in the automated sources. Fill
 | **Voronoi RF** | Phonon kSRME, Geometry-opt RMSD | [10.1103/PhysRevB.96.024104](https://doi.org/10.1103/PhysRevB.96.024104) | [repo](https://github.com/janosh/matbench-discovery) |
 | **ALIGNN FF** | Accuracy (%), MAE (meV/atom), RMSE (meV/atom), F1, R2, Phonon kSRME, Geometry-opt RMSD, Parameter count | [10.1039/D2DD00096B](https://doi.org/10.1039/D2DD00096B) | [repo](https://github.com/usnistgov/alignn) |
 
-## Studies with no numeric performance figure (1508 of 1635)
+## Studies with no numeric performance figure (1524 of 1651)
 
 These need a human to open the paper and read the results table. Highest value first: studies that already name a model and a material, so only the number is missing.
 
@@ -95,7 +95,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [ML-COHP: predicting bond descriptors using latent space of a universal interatomic potentials](http://arxiv.org/abs/2610.40445v1) | MACE | 2D material | DFT, MLIP | 2026-10-29 | [link](http://arxiv.org/abs/2610.40445v1) |
 | [Accuracy, Reliability, and Efficiency of a MACE Machine-Learning Interatomic Potential for Aspirin: A Reproducible Bench](https://doi.org/10.26434/chemrxiv.15011308/v1) | MACE | C9H8O4 | DFT, MD, MLIP | 2026-10-30 | [10.26434/chemrxiv.15011308/v1](https://doi.org/10.26434/chemrxiv.15011308/v1) |
 | [Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reac](http://arxiv.org/abs/2610.41932v1) | MatterGen | catalyst, alloy |  | 2026-10-30 | [link](http://arxiv.org/abs/2610.41932v1) |
-| [Data and code for: Universal machine-learning interatomic potentials reduce magnetostructural energetics to elasticity: ](https://doi.org/10.5281/zenodo.23864936) | SevenNet-0, MACE-MP-0, MatterSim, CHGNet, M3GNet, GRACE | magnetic material | DFT, MLIP | 2026-11-01 | [10.5281/zenodo.23864936](https://doi.org/10.5281/zenodo.23864936) |
+| [Data and code for: Universal machine-learning interatomic potentials reduce magnetostructural energetics to elasticity: ](https://doi.org/10.5281/zenodo.23864936) | SevenNet-0, MACE-MP-0, MatterSim, M3GNet, CHGNet, GRACE | magnetic material | DFT, MLIP | 2026-11-01 | [10.5281/zenodo.23864936](https://doi.org/10.5281/zenodo.23864936) |
 | [Isothermal-Isobaric Molecular Dynamics with a Foundation Interatomic Potential in LAMMPS across NVIDIA and Intel GPUs](https://doi.org/10.48550/arxiv.2611.03892) | UMA | FP64 | MD, MLIP | 2026-11-02 | [10.48550/arxiv.2611.03892](https://doi.org/10.48550/arxiv.2611.03892) |
 | [Data and trained machine learning interatomic potentials supporting publication "Modeling the inner electric double laye](https://doi.org/10.5281/zenodo.18865584) | GRACE, MACE, eSEN | OC25 | DFT, MLIP | 2026-11-02 | [10.5281/zenodo.18865584](https://doi.org/10.5281/zenodo.18865584) |
 | [Quantifying out-of-distribution data severity with Wasserstein distances: benchmarking large language models for alloy p](http://arxiv.org/abs/2611.03767v1) | Gemini | alloy |  | 2026-11-02 | [link](http://arxiv.org/abs/2611.03767v1) |
@@ -159,6 +159,8 @@ These need a human to open the paper and read the results table. Highest value f
 | [MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters](https://doi.org/10.48550/arxiv.2612.34656) | MACE | 2D material | DFT, AIMD, MD, MLIP | 2026-12-21 | [10.48550/arxiv.2612.34656](https://doi.org/10.48550/arxiv.2612.34656) |
 | [Separating Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned ](https://doi.org/10.26434/chemrxiv.15013453/v2) | MACE | molecule / organic, OFF23 | MLIP, free energy | 2026-12-21 | [10.26434/chemrxiv.15013453/v2](https://doi.org/10.26434/chemrxiv.15013453/v2) |
 | [Machine-Learned Polymorph Energetics and Phase Selection in Hafnia](http://arxiv.org/abs/2612.34090v1) | MACE | oxide, HfO2 | PBE, DFT, MLIP | 2026-12-21 | [link](http://arxiv.org/abs/2612.34090v1) |
+| [Charge-density-wave phase transitions in monolayer 1 T − Ta S 2 from universal machine learning molecular dynamics](https://doi.org/10.1103/jw3d-3l9q) | UMA | 2D material, sulfide | DFT, MD, phonons, MLIP | 2026-12-23 | [10.1103/jw3d-3l9q](https://doi.org/10.1103/jw3d-3l9q) |
+| [From Local Potential-Surface Error to Catalytic Observables: Machine-Checked Transfer Bounds for Saddle Persistence, Cor](https://doi.org/10.5281/zenodo.25580954) | Gemini | catalyst, oxide | Monte Carlo, MLIP | 2026-12-24 | [10.5281/zenodo.25580954](https://doi.org/10.5281/zenodo.25580954) |
 | [Universal Thermodynamic Interatomic Potentials for Crystalline Materials](http://arxiv.org/abs/2608.14502v1) | UMA |  | MD, MLIP, free energy | 2026-08-14 | [link](http://arxiv.org/abs/2608.14502v1) |
 | [GRACE-OFF: A machine-learned interatomic potential for organic liquids using the GRACE architecture](https://doi.org/10.26434/chemrxiv.15001529/v2) | GRACE, MACE |  | MLIP | 2026-08-18 | [10.26434/chemrxiv.15001529/v2](https://doi.org/10.26434/chemrxiv.15001529/v2) |
 | [How AI Coding Agents Can Unlock Materials Simulation with NVIDIA ALCHEMI Toolkit](https://developer.nvidia.com/blog/how-ai-coding-agents-can-unlock-materials-simulation-with-nvidia-alchemi-toolkit/) | ALCHEMI |  |  | 2026-08-18 | [link](https://developer.nvidia.com/blog/how-ai-coding-agents-can-unlock-materials-simulation-with-nvidia-alchemi-toolkit/) |
@@ -167,7 +169,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Data-Efficient and Fast Machine Learning Molecular Dynamics through Integrated Active Learning and Knowledge Distillatio](https://doi.org/10.1021/acs.jctc.6c00917) | DeePMD, MACE |  | DFT, MD, MLIP | 2026-08-21 | [10.1021/acs.jctc.6c00917](https://doi.org/10.1021/acs.jctc.6c00917) |
 | [Accurate and Efficient NMR Crystallography through Machine-Learning Geometry Optimization and Shielding Prediction](https://doi.org/10.1021/acs.jpclett.6c02446) | UMA |  | PBE, hybrid DFT, DFT | 2026-08-21 | [10.1021/acs.jpclett.6c02446](https://doi.org/10.1021/acs.jpclett.6c02446) |
 | [FastMD](https://doi.org/10.5281/zenodo.22051980) | CHGNet, ALIGNN |  | MD, MLIP | 2026-08-22 | [10.5281/zenodo.22051980](https://doi.org/10.5281/zenodo.22051980) |
-| [PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation](https://doi.org/10.1088/3050-287x/ae9ee4) | MatterSim, MatterGen |  | phonons | 2026-08-26 | [10.1088/3050-287x/ae9ee4](https://doi.org/10.1088/3050-287x/ae9ee4) |
+| [PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation](https://doi.org/10.1088/3050-287x/ae9ee4) | MatterGen, MatterSim |  | phonons | 2026-08-26 | [10.1088/3050-287x/ae9ee4](https://doi.org/10.1088/3050-287x/ae9ee4) |
 | [Grain-Boundary Premelting in High-Entropy Transition Metal Carbides](https://doi.org/10.48550/arxiv.2608.27273) | MACE |  | MD, Monte Carlo, MLIP | 2026-08-27 | [10.48550/arxiv.2608.27273](https://doi.org/10.48550/arxiv.2608.27273) |
 | [GMD Task 4 composition-support audit - structures and public-checkpoint predictions](https://doi.org/10.5281/zenodo.22215787) | NequIP, MACE |  | DFT, MLIP | 2026-08-31 | [10.5281/zenodo.22215787](https://doi.org/10.5281/zenodo.22215787) |
 | [Realistic Simulations of Energy Materials Using Foundation Models and Electrode-Potential Learning](https://doi.org/10.26434/chemrxiv.15007895/v2) | SevenNet |  | DFT, MLIP | 2026-08-31 | [10.26434/chemrxiv.15007895/v2](https://doi.org/10.26434/chemrxiv.15007895/v2) |
@@ -198,7 +200,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Enhancing the Efficiency and Flexibility of AutoMeKin: Integrating ORCA and Machine-Learning Potentials](https://doi.org/10.1021/acs.jctc.6c01565) | MACE, UMA |  | DFT, MLIP | 2026-10-06 | [10.1021/acs.jctc.6c01565](https://doi.org/10.1021/acs.jctc.6c01565) |
 | [Targeted fine-tuning of machine-learning interatomic potentials for phonons and phase transitions](https://www.nature.com/articles/s41524-026-02338-w) | MACE |  | DFT, phonons, MLIP | 2026-10-07 | [10.1038/s41524-026-02338-w](https://doi.org/10.1038/s41524-026-02338-w) |
 | [Improved electrostatic machine learning embedding ML/MM scheme for a phosphoryl transfer reaction](https://doi.org/10.26434/chemrxiv.15010047/v1) | MACE |  | DFT, free energy | 2026-10-07 | [10.26434/chemrxiv.15010047/v1](https://doi.org/10.26434/chemrxiv.15010047/v1) |
-| [Assessing the Reliability of Foundational Machine Learning Potentials for Evaluating the Veracity of the Crystallography](https://doi.org/10.48550/arxiv.2610.11246) | CHGNet, M3GNet |  | MLIP | 2026-10-08 | [10.48550/arxiv.2610.11246](https://doi.org/10.48550/arxiv.2610.11246) |
+| [Assessing the Reliability of Foundational Machine Learning Potentials for Evaluating the Veracity of the Crystallography](https://doi.org/10.48550/arxiv.2610.11246) | M3GNet, CHGNet |  | MLIP | 2026-10-08 | [10.48550/arxiv.2610.11246](https://doi.org/10.48550/arxiv.2610.11246) |
 | [SAMSON MLIP Visualizer](https://doi.org/10.5281/zenodo.23243373) | AIMNet2, DeePMD, MACE, UMA |  | MLIP | 2026-10-08 | [10.5281/zenodo.23243373](https://doi.org/10.5281/zenodo.23243373) |
 | [mlmm-toolkit](https://doi.org/10.5281/zenodo.23316379) | AIMNet2, MACE, UMA |  | DFT, MLIP | 2026-10-12 | [10.5281/zenodo.23316379](https://doi.org/10.5281/zenodo.23316379) |
 | [Foundation-Model Supervision of Distilled Potentials for Million-Atom Molecular Dynamics](http://arxiv.org/abs/2610.23371v1) | MACE-MPA-0 |  | MD, MLIP | 2026-10-16 | [link](http://arxiv.org/abs/2610.23371v1) |
@@ -217,7 +219,7 @@ These need a human to open the paper and read the results table. Highest value f
 | [Exploring Energy Landscapes for Functional Materials: Ga vacancies in $β$-Ga$_{2}$O$_{3}$](http://arxiv.org/abs/2611.19365v1) | NequIP |  |  | 2026-11-14 | [link](http://arxiv.org/abs/2611.19365v1) |
 | [Dynamics and transport in LiF using classical and machine learned interatomic potentials](http://arxiv.org/abs/2611.21900v1) | MACE |  | MD, MLIP | 2026-11-16 | [link](http://arxiv.org/abs/2611.21900v1) |
 | [Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale](http://arxiv.org/abs/2611.21116v1) | UMA |  | MLIP | 2026-11-16 | [link](http://arxiv.org/abs/2611.21116v1) |
-| [Local topology hallucinations in universal machine-learned interatomic potentials](http://arxiv.org/abs/2611.21489v1) | CHGNet, M3GNet, MACE |  | MLIP | 2026-11-16 | [link](http://arxiv.org/abs/2611.21489v1) |
+| [Local topology hallucinations in universal machine-learned interatomic potentials](http://arxiv.org/abs/2611.21489v1) | M3GNet, CHGNet, MACE |  | MLIP | 2026-11-16 | [link](http://arxiv.org/abs/2611.21489v1) |
 | [Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs](http://arxiv.org/abs/2611.20585v1) | ALIGNN |  |  | 2026-11-16 | [link](http://arxiv.org/abs/2611.20585v1) |
 | [Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction](https://doi.org/10.48550/arxiv.2611.22140) | MatterGen, Orb |  | DFT, MLIP | 2026-11-17 | [10.48550/arxiv.2611.22140](https://doi.org/10.48550/arxiv.2611.22140) |
 | [Efficient Machine Learning Interatomic Potentials](https://doi.org/10.48550/arxiv.2611.22444) | GRACE |  | MLIP | 2026-11-17 | [10.48550/arxiv.2611.22444](https://doi.org/10.48550/arxiv.2611.22444) |
@@ -756,7 +758,16 @@ These need a human to open the paper and read the results table. Highest value f
 | [Generative AI as a Catalyst for Student-Centered and Self-Regulated Learning in Higher Education](https://doi.org/10.4018/979-8-3373-9459-6.ch003) |  | catalyst |  | 2026-12-22 | [10.4018/979-8-3373-9459-6.ch003](https://doi.org/10.4018/979-8-3373-9459-6.ch003) |
 | [From MOF Sensor Responses toward Field Decisions: Machine Learning for Decentralized Chemical Analysis](https://doi.org/10.1016/j.trac.2026.119384) |  | MOF |  | 2026-12-22 | [10.1016/j.trac.2026.119384](https://doi.org/10.1016/j.trac.2026.119384) |
 | [Electronic and geometric effects of dual-atom catalysts on C−C coupling: insights from interpretable machine learning](https://www.nature.com/articles/s41524-026-02430-1) |  | catalyst |  | 2026-12-22 | [10.1038/s41524-026-02430-1](https://doi.org/10.1038/s41524-026-02430-1) |
+| [MicroSegAPT: multiscale, multitask atom-wise segmentation of precipitates, chemical order, and solute clusters in atom p](http://arxiv.org/abs/2612.37851v1) |  | alloy |  | 2026-12-22 | [link](http://arxiv.org/abs/2612.37851v1) |
+| [Revisiting special quasirandom structures and small sets of ordered structures](http://arxiv.org/abs/2612.37977v1) |  | alloy | DFT, MLIP | 2026-12-22 | [link](http://arxiv.org/abs/2612.37977v1) |
+| [Machine learning interatomic potentials for energy materials and catalysis](https://doi.org/10.1039/9781837073191-00041) |  | solid electrolyte, catalyst, surface / slab | DFT, MLIP | 2026-12-23 | [10.1039/9781837073191-00041](https://doi.org/10.1039/9781837073191-00041) |
+| [Lattice Distortion of High-Entropy Oxides from Atomic Simulations](https://doi.org/10.1021/acs.jpclett.6c03492) |  | perovskite, oxide | MLIP | 2026-12-23 | [10.1021/acs.jpclett.6c03492](https://doi.org/10.1021/acs.jpclett.6c03492) |
 | [Microstructure-Driven Machine Learning for Designing Metastable β Titanium Alloys with Superior Strength-Ductility Syner](https://doi.org/10.1016/j.tramat.2026.100462) |  | alloy |  | 2026-12-23 | [10.1016/j.tramat.2026.100462](https://doi.org/10.1016/j.tramat.2026.100462) |
+| [Toward autonomous curation of large-scale thermoelectric plot data](http://arxiv.org/abs/2612.39387v1) |  | thermoelectric |  | 2026-12-23 | [link](http://arxiv.org/abs/2612.39387v1) |
+| [Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Mol](http://arxiv.org/abs/2612.38193v1) |  | catalyst, oxide | DFT, MD, MLIP | 2026-12-23 | [link](http://arxiv.org/abs/2612.38193v1) |
+| [The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learnin](https://doi.org/10.1515/jpm-2026-0276) |  | PI3K | MD | 2026-12-24 | [10.1515/jpm-2026-0276](https://doi.org/10.1515/jpm-2026-0276) |
+| [Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to A](https://doi.org/10.1021/acsanm.6c03788) |  | surface / slab, ZrO2 | DFT, MLIP | 2026-12-24 | [10.1021/acsanm.6c03788](https://doi.org/10.1021/acsanm.6c03788) |
+| [Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning](https://doi.org/10.26434/chemrxiv.15014879/v1) |  | Hf5CuSn3, K2UF6, LaFe4P12, HfCuSi2 |  | 2026-12-24 | [10.26434/chemrxiv.15014879/v1](https://doi.org/10.26434/chemrxiv.15014879/v1) |
 | [Machine Learning Hamiltonians for Topological Surface State Prediction and Visualization](https://doi.org/10.5281/zenodo.24709450) |  | Co3Sn2S2 | tight-binding | 2026-12-27 | [10.5281/zenodo.24709450](https://doi.org/10.5281/zenodo.24709450) |
 | [First-principles investigation of Sb-substitution into a BN monolayer exhibiting bandgap narrowing, reduced work functio](https://doi.org/10.1039/d6na00754f) |  | 2D material, nitride | PBE+U, PBE, HSE06, DFT | 2027-01-01 | [10.1039/d6na00754f](https://doi.org/10.1039/d6na00754f) |
 | [Machine-learning forcefield molecular dynamics simulations of TMAO zwitterion solvation](https://doi.org/10.1039/d6cp02437h) |  | oxide | MD | 2027-01-01 | [10.1039/d6cp02437h](https://doi.org/10.1039/d6cp02437h) |
@@ -1539,16 +1550,21 @@ These need a human to open the paper and read the results table. Highest value f
 | [Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response](http://arxiv.org/abs/2612.34393v1) |  |  | DFT | 2026-12-21 | [link](http://arxiv.org/abs/2612.34393v1) |
 | [Chemistry-aware in-context learning enables low-data molecular property prediction](https://doi.org/10.26434/chemrxiv.15014752/v1) |  |  | MLIP | 2026-12-22 | [10.26434/chemrxiv.15014752/v1](https://doi.org/10.26434/chemrxiv.15014752/v1) |
 | [Federated Learning for Atom-Wise Chemical Property Prediction: Effects of Dataset Size and Data Heterogeneity in NMR Shi](https://doi.org/10.26434/chemrxiv.15006850/v2) |  |  |  | 2026-12-22 | [10.26434/chemrxiv.15006850/v2](https://doi.org/10.26434/chemrxiv.15006850/v2) |
+| [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](https://doi.org/10.48550/arxiv.2612.37287) |  |  | DFT | 2026-12-22 | [10.48550/arxiv.2612.37287](https://doi.org/10.48550/arxiv.2612.37287) |
 | [Accurate Modeling of Acid Dissociation: Collective Variables, Hybrid Exchange-Correlation Functionals, and Long-Range Ma](https://doi.org/10.1021/acs.jcim.6c03756) |  |  | r2SCAN, meta-GGA, MLIP | 2026-12-22 | [10.1021/acs.jcim.6c03756](https://doi.org/10.1021/acs.jcim.6c03756) |
 | [Predictive capabilities of Gaussian approximation machine-learning interatomic potentials: Real time intermetallic compo](https://doi.org/10.5281/zenodo.25524792) |  |  | MLIP | 2026-12-22 | [10.5281/zenodo.25524792](https://doi.org/10.5281/zenodo.25524792) |
 | [Phase diagram construction using universal machine learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.115348) |  |  | MLIP | 2026-12-22 | [10.1016/j.commatsci.2026.115348](https://doi.org/10.1016/j.commatsci.2026.115348) |
 | [Electric field–skin interface engineering in electrically assisted transdermal drug delivery: mechanisms, materials desi](https://doi.org/10.1016/j.matdes.2026.117893) |  |  |  | 2026-12-22 | [10.1016/j.matdes.2026.117893](https://doi.org/10.1016/j.matdes.2026.117893) |
 | [An on-demand inverse design method for curvilinearly stiffened cylindrical shells subjected to local axial compression](https://doi.org/10.1016/j.tws.2026.116180) |  |  |  | 2026-12-22 | [10.1016/j.tws.2026.116180](https://doi.org/10.1016/j.tws.2026.116180) |
+| [Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields](http://arxiv.org/abs/2612.37931v1) |  |  | MD | 2026-12-22 | [link](http://arxiv.org/abs/2612.37931v1) |
 | [Scaling Hessian Interatomic Potentials via Self-Distillation](http://arxiv.org/abs/2612.36853v1) |  |  | DFT | 2026-12-22 | [link](http://arxiv.org/abs/2612.36853v1) |
 | [Compact Visual Guidance: Efficient Multimodal Skills for Laboratory Perception](http://arxiv.org/abs/2612.36730v1) |  |  |  | 2026-12-22 | [link](http://arxiv.org/abs/2612.36730v1) |
-| [Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing](http://arxiv.org/abs/2612.37287v1) |  |  |  | 2026-12-22 | [link](http://arxiv.org/abs/2612.37287v1) |
 | [MoTIF+: A prompt-enhanced multimodal pre-trained foundation model for traffic event detection and understanding](https://doi.org/10.1016/j.knosys.2026.117556) |  |  | MLIP | 2026-12-23 | [10.1016/j.knosys.2026.117556](https://doi.org/10.1016/j.knosys.2026.117556) |
 | [Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware](https://www.nature.com/articles/s41563-026-02842-w) |  |  |  | 2026-12-23 | [10.1038/s41563-026-02842-w](https://doi.org/10.1038/s41563-026-02842-w) |
+| [Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design](http://arxiv.org/abs/2612.39015v1) |  |  | DFT | 2026-12-23 | [link](http://arxiv.org/abs/2612.39015v1) |
+| [Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Auton](http://arxiv.org/abs/2612.38313v1) |  |  |  | 2026-12-23 | [link](http://arxiv.org/abs/2612.38313v1) |
+| [Magnetic structure prediction with E(3)-equivariant graph neural networks](http://arxiv.org/abs/2612.38605v1) |  |  | DFT | 2026-12-23 | [link](http://arxiv.org/abs/2612.38605v1) |
+| [SIMULATION OF SOLID SOLUTIONS PbWO—PbMoO BY THE METHOD OF INTERATOMIC POTENTIALS](https://doi.org/10.83906/s3034551026020026) |  |  |  | 2026-12-24 | [10.83906/s3034551026020026](https://doi.org/10.83906/s3034551026020026) |
 | [A data-efficient machine-learning approach for modeling the photodynamics of all- trans hexatriene based on multireferen](https://doi.org/10.1039/d6fd00061d) |  |  | MD, MLIP | 2027-01-01 | [10.1039/d6fd00061d](https://doi.org/10.1039/d6fd00061d) |
 | [Synthesis-constrained molecular design with direct optimization of reaction conditions](https://doi.org/10.1039/d6dd00391e) |  |  |  | 2027-01-01 | [10.1039/d6dd00391e](https://doi.org/10.1039/d6dd00391e) |
 | [Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Predictio](https://doi.org/10.1039/d6dd00858e) |  |  | MLIP | 2027-01-01 | [10.1039/d6dd00858e](https://doi.org/10.1039/d6dd00858e) |
@@ -1557,9 +1573,9 @@ These need a human to open the paper and read the results table. Highest value f
 
 ## Summary of gaps
 
-- Studies with no identifiable model name: **1395**
-- Studies with no identifiable calculation method: **693**
-- Studies with no numeric metric: **1508**
+- Studies with no identifiable model name: **1409**
+- Studies with no identifiable calculation method: **697**
+- Studies with no numeric metric: **1524**
 - Benchmarked models missing at least one field: **15**
 
 The dominant cause is structural, not fixable by better parsing: abstracts rarely quote error values, and full text is usually paywalled.
