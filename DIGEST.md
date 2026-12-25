@@ -6,6 +6,184 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-25
+
+19 new item(s). Top hit: **GenPaCH: MLIP-Driven Crystal Structure Prediction with Generation-based Parent Selection and a Contact-Based D** (score 29, ChemRxiv).
+
+### Journal articles
+
+- **[Data and code for: Universal interatomic potentials inherit voltage compression and a Hubbard U step from their training functionals](https://doi.org/10.5281/zenodo.25603441)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-24 | doi:10.5281/zenodo.25603441 | score 25*
+  <br>Junhua Chen
+
+  Data and code for the article "Universal interatomic potentials inherit voltage compression and a Hubbard U step from their training functionals" (submitted to npj Computational Materials). Contains the 48 benchmark and 14 held-out measured Li and Na intercalation cathode voltages with primary-source metadata, relaxed structures and predictions for 19 universal machine-learning interatomic potentials across PBE+U, PBE, and r2SCAN, Materials Project reference voltages, GPAW r2SCAN DFT calculations for 14 benchmark couples (25 phases, with PAW recipes and checksums), figure source data, Supplementary Information, and 28 verification scripts (--check).
+
+  `matched: interatomic potential, materials project, benchmark, cathode, dft`
+
+
+- **[Ensemble machine learning and SHAP-interpreted SCAPS-1D simulation for photovoltaic optimization of lead-free Cs3SbI3 perovskite solar cells](https://doi.org/10.1016/j.rinp.2026.108810)**
+  <br>*Results in Physics | 2026-12-25 | doi:10.1016/j.rinp.2026.108810 | score 19*
+  <br>Wekalao, Rajakannu, Nasiri, BakhshiKhiavi et al.
+
+  `matched: machine learning, photovoltaic, perovskite`
+
+
+- **[Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate 3D strain fields in metallic nanocrystals](https://doi.org/10.1107/s1600576726010733)**
+  <br>*Journal of Applied Crystallography | 2027-02-01 | doi:10.1107/s1600576726010733 | score 16*
+  <br>Maxime Dupraz, Guillaume Beutier, Marc Verdier, Steven John Leake
+
+  Understanding 3D strain and displacement fields in metallic nanocrystals is essential for linking structure to function at the nanoscale. Here, we compare Bragg coherent X-ray diffraction imaging with atomistic modeling to resolve and interpret 3D strain distributions in individual nanocrystals. Bragg coherent X-ray diffraction imaging reveals detailed defect structures and heterogeneous surface relaxation. These features are quantitatively reproduced through simulations of nanocrystals, typically a few tens of nanometres in size, using interatomic potentials, from which diffraction patterns, as well as 3D displacement and strain fields, are computed, enabling direct comparison with experime...
+
+  `matched: interatomic potential, x-ray diffraction, crystal`
+
+
+- **[Construction of the interatomic potential of the ferroelectric barium titanate based on the temperature dependence of the heat capacity near the phase transition](https://doi.org/10.83906/pss.2025.03.60881.54-25)**
+  <br>*Physics of the Solid State | 2026-12-25 | doi:10.83906/pss.2025.03.60881.54-25 | score 13*
+  <br>Kuzenko D. V.
+
+  The article presents the results of studying the temperature dependence of the heat capacity of the ferroelectric BaTiO 3 in the vicinity of the phase transition in order to construct the interatomic potential. An effective interatomic potential is introduced to take into account the type of chemical bond (covalent for Ti-O or ionic for Ba-O bond). To assess the correctness of the choice of the effective potential, it is proposed to calculate the enthalpy of the phase transition taking into account the presence of several activation processes in the vicinity of the phase transition. The presence of two activation processes when approaching the Curie temperature in the ferroelectric phase wit...
+
+  `matched: interatomic potential`
+
+
+- **[Decoding temperature-induced solvation-shell redistribution in binary lithium electrolytes through interpretable machine learning](https://doi.org/10.1016/j.jechem.2026.11.101)**
+  <br>*Journal of Energy Chemistry | 2026-12-25 | doi:10.1016/j.jechem.2026.11.101 | score 13*
+  <br>Fan, Mei, Wang, Pan et al.
+
+  `matched: machine learning, electrolyte`
+
+
+- **[Integrated Machine Learning, Molecular Docking, ADMET Profiling, and Molecular Dynamics for the Identification of Potential InhA Inhibitors from NPDBEjeCol database](https://doi.org/10.1016/j.compbiolchem.2026.109682)**
+  <br>*Computational Biology and Chemistry | 2026-12-25 | doi:10.1016/j.compbiolchem.2026.109682 | score 13*
+  <br>Thi Phuong Nong, Hung, Thi Tue Trang, Manh Vu et al.
+
+  `matched: molecular dynamics, machine learning`
+
+
+- **[zmlip](https://doi.org/10.5281/zenodo.25595749)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-24 | doi:10.5281/zenodo.25595749 | score 7*
+  <br>Tsubasa Nagae
+
+  Standalone pure-Zig machine-learning interatomic potential (MLIP) engine supporting Orb-v3, AIMNet2, Egret-1s, and MACE-OFF23 evaluation, relaxation, NVE/NVT MD, and binding energy on Apple Metal and CPU.
+
+  `matched: interatomic potential`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[GenPaCH: MLIP-Driven Crystal Structure Prediction with Generation-based Parent Selection and a Contact-Based Descriptor](https://doi.org/10.26434/chemrxiv.15014829/v1)**
+  <br>*ChemRxiv | 2026-12-23 | doi:10.26434/chemrxiv.15014829/v1 | score 29*
+  <br>Norito Kawanaka, Vic Austen, Kazuhiro J. Fujimoto, Takeshi Yanai
+
+  We developed GenPaCH, a genetic algorithm (GA) framework for molecular crystal structure prediction (CSP) based on the genetic algorithm Python package GAtor that accelerates structure relaxation using the UMA machine-learning interatomic potential (MLIP) and incorporates concurrent CPU-GPU execution. GenPaCH combines clustering based on the Hirshfeld Surface Descriptor (HSD) with a generation-based Boltzmann-type fitness function that progressively shifts the emphasis of parent selection from cluster size to intracluster energy differences and finally to individual relative energies. In searches targeting six crystal structures of four polycyclic aromatic hydrocarbons (PAHs), with the numbe...
+
+  `matched: crystal structure prediction, interatomic potential, crystal`
+
+
+- **[Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics](https://doi.org/10.48550/arxiv.2612.38193)**
+  <br>*arXiv | 2026-12-23 | doi:10.48550/arxiv.2612.38193 | score 28*
+  <br>Jack Yang
+
+  Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets....
+
+  `matched: machine-learned interatomic potential, interatomic potential, molecular dynamics, foundation model, inorganic`
+
+
+- **[Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy](http://arxiv.org/abs/2612.40392v1)**
+  <br>*arXiv | 2026-12-24 | score 26*
+  <br>Suman Chabri, Gautam Anand
+
+  The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy window, GAASP ranks configurations by novelty to prom...
+
+  `matched: machine-learned interatomic potential, interatomic potential, alloy`
+
+
+- **[Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](http://arxiv.org/abs/2612.41232v1)**
+  <br>*arXiv | 2026-12-24 | score 23*
+  <br>Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov
+
+  Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is u...
+
+  `matched: graph neural network, neural network, band gap, crystal`
+
+
+- **[DFT-level continuum solvation from small molecules to proteins with an equivariant neural network](http://arxiv.org/abs/2612.40956v1)**
+  <br>*arXiv | 2026-12-24 | score 21*
+  <br>Yue Yang, Hsuan-Hao Hsu, Shiang-Tai Lin
+
+  Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, $σ$-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its $ω$B97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, $σ$-profiles differ from the reference by 1-3% (median), closer t...
+
+  `matched: neural network, equivariant, dft`
+
+
+- **[Dopant Chemistry Governs Interfacial Redox Reactions and Interphase Evolution in Sulfide Solid Electrolytes](https://doi.org/10.26434/chemrxiv.15014842/v1)**
+  <br>*ChemRxiv | 2026-12-23 | doi:10.26434/chemrxiv.15014842/v1 | score 21*
+  <br>Liang‐Ting Wu, Zhong-Lun Li, Jyh‐Chiang Jiang
+
+  Cationic doping is widely used in argyrodite Li6PS5Cl (LPSC) solid-state batteries to improve interfacial stability and electrochemical performance, yet how low-concentration dopants govern the interface at the atomic scale remains unclear. Here, we investigate interphase evolution at pristine and Ga-, Si-, and Sb-doped LPSC/Li interfaces using long-timescale machine-learning interatomic potential molecular dynamics (MLIP-MD) simulations. Despite similar chemical compositions at low doping levels, the simulations reveal striking morphological divergence: pristine LPSC forms a crystalline antifluorite Li2S interphase partially substituted by P and Cl, whereas Li–dopant alloying inhibits cryst...
+
+  `matched: interatomic potential, molecular dynamics, electrolyte, crystal, alloy`
+
+
+- **[DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](http://arxiv.org/abs/2612.41067v1)**
+  <br>*arXiv | 2026-12-24 | score 20*
+  <br>Hanyu Gao, Bin Cao, Chenlin Chai, Qiang Liu
+
+  De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest...
+
+  `matched: materials discovery, x-ray diffraction, transformer, crystal`
+
+
+- **[Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](http://arxiv.org/abs/2612.40667v1)**
+  <br>*arXiv | 2026-12-24 | doi:10.1016/j.cpc.2026.110584 | score 18*
+  <br>Rann Shikler, Menahem Krief, Yinon Ashkenazy
+
+  Finite-temperature elastic constants connect an interatomic potential to the mechanical response of a crystalline alloy. They also probe the curvature of the potential-energy surface, where recent benchmarks find the largest errors of machine-learned potentials. The standard method strains the crystal several times and fits the stress or energy response. We instead obtain the full elasticity tensor from a single equilibrium trajectory of the unstrained crystal. An open-source molecular-dynamics code implements this estimator for embedded-atom-method (EAM) alloys in the NVT and NPT ensembles, using time-reversible, measure-preserving Nosé-Hoover-chain integrators. The recommended workflow fix...
+
+  `matched: interatomic potential, open-source, benchmark, crystal, alloy`
+
+
+- **[DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces](http://arxiv.org/abs/2612.41086v1)**
+  <br>*arXiv | 2026-12-24 | score 18*
+  <br>Neel Misciasci, Lars van Dorf, Andreas Triantafyllopoulos, Ioannis Kouroudis
+
+  Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Molecular Observables Network), a data-efficient framework that uses domain adaptation to learn domain-i...
+
+  `matched: interatomic potential, machine learning, dataset`
+
+
+- **[Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition](http://arxiv.org/abs/2612.40116v1)**
+  <br>*arXiv | 2026-12-24 | score 11*
+  <br>Justin Provazza, Peder Lyngby, Alireza Marefat Khah, Christoffer Egeberg et al.
+
+  Machine-learned force fields enable atomistic simulation at scale but inherit accuracy limitations from their training data. Quantum simulation can contribute high accuracy labels for challenging electronic structure cases. However, QPU throughput may limit its ability to cover the configuration space required for reactive molecular simulation. Here, we triage configurations for targeted reference calculations and use a multifidelity machine learning framework to combine sparse high fidelity energies, including QC-AFQMC energies obtained with trial states prepared on a QPU, with dense DFT energies and forces. We integrate the multifidelity model with QuantumATK to allow high-throughput explo...
+
+  `matched: machine learning, semiconductor, dft`
+
+
+- **[Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers](http://arxiv.org/abs/2612.39795v1)**
+  <br>*arXiv | 2026-12-23 | score 7*
+  <br>Hanchen Deng, Wanxing Lin
+
+  Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $Γ$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-facing carbon. In the next lower mode, the atoms move i...
+
+  `matched: molecular dynamics, machine learning`
+
+
+### Conference papers
+
+- **[How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](http://arxiv.org/abs/2612.40874v1)**
+  <br>*arXiv | 2026-12-24 | score 13*
+  <br>Accepted/presented: AAAI | Masatoshi Hanai, Ryo Ishikawa, Taichi Kusumi, Yuta Suzuki et al.
+
+  Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept additional software. In this work, we explore computer-use agents that operate an instrument PC entirely from outside through an IP-KVM (keyboard, video, mouse). Because the agent only observes the HDMI output and sends USB keyboard and mouse events, nothing is installed on the instrument PC. To eva...
+
+  `matched: self-driving lab`
+
+
+---
+
+
 ## 2026-12-24
 
 19 new item(s). Top hit: **Machine learning interatomic potentials for energy materials and catalysis** (score 58, Royal Society of Chemistry eBooks).
