@@ -6,6 +6,120 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-26
+
+13 new item(s). Top hit: **Machine Learning for Thermoelectric Materials: Screening, Transport Prediction, Inverse Design, and Claim-Spec** (score 40, Energies).
+
+### Journal articles
+
+- **[Machine Learning for Thermoelectric Materials: Screening, Transport Prediction, Inverse Design, and Claim-Specific Validation](https://doi.org/10.3390/en0004728856)**
+  <br>*Energies | 2026-12-24 | doi:10.3390/en0004728856 | score 40*
+  <br>Pascal Boulet, Marie‐Christine Record
+
+  Machine learning (ML) can accelerate thermoelectric materials research, but statistical accuracy alone does not establish physical reliability or experimental feasibility. This review examines composition- and structure-based screening, physics-informed descriptors, direct prediction of zT, machine-learned interatomic potentials, generative inverse design and closed-loop optimization. A structured narrative search, supplemented by reference tracing and prior knowledge, underpins a critical comparison of validation practices. We distinguish errors inherited from reference data, failures of generalization, limitations of transport models and uncertainty in experimental comparisons. Particular...
+
+  `matched: machine-learned interatomic potential, interatomic potential, machine learning, inverse design, thermoelectric`
+
+
+- **[Application of Artificial Neural Networks at Different Stages of Development and Application of FCC Catalysts for Petrochemistry](https://doi.org/10.83906/s3034605327010062)**
+  <br>*Theoretical Foundations of Chemical Engineering | 2026-12-25 | doi:10.83906/s3034605327010062 | score 31*
+  <br>E. O. Kuziuberdina, V. A. Koveza, Олег Валерьевич Потапенко
+
+  This paper presents the results of modeling a catalyst and the catalytic cracking process at the atomic-molecular, laboratory, and industrial levels using artificial neural networks. Density functional theory methods and interatomic potentials of machine learning are applied to atomic-molecular modeling of phosphorus-containing zeolite systems ((HPO, HPO, HPO)/ZSM-5) reproducing DFT energies and forces with energy errors on the order of 10 eV/atom and a force root-mean-square error (RMSE) of approximately 0,09 eV/Å. It is established that the localization of polyphosphate structures creates steric constraints for hydrocarbon mass transfer and suppresses coke formation. It is shown that the u...
+
+  `matched: density functional theory, interatomic potential, machine learning, neural network, catalyst, zeolite`
+
+
+- **[Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety](https://doi.org/10.36948/ijfmr.2026.v08i06.95010)**
+  <br>*International Journal For Multidisciplinary Research | 2026-12-26 | doi:10.36948/ijfmr.2026.v08i06.95010 | score 17*
+  <br>Kumar, R H, -, - et al.
+
+  Electric vehicles (EVs) have lithium ion battery packs, which are controlled by a battery management system (BMS). The BMS can improve both safety and performance of the battery pack by performing various control functions on individual cells. To evaluate battery condition, the BMS measures battery pack cell voltage, current, and temperature, to estimate other parameters like State of Charge (SOC), State of Health (SOH), State of Power (SOP), and Remaining Useful Life (RUL). This paper reviews different methods of calculating battery SOC, SOH, and RUL. Use of these methods for fault detection of the battery pack is also discussed along with ways of interfacing these methods with thermal mana...
+
+  `matched: artificial intelligence, machine learning, battery`
+
+
+- **[ARTIFICIAL INTELLIGENCE IN SORPTION MATERIALS CHEMISTRY: RECENT ADVANCES AND FUTURE PERSPECTIVES](https://doi.org/10.32014/2026.2518-1491.414)**
+  <br>*SERIES CHEMISTRY AND TECHNOLOGY | 2026-12-25 | doi:10.32014/2026.2518-1491.414 | score 16*
+  <br>A.S. Darmenbayeva, Meiramgul Akanova, G. B. Aubakirova, Bahyt E. BEGENOVA
+
+  This article presents an analytical review of modern approaches to the application of artificial intelligence in the development and research of sorption materials. Machine and deep learning approaches, graph neural networks, generative architectures, and autonomous experimental setups are analyzed. Data sources, the correct selection of descriptors, and the representativeness of training sets are recognized as key determinants of the reliability of predictive models. Scientific contributions to the prediction of sorption capacity and selectivity, the simulation of adsorption processes, and the optimization of sorbent synthesis and application stages are systematized. It is established that...
+
+  `matched: artificial intelligence, graph neural network, neural network, deep learning`
+
+
+- **[To what extent do photovoltaic power plants alter local temperature and humidity? A nationwide mapping in China based on machine learning](https://doi.org/10.1016/j.seta.2026.105753)**
+  <br>*Sustainable Energy Technologies and Assessments | 2026-12-26 | doi:10.1016/j.seta.2026.105753 | score 13*
+  <br>Li, Zhang, Tao, Zhong et al.
+
+  `matched: machine learning, photovoltaic`
+
+
+- **[Self-Supervised Representation Learning of Fetal Heart Rate Outperforms a Foundation Model in Identifying Fetal Acidosis](https://doi.org/10.22489/cinc.2026.019)**
+  <br>*Computing in Cardiology Conference (CinC) | 2026-12-26 | doi:10.22489/cinc.2026.019 | score 9*
+  <br>Vargas-Calixto, Nateghi, Ward, Robertson et al.
+
+  `matched: foundation model`
+
+
+- **[Transfer Learning from a Multimodal Sleep Foundation Model for Cognitive Impairment Prediction Using Polysomnography and Clinical Features](https://doi.org/10.22489/cinc.2026.218)**
+  <br>*Computing in Cardiology Conference (CinC) | 2026-12-26 | doi:10.22489/cinc.2026.218 | score 9*
+  <br>Zhang, Zhu, Wei, Deng et al.
+
+  `matched: foundation model`
+
+
+- **[Generative Reconstruction of Reduced-Lead ECG for Arrhythmia Classification: GAN versus Diffusion Models](https://doi.org/10.22489/cinc.2026.067)**
+  <br>*Computing in Cardiology Conference (CinC) | 2026-12-26 | doi:10.22489/cinc.2026.067 | score 9*
+  <br>Akeddar, Chacun, Da Rocha Carvalho, Zapater et al.
+
+  `matched: diffusion model`
+
+
+- **[Integrating Sleep Foundation Model Representations and Digital Biomarkers for Age-Aware Cognitive Risk Prediction](https://doi.org/10.22489/cinc.2026.113)**
+  <br>*Computing in Cardiology Conference (CinC) | 2026-12-26 | doi:10.22489/cinc.2026.113 | score 9*
+  <br>Zhou, Xie, Nie, Gu et al.
+
+  `matched: foundation model`
+
+
+- **[Segment-Aware Hierarchical ECG Classification with Robust Automatic Delineation and Foundation Model Embeddings](https://doi.org/10.22489/cinc.2026.574)**
+  <br>*Computing in Cardiology Conference (CinC) | 2026-12-26 | doi:10.22489/cinc.2026.574 | score 9*
+  <br>Tuler Chaves, Robles Dutenhefner, Vasconcelos Rezende, MARCOS TOMAZ SILVA CAMPOS et al.
+
+  `matched: foundation model`
+
+
+- **[Spectrum-driven active learning for non-probabilistic fuzzy reliability analysis under the multi-super-ellipsoidal model](https://doi.org/10.1016/j.istruc.2026.113927)**
+  <br>*Structures | 2026-12-26 | doi:10.1016/j.istruc.2026.113927 | score 7*
+  <br>Huang, Hong, Ye, Zhang et al.
+
+  `matched: active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces](https://doi.org/10.48550/arxiv.2612.41086)**
+  <br>*arXiv | 2026-12-24 | doi:10.48550/arxiv.2612.41086 | score 18*
+  <br>Neel Misciasci, Lars van Dorf, Andreas Triantafyllopoulos, Ioannis Kouroudis
+
+  Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Molecular Observables Network), a data-efficient framework that uses domain adaptation to learn domain-i...
+
+  `matched: interatomic potential, machine learning, dataset`
+
+
+- **[From Decades of Experimental Mapping to 200 Million Predicted Structures: AlphaFold, Artificial Intelligence, and the Transformation of Structural Biology and Protein 3D Shape Prediction](https://doi.org/10.5281/zenodo.25632797)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-25 | doi:10.5281/zenodo.25632797 | score 11*
+  <br>Sudhakar Geruganti
+
+  ALTERNATIVE TITLES 1. Scientists Spent Decades Mapping Protein Structures; AI Predicted 200 Million 3D Shapes by 2022 — How Deep Learning Rewrote Structural Biology 2. The 200-Million-Protein Revolution: Google DeepMind's AlphaFold, the Protein Data Bank Legacy, and the New Era of AI-Driven Structural Biology 3. From X-Ray Crystallography to AlphaFold: A Comprehensive Review of AI Protein 3D Structure Prediction and Its Scientific Impact by 2022 4. Ending the Protein Folding Bottleneck: Artificial Intelligence, 200 Million Predicted 3D Structures, and the Future of Molecular Medicine 5. The Sequence-to-Structure Leap: How AI Collapsed a Fifty-Year Bottleneck and Mapped the Known Protein Univ...
+
+  `matched: artificial intelligence, deep learning, crystal`
+
+
+---
+
+
 ## 2026-12-25
 
 19 new item(s). Top hit: **GenPaCH: MLIP-Driven Crystal Structure Prediction with Generation-based Parent Selection and a Contact-Based D** (score 29, ChemRxiv).
