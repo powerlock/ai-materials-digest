@@ -6,6 +6,33 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-27
+
+2 new item(s). Top hit: **Role of Perimeter Oxygen Vacancies in C–C Bond Formation between CH3 and CO: A Site- and Support-Dependent Stu** (score 10, Chemistry Letters).
+
+### Journal articles
+
+- **[Role of Perimeter Oxygen Vacancies in C–C Bond Formation between CH3 and CO: A Site- and Support-Dependent Study Using Rod-Supported Rh Models](https://doi.org/10.1093/chemle/upag255)**
+  <br>*Chemistry Letters | 2026-12-26 | doi:10.1093/chemle/upag255 | score 10*
+  <br>Kenshin Chishima, Hiroshi Sampei, Takumi Masuda, Yasushi Sato
+
+  C–C bond formation between CH3 and CO, a key step in C2 oxygenate synthesis over supported Rh catalysts, was studied with a machine-learning interatomic potential using Rh rods on t-ZrO2(101) and CeO2(111). At sites with an oxygen vacancy near the perimeter Rh atom, where the adsorbed O atom in CO contacted a surface cation, the activation barrier was much lower than at terrace and edge sites.
+
+  `matched: interatomic potential, catalyst`
+
+
+- **[Active learning for labeling under donor transition and Syria](https://doi.org/10.83842/wf8dxn34)**
+  <br>*Peer-Reviewed Academic Research Journals | 2026-12-27 | doi:10.83842/wf8dxn34 | score 7*
+  <br>Larsen, Kim2, Chukwu
+
+  The central objective is to explain how active learning for labeling under donor transition is shaped by local institutions, resource conditions, and practical implementation choices in Syria. For researchers, the study offers a reproducible account of how active learning for labeling under donor transition can be investigated in a setting where data are partial and context is consequential. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Syria when active learning for labeling under donor transition is considered. The evidence base combines interview...
+
+  `matched: active learning`
+
+
+---
+
+
 ## 2026-12-26
 
 13 new item(s). Top hit: **Machine Learning for Thermoelectric Materials: Screening, Transport Prediction, Inverse Design, and Claim-Spec** (score 40, Energies).
