@@ -6,6 +6,92 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-28
+
+9 new item(s). Top hit: **Ambient-Pressure Metallic Borohydrides (BeKB2H4, SrBaB2H4) and Ultra-Stable Refractory Ternary Borides (M1M2B4** (score 33, Zenodo (CERN European Organization for Nuclear Research)).
+
+### Journal articles
+
+- **[Ambient-Pressure Metallic Borohydrides (BeKB2H4, SrBaB2H4) and Ultra-Stable Refractory Ternary Borides (M1M2B4): High-Throughput Neural-Quantum Screening and Ab Initio DFT Verification](https://doi.org/10.5281/zenodo.25681348)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-27 | doi:10.5281/zenodo.25681348 | score 33*
+  <br>Radu-Daniel Derscariu
+
+  The pursuit of conventional phonon-mediated superconductivity at ambient pressure (0 GPa) requires light-element crystal frameworks capable of stabilizing high-frequency hydrogen and boron vibrational modes without external megabar compression. Here, we present a multi-stage computational materials discovery pipeline (Logos-Engine) integrating machine-learning interatomic potentials (CHGNet v0.3.0), harmonic lattice dynamics (Phonopy), finite-temperature NVT molecular dynamics (300 K), Born-Huang elastic tensor analysis, and ab initio Kohn-Sham Density Functional Theory (GPAW 26.11.0, PBE/LCAO-dzp). First, an exhaustive periodic-table scan across 1,596 binary metal combinations (57 elements)...
+
+  `matched: density functional theory, interatomic potential, materials discovery, molecular dynamics, crystal, phonon`
+
+
+- **[Multi-Channel Spatio-Temporal Graph Neural Network for Industrial Soft Sensing](https://doi.org/10.1109/jiot.2026.3768938)**
+  <br>*IEEE Internet of Things Journal | 2026-12-28 | doi:10.1109/jiot.2026.3768938 | score 17*
+  <br>Chen, Huang, Xu, Hou et al.
+
+  `matched: graph neural network, neural network`
+
+
+- **[Phenomenological Modeling and Machine Learning-Enhanced Analysis of 4D-Printed PLA-Based Shape Memory Polymer Composites for Adaptive Energy Monitoring Systems](https://doi.org/10.1109/aidist70803.2026.11855410)**
+  <br>*2026 International Conference on Artificial Intelligence for a Digital and Sustainable Transition (AIDIST) | 2026-12-28 | doi:10.1109/aidist70803.2026.11855410 | score 11*
+  <br>Nasri, Kalashgran, Yari Kalashgrani, Mousavi et al.
+
+  `matched: machine learning, polymer`
+
+
+- **[Micro-Defect Image Synthesis Based on Latent Diffusion Model with Defect-Aware Scaling](https://doi.org/10.1109/isie67414.2026.11838376)**
+  <br>*2026 IEEE 35th International Symposium on Industrial Electronics (ISIE) | 2026-12-28 | doi:10.1109/isie67414.2026.11838376 | score 9*
+  <br>Kim, Kim
+
+  `matched: diffusion model`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[First-Principles Discovery of Cold-Press Superionic Lithium-Free Tin-Chloride Solid-State Electrolytes (Na2M1M2Cl6)](https://doi.org/10.5281/zenodo.25685902)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-27 | doi:10.5281/zenodo.25685902 | score 27*
+  <br>Radu-Daniel Derscariu
+
+  We report the high-throughput computational discovery and ab initio quantum validation of a novel, lithium-free family of cold-pressable superionic solid-state electrolytes (SSEs) in the quaternary tin-chloride system (Na2M1M2Cl6). Using the deterministic four-pillar LOGOS-ENGINE workflow—combining CHGNet v0.3.0 machine-learning interatomic potentials, thermodynamic convex-hull calibration against binary chloride endpoints, 5 ps NVT Langevin molecular dynamics at 300 K, relaxed-ion Born-Huang elastic tensor analysis, and Kohn-Sham density functional theory (GPAW PBE/LCAO-dzp)—we screened 105 divalent metal combinations and isolated four thermodynamically grounded (Ehull = 0.0000 eV/atom), me...
+
+  `matched: density functional theory, solid-state electrolyte, interatomic potential, molecular dynamics, electrolyte`
+
+
+- **[Committing the Ranked List: A Protocol and an Audit for Model-Guided Materials Discovery](https://doi.org/10.26434/chemrxiv.15014956/v1)**
+  <br>*Crossref | 2026-12-28 | doi:10.26434/chemrxiv.15014956/v1 | score 18*
+  <br>Guo, Zhao, Chen
+
+  Papers on model-guided materials discovery usually report the candidates that worked. The ranking that picked them, the success thresholds, and the observations that would have counted against the model are rarely on record before synthesis. We propose a protocol for one discovery cycle with five elements, all on a timestamped record: an enumerated candidate space, a ranked list committed before synthesis, numeric validation thresholds, at least one named falsifier, and complete reporting. A deterministic checker grades a published record against it from extracted facts. In a random sample of 100 open-access machine-learning-guided discovery papers (2019–2026) drawn from a live OpenAlex fram...
+
+  `matched: materials discovery`
+
+
+- **[OrbLearn: Backbone-Agnostic Orbital Learning for Equivariant Molecular Property Prediction](https://doi.org/10.26434/chemrxiv.15014889/v1)**
+  <br>*Crossref | 2026-12-28 | doi:10.26434/chemrxiv.15014889/v1 | score 18*
+  <br>Kang, Goddard
+
+  We introduce OrbLearn, a framework for incorporating orbital features into equivariant graph neural networks without modifying their message-passing layers. With the same semiempirical orbital inputs and ∆-learning baselines, replacing UNiTE with EquiformerV3 lowers the mean absolute errors for four QM9 properties by 28–41%. On QM9, for both EquiformerV3 and eSEN, the orbital matrices obtained from the baseline calculation improve the accuracy of the learned corrections relative to atomtype embeddings. By incorporating the effects of charge, spin, and solvation into the orbital features, we can also predict the energies of radicals, ions, and molecules in solution without additional embeddin...
+
+  `matched: graph neural network, neural network, equivariant`
+
+
+- **[Active Learning for Fragment-Based Kinase Inhibitor Discovery using Docking](https://doi.org/10.26434/chemrxiv.15011770/v2)**
+  <br>*Crossref | 2026-12-28 | doi:10.26434/chemrxiv.15011770/v2 | score 14*
+  <br>Kramer, Backenköhler, Volkamer
+
+  Drug discovery requires efficient exploration of vast chemical spaces while minimizing computational cost. Fragment-based drug design offers a promising route for generating novel ligands through recombination of fragments, yet the resulting combinatorial search spaces rapidly become too large for exhaustive evaluation. Here, we present an active learning framework for navigating kinase-focused fragment recombination spaces derived from KinFragLib. Our approach combines subpocket-aware fragment recombination, structure-based docking, machine learning surrogate models, and genetic algorithm-inspired exploration through fragment additions, deletions, and substitutions around previously evaluat...
+
+  `matched: machine learning, surrogate model, active learning`
+
+
+- **[Improved electrostatic machine learning embedding ML/MM scheme for a phosphoryl transfer reaction](https://doi.org/10.26434/chemrxiv.15010047/v2)**
+  <br>*Crossref | 2026-12-28 | doi:10.26434/chemrxiv.15010047/v2 | score 12*
+  <br>Kantin, Chen, Tuñón, Zinovjev et al.
+
+  The promise of hybrid machine learning/molecular mechanics (ML/MM) simulations is to provide QM/MM-quality free energy profiles at a fraction of the cost. One of the challenges is to accurately treat the interaction between the ML subsystem and the MM environment. Here we test the Electrostatic ML Embedding (EMLE) scheme, proposed by one of us, on a minimal model of RNA cleavage in water, which is already challenging due to a doubly charged reactant dissociating into two anions. The original scheme, a MACE potential embedded by an independent EMLE embedding scheme using a Gaussian Process Regression (GPR) model, is compared with a new EMLE-MACE architecture, in which a single equivariant net...
+
+  `matched: machine learning, equivariant`
+
+
+---
+
+
 ## 2026-12-27
 
 2 new item(s). Top hit: **Role of Perimeter Oxygen Vacancies in C–C Bond Formation between CH3 and CO: A Site- and Support-Dependent Stu** (score 10, Chemistry Letters).
