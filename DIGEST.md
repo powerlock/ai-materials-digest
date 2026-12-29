@@ -6,6 +6,297 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-29
+
+32 new item(s). Top hit: **UniFrag: Automated Molecular Fragmentation for Developing Generalizable Machine-Learned Interatomic Potentials** (score 35, Crossref).
+
+### Journal articles
+
+- **[A Composite Graph Neural Network for Multi‐Fidelity Surrogate Model Integrated With a Two‐Stage Sampling Strategy](https://doi.org/10.1002/jomd.70059)**
+  <br>*Journal of Mechanical Design | 2026-12-29 | doi:10.1002/jomd.70059 | score 23*
+  <br>Zheng, Huang, Li, Hou et al.
+
+  ABSTRACT To address the limited accuracy of surrogate models caused by sparse high‐fidelity (HF) data and inaccurate low‐fidelity (LF) data, we propose MFS‐GNN—a composite Graph Neural Network for a multi‐fidelity surrogate model that integrates a two‐stage sampling strategy. It effectively combines abundant LF data and limited HF data to enhance predictive accuracy and model robustness while maintaining high scalability. A two‐stage sampling strategy (OLHS‐SDQBC) was proposed to optimize HF sample selection. The initial stage employs optimal Latin hypercube sampling (OLHS), while the incremental stage incorporates spatial diversity‐enhanced query‐by‐committee (SDQBC). This approach jointly...
+
+  `matched: graph neural network, surrogate model, neural network`
+
+
+- **[Universal machine-learning interatomic potentials for dye–cellulose interactions: a DFT-referenced benchmark for textile dyeing](https://doi.org/10.5281/zenodo.25724725)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-28 | doi:10.5281/zenodo.25724725 | score 23*
+  <br>Md. Taslimul Islam
+
+  `matched: interatomic potential, benchmark, dft`
+
+
+- **[Machine learning for sustainable energy catalysis: linking catalyst discovery, mechanistic understanding, and experimental validation](https://doi.org/10.1016/j.rser.2026.117845)**
+  <br>*Renewable and Sustainable Energy Reviews | 2026-12-28 | doi:10.1016/j.rser.2026.117845 | score 21*
+  <br>Yunlong Bai, Bin Guan, Lei Zhu, Shiying Chang
+
+  `matched: experimental validation, machine learning, catalyst`
+
+
+- **[Identification of spatial confinement in nanostructures using machine learning methods](https://doi.org/10.55056/ceur-ws.org/vol-4160/paper5)**
+  <br>*CEUR Workshop Proceedings, Vol-4160: Proceedings of the International Scientific Workshop on Applied Information Technologies and Artificial Intelligence Systems | 2026-12-29 | doi:10.55056/ceur-ws.org/vol-4160/paper5 | score 16*
+  <br>Boyko, Prachuk
+
+  Low-dimensional semiconductor systems used in modern nanodevices for generating and detecting electromagnetic radiation require an accurate and efficient approach to determining their geometric and functional parameters. This paper proposes a methodology that allows the analysis of large datasets obtained from experimental and theoretical studies of nanostructures in order to identify precise parameters of their spatial confinement. Automation of data processing and nanosystem parameter identification is implemented using machine learning methods and a convolutional neural network, enabling efficient and reliable characterization of nanosystem parameters of arbitrary symmetry. The developed...
+
+  `matched: machine learning, neural network, semiconductor, dataset, magnet`
+
+
+- **[A Composition-Transferable Machine-Learning Interatomic Potential for Potassium Silicate Glasses: Structure, Thermomechanical Properties, and Cooling-Rate Effects](https://doi.org/10.1021/acs.jpcb.6c06826)**
+  <br>*The Journal of Physical Chemistry B | 2026-12-28 | doi:10.1021/acs.jpcb.6c06826 | score 16*
+  <br>Kazuki Yoshino, Shigenobu Ogata
+
+  Potassium silicate glasses are prototypical alkali-modified silicate glasses and technologically important materials used in glazes, sintering aids, and coatings. However, constructing an atomistic model that consistently describes composition-dependent structure and thermomechanical properties remains challenging. We developed a composition-transferable machine-learning interatomic potential (MLIP) trained on PBE data and used the MLIP augmented with the Grimme D3 dispersion correction with Becke-Johnson damping (D3(BJ)) for molecular dynamics simulations over a wide range of K2O contents. The generated glass structures capture the experimental composition dependence of Qn distributions and...
+
+  `matched: interatomic potential, molecular dynamics`
+
+
+- **[A tailored multichannel MOF sensor for fluoroquinolones fingerprinting: Machine learning-enhanced discrimination and on-site dual-channel visual detection](https://doi.org/10.1016/j.ces.2026.126035)**
+  <br>*Chemical Engineering Science | 2026-12-29 | doi:10.1016/j.ces.2026.126035 | score 13*
+  <br>Fu, Zhang, Xu, Bi et al.
+
+  `matched: machine learning, mof`
+
+
+- **[Certified discovery: statistically valid materials screening claims from a small DFT verification budget](https://doi.org/10.1039/d6dd00905k)**
+  <br>*Digital Discovery | 2026-12-29 | doi:10.1039/d6dd00905k | score 12*
+  <br>KURBAN, Kurban
+
+  Machine-learning models now screen millions of candidate crystals, and headline counts of newly discovered stable materials steer synthesis effort and public perception of artificial intelligence in science. Such counts are...
+
+  `matched: artificial intelligence, crystal, dft`
+
+
+- **[Singing voice synthesis via latent flow matching and differentiable digital signal processing](https://doi.org/10.55056/ceur-ws.org/vol-4160/paper15)**
+  <br>*CEUR Workshop Proceedings, Vol-4160: Proceedings of the International Scientific Workshop on Applied Information Technologies and Artificial Intelligence Systems | 2026-12-29 | doi:10.55056/ceur-ws.org/vol-4160/paper15 | score 9*
+  <br>Lupenko, Klishch, Yatsyshyn, Pastukh et al.
+
+  Recent advances in singing voice synthesis (SVS) have achieved high perceptual quality through variational and diffusion-based generative frameworks. However, diffusion models require many iterative steps for inference, while variational approaches may suffer from a mismatch between prior and posterior distributions, affecting pitch accuracy and pronunciation. We propose a flow matching-based latent generative model that integrates a DDSP autoencoder with a latent flow predictor for efficient and expressive singing voice synthesis. By combining spectral parameter modeling with continuous latent flow transformation, the system achieves high-fidelity waveform generation with reduced computatio...
+
+  `matched: generative model, diffusion model`
+
+
+- **[ACTIVE LEARNING METHODOLOGIES: USING FEEDBACK AS A METHOD TO ENHANCE THE TEACHING AND LEARNING OF NURSING STUDENTS](https://doi.org/10.35587/brj.ed.978-65-6016-139-9_20)**
+  <br>*Studies in Nursing and Health Care | 2026-12-29 | doi:10.35587/brj.ed.978-65-6016-139-9_20 | score 7*
+  <br>Pinho
+
+  `matched: active learning`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[UniFrag: Automated Molecular Fragmentation for Developing Generalizable Machine-Learned Interatomic Potentials](https://doi.org/10.26434/chemrxiv.15015087/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15015087/v1 | score 35*
+  <br>Tayfuroglu
+
+  The development of generalizable machine-learned interatomic potentials (MLIPs) for extended atomistic systems remains challenging owing to the high computational cost of generating quantum mechanical (QM) reference data for large and structurally diverse materials. Here, we introduce UniFrag , an end-to-end computational framework for the automated generation of chemically meaningful, QM-ready molecular fragments from metal–organic frameworks (MOFs), covalent organic frameworks (COFs), and macromolecules. UniFrag enables scalable and highly parallelized QM reference data generation while preserving the local chemical environments of the parent structures. We demonstrate its applicability by...
+
+  `matched: machine-learned interatomic potential, interatomic potential, mof`
+
+
+- **[Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](http://arxiv.org/abs/2612.44716v1)**
+  <br>*arXiv | 2026-12-28 | score 30*
+  <br>Feiyu Zhou, Wei Qiu, Zihan Yan, Zhiqiang Zhao et al.
+
+  High-throughput materials discovery has largely focused on static properties, as screening dynamical properties requires accurate interatomic potentials and extensive molecular dynamics simulations. Here we present foundation-model knowledge distillation (FMKD), which trains compact, task-specific potentials on predictions from pretrained atomistic foundation models without additional density functional theory calculations. The distilled potentials achieve peak molecular dynamics throughputs two to five orders of magnitude higher than those of the benchmarked foundation models while capturing plastic deformation, thermal transport, ionic diffusion and chemical reactions. Comparisons across t...
+
+  `matched: density functional theory, interatomic potential, materials discovery, molecular dynamics, foundation model, benchmark`
+
+
+- **[Energy-conditioned generation of Pt surface structures with a crystal diffusion model](http://arxiv.org/abs/2612.43823v1)**
+  <br>*arXiv | 2026-12-27 | score 30*
+  <br>Kazuya Miyamoto, Ibuki Okuda, Izumi Takahara, Teruyasu Mizoguchi
+
+  Metal-surface configurations, including metastable ones, govern surface properties, but forward search of defective surfaces is costly. We applied MatterGen, a generative model built for perfect bulk crystals, to vacancies and adatoms on Pt surfaces with two small changes. We built two models conditioned on a single energy scalar. The first, generating a surface fragment with its cell, selected the (111), (100), or (110) facet according to the target. Although trained only on point-defect slabs, it generated a Pt(110) surface matching the $(1\times3)$ missing-row reconstruction. It was found by screening, not targeted by the condition, and density functional theory found it more stable than...
+
+  `matched: density functional theory, generative model, diffusion model, mattergen, crystal`
+
+
+- **[Crystal Topology as a Prior for Generative Materials Design](http://arxiv.org/abs/2612.43229v1)**
+  <br>*arXiv | 2026-12-27 | score 25*
+  <br>Rundong Yao, Hang Xiao, Yan Chen, Xiaobin Deng et al.
+
+  The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yields 33.40% stable or metastable, unique and nove...
+
+  `matched: materials design, generative model, diffusion model, crystal`
+
+
+- **[Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator](http://arxiv.org/abs/2612.44902v1)**
+  <br>*arXiv | 2026-12-28 | score 23*
+  <br>Jeheon Woo
+
+  A universal machine learning model of the electron density, the central quantity of density functional theory, requires an accurate, fast and transferable architecture. Here we introduce FERNO, a field-conditioned equivariant reciprocal-space neural operator. FERNO refines an initial density built from the atomic structure, conditioning every layer on a continuous atom field. Because its kernel depends only on the length of the wavevector, the operator is equivariant and applies to any cell and resolution. Ablations show that each of these components contributes to its accuracy. Across extensive benchmarks of crystals and molecules, FERNO reduces errors 1.8-9.5-fold relative to state-of-the-...
+
+  `matched: density functional theory, machine learning, equivariant, benchmark, crystal`
+
+
+- **[Reference-quality bias in uncertainty-quantification benchmarks for universal machine-learning interatomic potentials: evidence from molecular systems](https://doi.org/10.21203/rs.3.rs-12077661/v1)**
+  <br>*Research Square | 2026-12-28 | doi:10.21203/rs.3.rs-12077661/v1 | score 22*
+  <br>Neslinaz Çermik
+
+  Uncertainty-quantification (UQ) signals for machine-learning interatomic potentials are judged by how well they rank the model's errors against a reference calculation, yet the reference carries error of its own. We show that this reference error changes the conclusions of UQ benchmarks, because a signal can be rewarded for predicting where the reference is wrong rather than where the model is wrong. Holding models, structures and signals fixed, we vary only the reference along a PBE ladder (STO-3G, 6-31G*, def2-SVP, loose-numerics and converged def2-TZVP, the last used as an operational reference) and score seven training-free signals for two universal potentials, MACE-MP-0 and CHGNet, on 3...
+
+  `matched: interatomic potential, universal potential, benchmark`
+
+
+- **[Why Better Forces Can Mean Worse Structures in Fine-Tuned Interatomic Potentials](http://arxiv.org/abs/2612.42744v1)**
+  <br>*arXiv | 2026-12-26 | score 21*
+  <br>Shrish Goel, Stephen A. Adeoye, Tridip Das
+
+  Foundation machine-learning interatomic potentials are routinely fine-tuned on small density functional theory (DFT) datasets and judged by force error. Fine-tuning can lower this error and still move relaxed structures further from DFT. We study why this happens and whether changes in training can reduce it. We fine-tune two foundation potentials, Orb-v3 and SevenNet, on interfaces between hexagonal boron nitride and a siloxane and test them on eight structures left out of training. Fine-tuning lowers the force error at the DFT minimum on all eight. Yet when the models relax these minima, fine-tuned Orb-v3 moves the atoms further than its stock version on seven of them, and its mean displac...
+
+  `matched: density functional theory, interatomic potential, dataset, dft`
+
+
+- **[Force-free crystal relaxation and conservative lattice dynamics via geometric deep learning](https://doi.org/10.26434/chemrxiv.15015156/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15015156/v1 | score 18*
+  <br>Su, Li, Gao, Xiong et al.
+
+  Finding crystal equilibrium traditionally relies on step-by-step force minimization along rugged potential energy surfaces, incurring differentiation costs and trajectory stagnation. Here we formulate crystal relaxation as force-free geometric evolution on the periodic unit-cell quotient manifold, unified with a shared conservative energy functional inside a single equivariant network (AtomicFlow and its conservative interface AtomicFlow-F), pre-distilled from Prophet-OAME-MBD without external teacher calls during evaluation. Coupling off-equilibrium trajectories with geodesically spliced first-principles anchors removes surrogate bias, enabling coarse transport and anisotropic Riemannian re...
+
+  `matched: deep learning, equivariant, crystal`
+
+
+- **[$Δ$-Learning Evolution for Chemical Discovery](http://arxiv.org/abs/2612.43427v1)**
+  <br>*arXiv | 2026-12-27 | score 17*
+  <br>David Balcells
+
+  Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optimality. The present study introduces $Δ$-learning evolution ($Δ$LE), a method that synergizes the machine learning of property corrections with the Pareto optimization of conflicting properties. Taking the Groebke-Blackburn-Bienaymé three-component reaction as a case study, the $Δ$LE method explores a chemical space of 1M possible products via the joint optimization of light absorption and polarity. Compared to a non-$Δ$LE baseline, the $Δ...
+
+  `matched: high-throughput screening, artificial intelligence, machine learning, inverse design`
+
+
+- **[Constant-Potential Machine Learning Force Field with Explicit Charging Response](http://arxiv.org/abs/2612.42846v1)**
+  <br>*arXiv | 2026-12-26 | score 17*
+  <br>Tao Luo, Pengfei Ou
+
+  At electrochemical interfaces, the electrode potential controls charge accumulation and solvent structure. A force field can predict energies and forces accurately at individual charge states yet miss their changes upon charging. Here we introduce CR-MACE, an equivariant machine learning force field that learns the charging response directly from density functional theory (DFT) energy and force differences between charge states at fixed geometry. Deriving the atomic forces and the Fermi level from the same energy function enforces thermodynamic consistency. For the Pt(111)/water interface, CR-MACE gives a fixed-geometry differential capacitance of 8.74 $μ$F cm$^{-2}$, compared with 8.30 $μ$F...
+
+  `matched: density functional theory, machine learning, equivariant, dft`
+
+
+- **[The Interference Index: Quantifying and Improving Error Cancellation in Machine-Learned Thermodynamic Stability Predictions](https://doi.org/10.26434/chemrxiv.15008797/v2)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15008797/v2 | score 16*
+  <br>Kanzow, Boriosi, Jacinto-Mejía, Storchi et al.
+
+  Machine-learned formation enthalpies for inorganic materials approach density functional theory (DFT) accuracy, yet thermodynamic stability predictions derived from them can remain unreliable, a gap commonly associated with error cancellation in DFT that independent per-compound training does not reproduce. We introduce the interference index ξ, a dimensionless measure of how strongly errors reinforce or cancel in linearly derived quantities. Its root-mean-square average, ξrms, provides a reaction-size-independent null reference, with ξrms = 1 for the isotropic null model. Across seven published models benchmarked on Materials Project compounds, error-cancellation behaviour is distinct from...
+
+  `matched: density functional theory, materials project, inorganic, benchmark, dft`
+
+
+- **[ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](http://arxiv.org/abs/2612.44685v1)**
+  <br>*arXiv | 2026-12-28 | score 14*
+  <br>Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai et al.
+
+  A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule fi...
+
+  `matched: crystal structure prediction, crystal, magnet`
+
+
+- **[DinoMORPH: A Hematopathology Foundation Model Trained on over 30,000 Diverse Whole Slide Images](https://doi.org/10.64898/2026.12.18.775346)**
+  <br>*Crossref | 2026-12-29 | doi:10.64898/2026.12.18.775346 | score 12*
+  <br>Rangel, Morrison, Zuromski, English et al.
+
+  Abstract Hematopathology encompasses a broad spectrum of diseases characterized by significant diagnostic complexity, requiring expert synthesis of multiple bone marrow specimens prepared with variable histological stains in routine clinical workup. Computational pathology has rapidly evolved in recent years, where self-supervised learning methods have leveraged the growing availability of digitized slides to generate powerful representations capable of an array of downstream applications. To date, most state-of-the-art foundation models have narrowly centered on hematoxylin and eosin (H&E) solid tumor or cytomorphology datasets, failing to capture the inherent multi-stain and specimen heter...
+
+  `matched: foundation model, dataset`
+
+
+- **[A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach](http://arxiv.org/abs/2612.44679v1)**
+  <br>*arXiv | 2026-12-28 | score 12*
+  <br>James Bowbrick Smith, Mark J. Whiting, Tanmoy Chatterjee, Kosala Bandara et al.
+
+  Topology optimisation of micro-architected materials often requires repeated computational homogenisation, making large-scale design exploration computationally expensive. Although machine-learning surrogates have shown promise for accelerating property prediction, most remain restricted to narrow material domains and require retraining when applied to new material systems. Here, we present a unified machine-learning framework for predicting the elastic properties of physically realisable two-phase micro-architectures spanning eight engineering material classes. A database of 87,473 unique micro-architectures was combined with computational homogenisation across a broad materials design spac...
+
+  `matched: materials design, machine learning`
+
+
+- **[Inferring Coupling and Screening Parameters of Two-Dimensional Yukawa Liquids from Single Snapshots using Convolutional Neural Networks and Radial Distribution Functions](http://arxiv.org/abs/2612.42573v1)**
+  <br>*arXiv | 2026-12-26 | score 12*
+  <br>Kushman Goyal, Vishnu S. Chinta, Siddhartha S. Kausik, Rakesh Moulick
+
+  We infer the coupling parameter $Γ$ and screening parameter $κ$ of a two-dimensional (2D) Yukawa liquid from single static snapshots with convolutional neural networks (CNNs), and compare them with methods based on the pair correlation function $g(r)$. Training data come from our own molecular dynamics code, with 256 particles in a periodic square box integrated with velocity Verlet under a Langevin thermostat. The dataset covers 20 values of $Γ\in [2, 1200]$ and 10 values of $κ\in [1, 3]$, with 10 independent runs each. After an equilibration test, 1380 liquid snapshots of 138 state points remain, divided by a five-fold split over state points. Each snapshot is rasterized into an image whos...
+
+  `matched: molecular dynamics, neural network, dataset`
+
+
+- **[ECG foundation model embeddings identify elevated natriuretic peptide levels in type 2 diabetes](https://doi.org/10.21203/rs.3.rs-12177959/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.21203/rs.3.rs-12177959/v1 | score 10*
+  <br>Widmann, Idowu, Olaleye
+
+  Abstract Natriuretic peptide testing screens for early heart failure in type 2 diabetes mellitus (T2DM), but is underused. We asked whether an existing electrocardiogram (ECG) can identify elevated N-terminal pro-B-type natriuretic peptide (NT-proBNP). In 1,848 AI-READI development participants, we trained linear probes on frozen embeddings from xECG, a public foundation model, to estimate NT-proBNP. In 339 test-set participants, the estimate had an area under the receiver operating characteristic curve (AUROC) of 0.802 for NT-proBNP ≥125 pg/mL, and its correlation with NT-proBNP was 0.377 after adjustment for clinical factors, including kidney function and heart rate. Among 169 participants...
+
+  `matched: foundation model`
+
+
+- **[Physics-Guided Multi-Task Learning for Joint Magnetotelluric Resistivity Inversion and Three-Dimensional Geothermal Temperature Field Characterization: Leakage-Free Cross-Well Validation at Utah FORGE](https://doi.org/10.21203/rs.3.rs-12074829/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.21203/rs.3.rs-12074829/v1 | score 9*
+  <br>Wang
+
+  Abstract Magnetotelluric (MT) sounding is a primary geophysical tool for imaging subsurface electrical resistivity in enhanced geothermal systems (EGS), yet conventional workflows decouple smoothed two-dimensional resistivity inversion from one-dimensional linear geothermal gradient extrapolation, neglecting thermal refraction, radiogenic heat production, and galvanic static shift. Moreover, data-driven geophysical inversion studies frequently suffer from spatial autocorrelation or well-overlap leakage when calibration and testing data are not strictly segregated. This study introduces a Physics-Guided Multi-Task Deep Learning Network (PG-MT2TNet) that jointly reconstructs three-dimensional...
+
+  `matched: deep learning, magnet`
+
+
+- **[Learning Molecular Responses to Local and Long-Range Electrostatic Environments for Multiscale Simulation](https://doi.org/10.26434/chemrxiv.15015147/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15015147/v1 | score 9*
+  <br>Zhou, Wang, Liu, He et al.
+
+  An accurate molecular potential in the gas phase does not necessarily describe the same molecule in solution or a protein. The challenge is to capture the response to chemically heterogeneous nearby environments while retaining long-range electrostatic interactions. Here we introduce MACE-ena, an environment-aware equivariant framework for electrostatic embedding in machine learning/molecular mechanics (ML/MM) simulations. The representation couples the local chemical and geometric organization of the MM environment with its collective electrostatic potential and electric field inside molecular many-body correlations. Trained exclusively on quantum-mechanical energies and forces, MACE-ena pr...
+
+  `matched: machine learning, equivariant`
+
+
+- **[Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks](http://arxiv.org/abs/2612.45200v1)**
+  <br>*arXiv | 2026-12-28 | score 9*
+  <br>Sourav Banerjee, Renu Dhadwal, Satyananda Panda
+
+  Identifying material and process parameters from in-line measurements remains a long-standing challenge in polymer fiber manufacturing. In the present study, an Inverse Physics Informed Neural Network framework is introduced for the non isothermal melt spinning of entangled polymer melts, governed by the non-stretching Rolie Poly constitutive equation, to estimate fiber-processing parameters from experimental data. A numerical forward solver is first employed to investigate the influence of the model parameters on the fiber variables and identify the most influential parameter. Subsequently, synthetic data generated by the forward solver are used to estimate the selected parameter using the...
+
+  `matched: neural network, polymer`
+
+
+- **[Syndirella-2: active learning over reactants recovers top-scoring fragment-derived elaborations](https://doi.org/10.26434/chemrxiv.15015077/v1)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15015077/v1 | score 8*
+  <br>Fieseler, von Delft, Deane, Thompson et al.
+
+  Fragment screens provide an information-rich starting point for designing larger derivative compounds. Syndirella is one design method which presents a candidate elaboration series around fragment-derived scaffolds, constrained to high-throughput compatible reactions and in-catalog reactants, to effectively explore the interactions available in a binding site. However, each series can comprise millions of products, and scoring every one across the hundreds of scaffolds of a fragment-based drug design campaign is infeasible, so Syndirella originally constrained the problem with a simple size threshold, scoring only the smallest elaborations. This keeps added-atom risk low, since larger elabor...
+
+  `matched: active learning`
+
+
+- **[Machine-learning of Small-Molecule Encapsulation in PEG–PLA Nanocarriers Beyond Hydrophobicity](https://doi.org/10.26434/chemrxiv.15014786/v2)**
+  <br>*Crossref | 2026-12-29 | doi:10.26434/chemrxiv.15014786/v2 | score 7*
+  <br>Nag, Carden, An
+
+  Encapsulation efficiency (EE) and the spatial organization of small-molecule drugs within polymeric nanoparticles are critical to drug loading, retention, and release. However, conventional hydrophobicity-based predictions using the octanol–water partition coefficient (log P) are limited, and spatial organization remains difficult to characterize experimentally at molecular resolution. Here, we combine high-throughput coarsegrained simulations and machine learning to investigate encapsulation in PEG–PLA nanoparticle across 1,200 unique molecular models, including mapped drugs, pesticides, and artificially constructed structures spanning diverse compositions, architectures, and connectivities...
+
+  `matched: machine learning, polymer`
+
+
+- **[Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes](http://arxiv.org/abs/2612.44689v1)**
+  <br>*arXiv | 2026-12-28 | score 7*
+  <br>Simone Perego, Jintu Zhang, Tingjun Hou, Michele Parrinello et al.
+
+  The success of enhanced sampling depends critically on the choice of collective variables, which, for chemical and catalytic reactions, are commonly built on geometric descriptors that track bond breaking/formation and interactions with the active site. For heterogeneous catalysis, where reactivity is often governed by redistribution of the electron density between the surface and the adsorbates, changes in atomic partial charges can provide a physically motivated measure of reaction progress. Here, we introduce charge-based collective variables built from the predictions of a multitask MACE model, providing both the interatomic potential and the collective variable within a single different...
+
+  `matched: interatomic potential`
+
+
+- **[Percolation and Hidden Structural Transitions in Amorphous Silicon](http://arxiv.org/abs/2612.45105v1)**
+  <br>*arXiv | 2026-12-28 | score 7*
+  <br>Xu Zhibin, Li Mengmeng, Wang Xipeng, Zhang Huijun et al.
+
+  The microscopic nature of polyamorphic transitions in tetrahedral network glasses remains a fundamental challenge, partly due to difficulties in identifying a proper order parameter. We find that the fraction of distorted tetrahedral motifs provides a natural order parameter. Using high-fidelity machine-learning interatomic potentials, we show that the transition between low-density and high-density amorphous silicon near 10 GPa is governed by a percolation transition satisfying both the scaling and hyperscaling relations of the 3D random percolation universality class. We further uncover a hidden crossover near 6.5 GPa that divides the low-density glass into two subregions. Above this press...
+
+  `matched: interatomic potential`
+
+
+---
+
+
 ## 2026-12-28
 
 9 new item(s). Top hit: **Ambient-Pressure Metallic Borohydrides (BeKB2H4, SrBaB2H4) and Ultra-Stable Refractory Ternary Borides (M1M2B4** (score 33, Zenodo (CERN European Organization for Nuclear Research)).
