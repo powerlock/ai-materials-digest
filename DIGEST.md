@@ -6,6 +6,152 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-30
+
+15 new item(s). Top hit: **Extrapolating Field Response and Long-Range Interactions with Machine Learning Interatomic Potentials** (score 45, Crossref).
+
+### Journal articles
+
+- **[Beyond the prediction: tracking machine-learning discoveries from materials to full cells in next-generation batteries](https://doi.org/10.1039/d6ra11054a)**
+  <br>*RSC Advances | 2027-01-01 | doi:10.1039/d6ra11054a | score 7*
+  <br>Abdullah Faisal Al Naim, Mohammed Al‐Yaari, Muhammad Irfan, Khizar Hayat Khan
+
+  Machine learning (ML) is now widely used to search the design space of next-generation lithium-ion, lithium-metal, sodium-ion, and solid-state batteries, with zinc-ion, magnesium-ion, and lithium-oxygen systems discussed as boundary cases. Yet ML is still judged mainly by predictive accuracy on single properties, which says little about whether a battery improves. We argue that a more useful measure is how far a prediction travels: from a computed property to a reproducible material, a stable interface, a working full cell, and a manufacturable technology. Organizing the literature by physical problem, we trace this path through a Data-to-Full-Cell Decision Framework. At the materials level,...
+
+  `matched: machine learning, battery`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Extrapolating Field Response and Long-Range Interactions with Machine Learning Interatomic Potentials](https://doi.org/10.26434/chemrxiv.15015228/v1)**
+  <br>*Crossref | 2026-12-30 | doi:10.26434/chemrxiv.15015228/v1 | score 45*
+  <br>Jeon, Kim, Bae, Lee et al.
+
+  Machine learning interatomic potentials (MLIPs) enable high-throughput simulations of materials. Recently, equivariant message-passing neural networks (MPNNs) have substantially improved the data efficiency and accuracy of MLIPs and have been extended to incorporate long-range interactions and electric-field responses. Despite these advances, reducing their reliance on training data spanning large separations and finite electric fields remains an important challenge. Here, we propose a novel design of MPNN such that: (i) the baseline’s global electrostatic features are fed to MPNN and the network then remains aware of atoms beyond the short range and (ii) the learning of electric-field respo...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, neural network, equivariant`
+
+
+- **[EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations](http://arxiv.org/abs/2612.46233v1)**
+  <br>*arXiv | 2026-12-29 | score 33*
+  <br>Minwoo Kim, Yousung Jung
+
+  Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, equivariant`
+
+
+- **[Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](http://arxiv.org/abs/2612.46237v1)**
+  <br>*arXiv | 2026-12-29 | score 32*
+  <br>Jing Wu, Yinan Wang, Xiaoyang Wang, Jiawei Huang et al.
+
+  Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials...
+
+  `matched: density functional theory, interatomic potential, universal potential, molecular dynamics, dataset, crystal`
+
+
+- **[Experimental and AI-Driven Investigation of Band Gap and Methylene Blue Degradation Using Machine Learning and Recurrent Neural Networks](https://doi.org/10.26434/chemrxiv.15015219/v1)**
+  <br>*Crossref | 2026-12-30 | doi:10.26434/chemrxiv.15015219/v1 | score 20*
+  <br>Ali, Farrukh
+
+  A typical method to enhance the photocatalytic performance is to narrow the band gap. But its performance of dye degradation prediction under various experimental conditions is not certain. In this study, the relationship between band gap and the degradation of methylene blue (MB) has been examined on the basis of 85 studies with 257 published measurements and experimental data of six materials, namely graphene oxide (GO), reduced graphene oxide (rGO), cobalt–iron oxide and three of their composites. Five models (linear regression, ridge regression, random forest, XGBoost, and neural network) were trained to predict MB degradation from band gap, and a different model was trained to predict b...
+
+  `matched: machine learning, neural network, band gap`
+
+
+- **[Polaron Classification from Local Lattice Distortions in Machine-Learning Molecular Dynamics](https://doi.org/10.26434/chemrxiv.15015188/v1)**
+  <br>*Crossref | 2026-12-30 | doi:10.26434/chemrxiv.15015188/v1 | score 20*
+  <br>Essendrop, Dillenz, Castillo-Robles, Castelli et al.
+
+  Small polaron formation is accompanied by a local lattice distortion arising from electron–phonon coupling. The amplitudes of the distortion modes that couple to the localised charge therefore provide structural descriptors for oxidation-state assignment. Here, three octahedral stretching modes from Van Vleck analysis are used to follow polaron migration in molecular dynamics driven by conventional machine-learning interatomic potentials. Against ab initio molecular dynamics (AIMD) of LiMn2O4, a regression-based classifier using instantaneous distortions reproduces nearly all site assignments yet overestimates transition counts, whereas a convolutional neural network trained on their time ev...
+
+  `matched: interatomic potential, molecular dynamics, neural network, phonon`
+
+
+- **[AMLRO: A Surrogate Model-Driven Active Learning Framework for Reaction Process Optimization](https://doi.org/10.26434/chemrxiv.15015205/v1)**
+  <br>*Crossref | 2026-12-30 | doi:10.26434/chemrxiv.15015205/v1 | score 19*
+  <br>Kulathunga, Crandall, An, Jibben et al.
+
+  Efficient optimization of chemical reaction conditions remains a central challenge in reaction engineering and process development due to the high dimensionality of reaction spaces and the cost associated with experimental evaluation. Machine learning (ML)-guided optimization strategies have emerged as powerful tools for accelerating this process; however, many existing approaches rely on Bayesian optimization frameworks that require uncertainty estimation and specialized surrogate models. Here, we introduce AMLRO (Active Machine Learning Reaction Optimizer), an open-source surrogate model-driven active learning framework that enables reaction optimization using conventional machine learning...
+
+  `matched: machine learning, active learning, surrogate model, open-source`
+
+
+- **[An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study](http://arxiv.org/abs/2612.45486v1)**
+  <br>*arXiv | 2026-12-28 | score 19*
+  <br>Johannes Ringwald, Sami Haddadin
+
+  Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering embodiment discovery, merging continuous human creative guidance with computational scalability, while tunneli...
+
+  `matched: self-driving lab`
+
+
+- **[Inversion of Characterization Data for Mixtures and Disordered Materials](http://arxiv.org/abs/2612.45522v1)**
+  <br>*arXiv | 2026-12-28 | score 17*
+  <br>Yannah J. U. Melle, Xiangrui Li, Jiawei Guo, Kumar Sundaram et al.
+
+  Recovering atomic-scale models from diffraction, scattering, or spectroscopy data is an ill-posed inverse problem that becomes increasingly degenerate as materials become more disordered. At the same time, advances in self-driving laboratories and computational materials design require computational models capable of handling increasingly complex, real-world datasets with little to no human supervision. Here, we review how computational methods have been developed to tackle this inversion in an increasingly automated fashion. First, we frame the problem as the inference of a posterior over structures, in which the likelihood relates candidate structures to the measurement and the prior selec...
+
+  `matched: materials design, self-driving lab, dataset`
+
+
+- **[Architectural limits of universal interatomic potentials hidden by in-distribution accuracy](https://doi.org/10.26434/chemrxiv.15015066/v1)**
+  <br>*ChemRxiv | 2026-12-28 | doi:10.26434/chemrxiv.15015066/v1 | score 15*
+  <br>Jiaao Wang, Gao Xiangyu
+
+  Universal machine-learning interatomic potentials are ranked mainly by force error on held-out frames resembling their training data, yet are increasingly deployed where charge, spin, long-range electrostatics, external fields and dynamics dominate. Here we introduce AtomPrism, a leakage-audited benchmark of 19 suites (11,700 frames, 80 elements) and six simulation tasks, reported as three tracks: reference-free mathematical gates, strictly out-of-distribution electronic physics and application workflows. Across 32 checkpoints from 10 model families, the in-distribution force ranking of 16 flagship models was not significantly associated with any track after multipletesting correction. Contr...
+
+  `matched: interatomic potential, benchmark`
+
+
+- **[How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](http://arxiv.org/abs/2612.47067v1)**
+  <br>*arXiv | 2026-12-29 | score 14*
+  <br>Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao et al.
+
+  Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We...
+
+  `matched: graph neural network, machine learning, neural network, dataset`
+
+
+- **[GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models](https://doi.org/10.64898/2026.12.20.775594)**
+  <br>*Crossref | 2026-12-30 | doi:10.64898/2026.12.20.775594 | score 10*
+  <br>Uehara, Zhou, Park, Griffiths et al.
+
+  Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones...
+
+  `matched: foundation model`
+
+
+- **[Machine Learning-Powered Simulations of Confinement-Driven 129 Xe Nuclear Spin Relaxation](https://doi.org/10.26434/chemrxiv.15009993/v3)**
+  <br>*Crossref | 2026-12-30 | doi:10.26434/chemrxiv.15009993/v3 | score 10*
+  <br>Zakary, Lantto
+
+  Building on a recent machine learning (ML) framework, we compute the chemical shift anisotropy-driven 129 Xe spin-lattice ( T 1 ) and spin-spin ( T 2 ) relaxation times of xenon confined in carbon nanotubes by extending the Redfield theory treatment to arbitrary nanotube orientations relative to the external magnetic field. Across various temperatures, nanotube diameters, and Xe loadings, both relaxation times evolve non-monotonically in several cases, and for systems whose Xe densities match those of free xenon gas, the effect of confinement on T 1 depends on the nanotube diameter and Xe loading. We also show that T 1 provides an indirect probe of single-file Xe diffusion. This work establi...
+
+  `matched: machine learning, magnet`
+
+
+- **[GOAL: Enabling Geometry Optimization for Methods Lacking Analytical Gradients via Active Delta-Learning](http://arxiv.org/abs/2612.46287v1)**
+  <br>*arXiv | 2026-12-29 | score 9*
+  <br>Yi-Fan Hou, Jinming Hu, Pavlo O. Dral
+
+  Geometry optimization is a prerequisite for studying molecular properties, yet many quantum mechanical (QM) methods lack analytical energy gradients, and numerical gradients are expensive. We introduce GOAL---Geometry Optimization via Active Delta-Learning---which enables efficient geometry optimization for electronic-structure methods lacking analytical gradients. GOAL trains a machine learning (ML) correction to a low-cost baseline method to approximate an expensive QM target method, while physics-informed active learning minimizes the required number of target single-point calculations. In our benchmarks, GOAL closely reproduces analytical-gradient reference geometries while greatly reduc...
+
+  `matched: machine learning, active learning, benchmark`
+
+
+- **[Percolation and Hidden Structural Transitions in Amorphous Silicon](https://doi.org/10.48550/arxiv.2612.45105)**
+  <br>*arXiv | 2026-12-28 | doi:10.48550/arxiv.2612.45105 | score 7*
+  <br>Zhibin Xu, Mengmeng Li, Wang Xipeng, Huijun Zhang
+
+  The microscopic nature of polyamorphic transitions in tetrahedral network glasses remains a fundamental challenge, partly due to difficulties in identifying a proper order parameter. We find that the fraction of distorted tetrahedral motifs provides a natural order parameter. Using high-fidelity machine-learning interatomic potentials, we show that the transition between low-density and high-density amorphous silicon near 10 GPa is governed by a percolation transition satisfying both the scaling and hyperscaling relations of the 3D random percolation universality class. We further uncover a hidden crossover near 6.5 GPa that divides the low-density glass into two subregions. Above this press...
+
+  `matched: interatomic potential`
+
+
+---
+
+
 ## 2026-12-29
 
 32 new item(s). Top hit: **UniFrag: Automated Molecular Fragmentation for Developing Generalizable Machine-Learned Interatomic Potentials** (score 35, Crossref).
