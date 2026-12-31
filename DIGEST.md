@@ -6,6 +6,198 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2026-12-31
+
+21 new item(s). Top hit: **Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal Structure Prediction** (score 59, Crossref).
+
+### Journal articles
+
+- **[Domain-specialized machine learning interatomic potentials for atomistic modeling in battery cathodes](https://doi.org/10.1016/j.est.2026.126589)**
+  <br>*Journal of Energy Storage | 2026-12-30 | doi:10.1016/j.est.2026.126589 | score 49*
+  <br>Jungjae Hwang, Minseon Kim, Woojin Shin, Jonghyuk Kim
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, cathode, battery`
+
+
+- **[HyperDiff: An inverse design framework for hyperelastic microstructures based on a conditional diffusion model](https://doi.org/10.1016/j.matdes.2026.117943)**
+  <br>*Materials &amp; Design | 2026-12-31 | doi:10.1016/j.matdes.2026.117943 | score 21*
+  <br>Zhang, Lu, Liu, Li et al.
+
+  `matched: diffusion model, inverse design`
+
+
+- **[Molecular dynamics data and linear model predictions for nanovoid recovery in Pt₃Al under pulsed compression](https://doi.org/10.17632/2wpbcgmmmw)**
+  <br>*Mendeley Data | 2026-12-30 | doi:10.17632/2wpbcgmmmw | score 21*
+  <br>Andrei Kochkin
+
+  This dataset supports a computational investigation of nanovoid compression and recovery in L1₂-ordered Pt₃Al under pulsed mechanical loading using molecular dynamics simulations and interpretable machine learning. The primary objective is to assess the predictive accuracy and transferability of linear models across different interatomic potentials and loading histories. The primary dataset comprises 92 molecular dynamics simulations of crystals containing spherical nanovoids and 42 corresponding loading histories obtained from void-free reference simulations using the Zhou embedded-atom method (EAM) potential. An overlapping subset of 82 simulations with natural atomic masses is included fo...
+
+  `matched: interatomic potential, molecular dynamics, machine learning, crystal, dataset`
+
+
+- **[Tabular machine learning for quantifying catalyst selectivity in electron-transfer-dominated persulfate activation](https://doi.org/10.1016/j.apcatb.2026.127992)**
+  <br>*Applied Catalysis B: Environment and Energy | 2026-12-31 | doi:10.1016/j.apcatb.2026.127992 | score 13*
+  <br>Shi, Hao, Sun, Deng et al.
+
+  `matched: machine learning, catalyst`
+
+
+- **[Matbench Discovery - DPA4-Neo-LES-eSEN30M predictions](https://doi.org/10.6084/m9.figshare.35516161)**
+  <br>*Figshare | 2026-12-30 | doi:10.6084/m9.figshare.35516161 | score 12*
+  <br>Yecheng Zhou
+
+  Matbench Discovery benchmark predictions for the DPA4-Neo-LES-eSEN30M machine-learning interatomic potential (DPA4-Neo preset with Local Electrostatic (LES) long-range term, 1,126,007 parameters, trained on MPtrj + OMat24 + sAlex). Contents: discovery predictions and FIRE-relaxed structures for 256,963 WBM structures, geo-opt symmetry/RMSD analysis, phononDB kappa-103 predictions with harmonic sidecar and force sets, homonuclear diatomic curves, and DynaMat NVT MD metrics. Code: https://github.com/zhouych87/MLIPs | Paper: https://arxiv.org/abs/2606.02419 | Checkpoint: https://huggingface.co/zhouych/SeZM_LES
+
+  `matched: interatomic potential, benchmark, phonon`
+
+
+- **[Interpretable Multimodal Machine Learning for Mechanical Property Prediction in 9% Cr Steels: Evidence and Limits from 29 Alloys](https://doi.org/10.1016/j.matchemphys.2026.133578)**
+  <br>*Materials Chemistry and Physics | 2026-12-31 | doi:10.1016/j.matchemphys.2026.133578 | score 11*
+  <br>Rasak, Ifada
+
+  `matched: machine learning, alloy`
+
+
+- **[Magnon–phonon coupling and materials informatics in interfacial heat transport](https://doi.org/10.20517/jmi.2026.84)**
+  <br>*Journal of Materials Informatics | 2026-12-30 | doi:10.20517/jmi.2026.84 | score 11*
+  <br>Chang-Hao Ding, Hui Pan, Yuan Yao, Hao Chen
+
+  In densely integrated hardware for artificial intelligence and high-performance computing, interfacial thermal resistance can limit heat removal. This review examines how magnon–phonon coupling affects interfacial heat transport in magnetic heterostructures. Incoherent scattering mediates energy exchange between spin and lattice excitations, and coherent hybridization near resonance modifies the dispersion and damping of the coupled modes. The thermal response depends on how excitations propagate toward the interface, how energy is exchanged among magnetic, lattice, and electronic subsystems, and which modes can transmit across the boundary. We use this framework to assess how external field...
+
+  `matched: artificial intelligence, phonon, magnet`
+
+
+- **[Analysis Of The Role Of Gadgets In The Learning Motivation Of Hindu Students At SMAN 7 Mataram](https://doi.org/10.58477/api.v5i2.600)**
+  <br>*Jurnal Aktual Pendidikan Indonesia | 2026-12-31 | doi:10.58477/api.v5i2.600 | score 6*
+  <br>Dewi, Pramana, Dikta
+
+  The use of gadgets in modern education triggers a crucial dialectic between cognitive acceleration and the distortion of students’ attention. This descriptive qualitative study examines in depth the role of gadgets in the learning motivation of Hindu students at SMAN 7 Mataram. Data were collected through observation, document analysis, and interviews with 7 key informants using purposive sampling. The findings indicate that the impact of technology is not linear but highly contextual. On the positive side, gadgets effectively serve as catalysts for innovative self-directed learning by optimizing Artificial Intelligence platforms (ChatGPT, Meta, Dola) to instantly analyze complex concepts of...
+
+  `matched: artificial intelligence, catalyst`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal Structure Prediction](https://doi.org/10.26434/chemrxiv.15015295/v1)**
+  <br>*Crossref | 2026-12-31 | doi:10.26434/chemrxiv.15015295/v1 | score 59*
+  <br>Devlin, Stoll, Ward, Florence et al.
+
+  Universal machine-learned interatomic potentials (MLIPs) promise first-principles accuracy for molecular crystals at greatly reduced cost, but are limited by the level of theory and structures used in training. We stress-test foundation MLIPs (UMA, MACE-Polar-1m, and MACE-MH-1 + D3(0)) across two independent crystal structure prediction (CSP) workflows applied to multiple active pharmaceutical ingredients, and benchmark them against variable-temperature diffraction, elastic tensors, quasi-harmonic thermodynamics, and periodic DFT for nine crystalline systems. Where experimental packings are sampled, the MLIPs reproduce dispersion-corrected DFT rankings without system-specific training, and U...
+
+  `matched: machine-learned interatomic potential, crystal structure prediction, interatomic potential, benchmark, crystal, dft`
+
+
+- **[EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations](https://doi.org/10.48550/arxiv.2612.46233)**
+  <br>*arXiv | 2026-12-29 | doi:10.48550/arxiv.2612.46233 | score 33*
+  <br>Minwoo Kim, Yousung Jung
+
+  Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, equivariant`
+
+
+- **[Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential](https://doi.org/10.48550/arxiv.2612.46237)**
+  <br>*arXiv | 2026-12-29 | doi:10.48550/arxiv.2612.46237 | score 32*
+  <br>Jing Wu, Yinan Wang, Xiaoyang Wang, Jiawei Huang
+
+  Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials...
+
+  `matched: density functional theory, interatomic potential, universal potential, molecular dynamics, crystal, dataset`
+
+
+- **[Realistic Simulations of Energy Materials Using Foundation Models and Electrode-Potential Learning](https://doi.org/10.26434/chemrxiv.15007895/v3)**
+  <br>*Crossref | 2026-12-31 | doi:10.26434/chemrxiv.15007895/v3 | score 24*
+  <br>Chae, Kim, Im, Lee et al.
+
+  Here, we evaluate SevenNet-Omni [Kim et al., Nat. Commun. 2026, 17, 3432], a universal machine-learning interatomic potential (MLIP), in realistic energy-material systems whose long timescale simulations are beyond the practical reach of density-functional theory (DFT). Tests span explicit solvation, metal-support interfaces, and reactive battery surfaces and interfaces, all of which involve realistic cross-domain interactions between inorganic materials and organic species. Without system-specific fine-tuning, SevenNet-Omni achieves sufficient accuracy for these out-of-domain systems, demonstrating strong transferability. To extend MLIPs to electrochemical systems, we also develop a model t...
+
+  `matched: interatomic potential, foundation model, inorganic, battery, dft`
+
+
+- **[A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](http://arxiv.org/abs/2612.48995v1)**
+  <br>*arXiv | 2026-12-30 | score 22*
+  <br>Yong Wei, Hanning Chen, Tej Lamichhane, Lai Wei et al.
+
+  Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone. A universal potential and a magnetism screen reduce 167,823 valid structures to 371 for density functional theory (DFT). DFT reproduced the potential's energies to 0.011 eV/atom on average, and 90% of the 371 reach the DFT moment of ferromagnetic CeFe$_2$. Thirteen compositions absent from the training corpora, which CIF-LLaMA returned consistently, lie within 0.04...
+
+  `matched: density functional theory, universal potential, crystal, magnet, dft`
+
+
+- **[Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning](http://arxiv.org/abs/2612.47590v1)**
+  <br>*arXiv | 2026-12-30 | score 19*
+  <br>Rishabh S. Udeshi, Supantha Dey, Paul C. Canfield, Yaroslav Mudryk et al.
+
+  Permanent-magnet (PM) design requires exploring vast chemical and structural landscapes in which magnetocrystalline anisotropy energy (MAE), the key intrinsic property driving magnetic hardness, remains unknown for most candidate systems. Here, we introduce a physics-informed, uncertainty-aware machine-learning framework based on a curated master dataset of 1,779 structurally diverse canonical magnetic compounds enriched with Curie temperature ($T_C$) and saturation magnetization data. Following a cross-fitted residual audit, the optimized Extra-Trees/random-forest ensemble trained on the refined 1,423-compound cohort achieves [insert test metric and value] on a held-out interpolation test a...
+
+  `matched: machine learning, dataset, crystal, magnet`
+
+
+- **[AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling](http://arxiv.org/abs/2612.47486v1)**
+  <br>*arXiv | 2026-12-29 | score 18*
+  <br>Jaehyung Lee, Kent Zhang, Kamal Choudhary
+
+  Amorphous materials are central to optical, electronic and energy technologies, yet computational materials databases remain almost entirely crystalline, because amorphous solids are hard to generate at scale. Here we introduce AmorphousMat, 202,741 amorphous structures made from JARVIS-DFT and Alexandria database with one melt-quench protocol and the ALIGNN-FF universal force field. Against 110 experimental results, DFT melt-quench densities have a mean absolute error (MAE) of 0.21 g/cm^3. ALIGNN-FF reproduces the DFT local structure and MAE, and is the most accurate of 21 universal force fields run through the same protocol. AmorphousMat enables generative modeling from composition alone:...
+
+  `matched: generative model, crystal, dft`
+
+
+- **[Interpretable Machine Learning Disentangles Pore Confinement Across Multiple Zr-MOF CO2 Capture Targets](https://doi.org/10.26434/chemrxiv.15008444/v4)**
+  <br>*Crossref | 2026-12-31 | doi:10.26434/chemrxiv.15008444/v4 | score 14*
+  <br>Ein Moghassemi, Hemmati, Vali, Hashemianzadeh et al.
+
+  Pore confinement in zirconium-based metal–organic frameworks (Zr-MOFs) is often described using the cage–window ratio (Γ CW ), the largest cavity diameter divided by the pore-limiting diameter (D f ), yet whether this composite coordinate carries information beyond Df alone remains unclear. We modeled CO 2 uptake, heat of adsorption (HoA), and CO 2 /N 2 selectivity for 239 Zr-containing MOFs at two pressures relevant to vacuum-swing adsorption using structure-grouped machine learning with SHAP interpretation, reaching test R 2 values of 0.77–0.88. Although Γ CW correlated positively with all three targets, controlling for D f weakened these associations and reversed their sign, while the rec...
+
+  `matched: machine learning, mof`
+
+
+- **[Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system](http://arxiv.org/abs/2612.47208v1)**
+  <br>*arXiv | 2026-12-29 | score 13*
+  <br>Xiaokuan Hao, Vladimir L. Solozhenko
+
+  Boron-rich solids combine structural diversity with exceptional physical properties. In contrast to the lighter chalcogens, tellurium is not known to form crystalline binary compounds with boron. Here, we explore the B-Te system at pressures up to 35 GPa using variable-composition evolutionary structure searches accelerated by a machine-learning interatomic potential, followed by density functional theory calculations. We identify two low-enthalpy boron-rich tellurides built of B12 icosahedra: rhombohedral (R3m) B13Te and orthorhombic (Cmce) B6Te. Both have positive formation enthalpies over the entire pressure range studied, as small as 59 meV/atom for B13Te at ambient pressure. B6Te is dyn...
+
+  `matched: density functional theory, interatomic potential, crystal`
+
+
+- **[Cellery: a foundation model for cellular representation learning in histopathology](https://doi.org/10.64898/2026.12.30.777545)**
+  <br>*Crossref | 2026-12-31 | doi:10.64898/2026.12.30.777545 | score 12*
+  <br>Diab, Morris, Lamane, Lotter et al.
+
+  Many histopathological assessments rely on the morphology and spatial distribution of individual cells, yet most pathology foundation models generate representations of biologically-agnostic tissue patches, while conventional cellular analysis pipelines rely on supervised learning to identify predefined cell types. Here we present Cellery, a cell-centric foundation model pretrained through self-supervised learning on 250 million nucleus-centered hematoxylin and eosin (H&E) image crops from 23,469 whole-slide images. We evaluated Cellery across 13 datasets encompassing 35 prediction tasks in cell-type classification, mitosis assessment, nuclear grading, and molecular phenotyping. Cellery outp...
+
+  `matched: foundation model, dataset`
+
+
+- **[Learning Fixed Points of Cell-Fate Landscapes by Exact Modular Assembly](https://doi.org/10.64898/2026.12.31.777695)**
+  <br>*Crossref | 2026-12-31 | doi:10.64898/2026.12.31.777695 | score 10*
+  <br>Verma, Gupta, Wang, Grama et al.
+
+  Stable fixed points of gene regulatory networks (GRNs) define cellular phenotypes, and unstable fixed points shape the transitions between them. Finding both is generally difficult since algebraic solvers scale exponentially and simulation methods reach only stable states. We show that under multiplicative Hill regulation, upstream feedback modules at steady state affect downstream modules by rescaling production rates only. This means fixed points and their stability compose deterministically across modules. Our method, CoFix, applies a graph neural network (GNN) and Newton refinement to each module. Trained only on modules of 2 to 8 genes, it recovers the exact fixed-point set in 88% of un...
+
+  `matched: graph neural network, neural network`
+
+
+- **[Quantifying numerical uncertainty in lattice thermal conductivity predictions](http://arxiv.org/abs/2612.47824v1)**
+  <br>*arXiv | 2026-12-30 | score 10*
+  <br>Xinglei Zhao, Zeyu Liu
+
+  Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joint and separate contributions unquantified. We introduce a multivariate numerical uncertainty quantification framework coupling density functional perturbation theory, a fine-tuned machine-learning interatomic potential, and a single phonon Boltzmann transport equation solver. Us...
+
+  `matched: interatomic potential, phonon`
+
+
+- **[Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals](http://arxiv.org/abs/2612.47446v1)**
+  <br>*arXiv | 2026-12-29 | score 7*
+  <br>Danish Khan, Miguel Nouman, Sandeep Sharma
+
+  We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling. An equivariant transformer learns the sum of occupied Kohn-Sham (KS) eigenvalues as a scalar functional of the KS spin potentials, and its functional derivative gives the spin density at each self-consistent field (SCF) step. Adding Hartree and exchange-correlation corrections to this sum gives a variational total-energy functional that is stationary at self-consistency, allowing evaluation of forces and dipole moments without computing the density response. On closed-shell organic molecules, NeuralPFT consistently converges within approxima...
+
+  `matched: transformer, equivariant`
+
+
+---
+
+
 ## 2026-12-30
 
 15 new item(s). Top hit: **Extrapolating Field Response and Long-Range Interactions with Machine Learning Interatomic Potentials** (score 45, Crossref).
