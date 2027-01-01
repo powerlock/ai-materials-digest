@@ -6,6 +6,184 @@ Newest entries appear directly below this line.
 
 <!-- NEW-ENTRIES-BELOW -->
 
+## 2027-01-01
+
+19 new item(s). Top hit: **Machine Learning for Materials Property Prediction: A Critical Survey** (score 27, arXiv).
+
+### Journal articles
+
+- **[Hubbard U training labels and catalyst screening: data and programs](https://doi.org/10.5281/zenodo.25760982)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-31 | doi:10.5281/zenodo.25760982 | score 25*
+  <br>Elumalai Kandhan, Tse-Wei Chen, Chiu‐Wen Chen, Cheng‐Di Dong
+
+  Data and programs for the article "Effect of Hubbard U training labels on catalyst screening with foundation machine learning interatomic potentials" (E. Kandhan, T.-W. Chen, C.-W. Chen, C.-D. Dong). The archive contains the structures and published reference energies used in this work, the energies calculated with each model, the input and output files of the Quantum ESPRESSO calculations, and the Python programs and tables for the figures. It also contains label_check.py, a small program that tests whether a model was trained on data with a selective U correction. The folders are described in README.md. The published reference data were taken from the CatBench collection (see related works...
+
+  `matched: machine learning interatomic potential, interatomic potential, machine learning, catalyst`
+
+
+- **[Data and code for "Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials"](https://doi.org/10.5281/zenodo.25800152)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-31 | doi:10.5281/zenodo.25800152 | score 24*
+  <br>Ruixiang Lin, Bojun Xiao, Guang‐Jie Xia
+
+  This archive accompanies the study “Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials”. It includes figure and table source data, timing and memory measurements, model checkpoints, training and test records, molecular dynamics trajectories, and reproduction scripts. RUN_INDEX.csv indexes the 162 training runs in the nine-task comparison in Tables 1 and 2. The software directory contains the MACE-ICTC-HPX v0.1.0 source release. See README.md for the reproduction instructions and the individual software components for their license terms. The research data are available under CC BY 4.0. Software components retain their individual...
+
+  `matched: interatomic potential, molecular dynamics, equivariant`
+
+
+- **[Machine-learning interatomic potential for neutral boron clusters B₂–B₂₀](https://doi.org/10.5281/zenodo.25825383)**
+  <br>*Zenodo (CERN European Organization for Nuclear Research) | 2026-12-31 | doi:10.5281/zenodo.25825383 | score 18*
+  <br>Maurizio A. Pantoja-Hernández, Filiberto Ortíz‐Chi
+
+  This dataset contains the training data, DFT reference structures, and machine-learning interatomic potentials (MLIPs) developed for neutral boron clusters B2–B20 through an active-learning workflow. All DFT data were computed with ORCA 6.1.0 at the unrestricted PBE-D3BJ/def2-SVP level (RI-J, def2/J). Each structure is labelled with the lowest-energy stable solution without spin contamination: |⟨S²⟩ − S(S+1)| < max(0.10, 0.05·S(S+1)), with higher multiplicities considered when needed. Energies are given in eV, forces in eV/Å and distances in Å. Contents:- conjunto_ciclo19_8054/: training set obtained after 19 active-learning cycles (8054 structures, B2–B20, extended XYZ with energies, forces...
+
+  `matched: interatomic potential, dataset, dft`
+
+
+- **[Addressing data scarcity through expert knowledge-guided learning for prediction and inverse design of cementitious composites incorporating wind turbine blade waste](https://doi.org/10.1016/j.rineng.2027.115124)**
+  <br>*Results in Engineering | 2027-01-01 | doi:10.1016/j.rineng.2027.115124 | score 13*
+  <br>Liu, Paraskevoulakos, Ambaye, Kuang et al.
+
+  `matched: inverse design`
+
+
+- **[Estimation of the State of Health for Lithium-Ion Batteries Based on a CNN-Transformer Model](https://doi.org/10.62762/tssr.2026.513808)**
+  <br>*ICCK Transactions on Systems Safety and Reliability | 2027-01-01 | doi:10.62762/tssr.2026.513808 | score 11*
+  <br>Shen, Xu, Zou, Qin et al.
+
+  Accurate state of health (SOH) estimation is essential for the safe and reliable operation of lithium-ion batteries in electric vehicles. The task is difficult because degradation differs markedly between cells and between aging stages, depends on usage history, and is observed under changing operating conditions. In this paper, electrochemical impedance spectroscopy (EIS) measurements are used as the degradation indicator, and a hybrid model that combines convolutional neural networks (CNNs) with a Transformer is used to estimate the battery SOH. The CNN layers extract local features from the impedance spectrum and the Transformer layers model longer-range dependencies, which helps the mode...
+
+  `matched: neural network, transformer, battery`
+
+
+- **[MRI-based deep learning models for automatic segmentation and pretreatment risk stratification in operable cervical squamous cell carcinoma: a multicenter study](https://doi.org/10.1097/js9.0000000000005630)**
+  <br>*International Journal of Surgery | 2027-01-01 | doi:10.1097/js9.0000000000005630 | score 9*
+  <br>Xue, Gong, Liu, Chang et al.
+
+  Background: Precisely estimating risk stratification prior to initial treatment is crucial for guiding clinical treatment decision-making in patients with cervical cancer. This study aimed to develop and validate deep-learning (DL) models using multi-parameter magnetic resonance imaging for automatic segmentation and risk status prediction in operable cervical squamous cell carcinoma (CSCC). Materials and methods: Between June 2015 and November 2025, a total of 453 patients were enrolled from four hospitals. The nnUNetV2 architecture was designed for automatic tumor segmentation. For the classification task, 3D DL and 2.5D DL models and a clinical model were developed. Two fusion models were...
+
+  `matched: deep learning, magnet`
+
+
+- **[Computational and artificial intelligence approaches for the discovery of anticancer phytochemicals from medicinal plants](https://doi.org/10.84182/jcnpr.000002)**
+  <br>*Journal of Computational Natural Products Research | 2027-01-01 | doi:10.84182/jcnpr.000002 | score 8*
+  <br>Pakdee, Poowanna
+
+  Research on plant-derived anticancer compounds frequently combines computer simulations with cellular experiments. The interpretation of these studies depends on the chemistry of the individual molecules and the biological endpoints measured. This narrative review examines alkaloids, flavonoids, terpenoids, non-flavonoid phenolics, saponins, quinones and organosulfur compounds. We consider how charge, stereochemistry, glycosylation and chemical reactivity influence docking, molecular dynamics, network pharmacology and experimental design. Reports on piperine, berberine, quercetin, ursolic acid, dioscin, curcumin, plumbagin and sulforaphane vary considerably in the type of experimental confir...
+
+  `matched: artificial intelligence, molecular dynamics`
+
+
+- **[A physics-constrained surrogate modeling framework for TBM rock-machine coupled dynamic simulation](https://doi.org/10.1016/j.simpat.2026.103398)**
+  <br>*Simulation Modelling Practice and Theory | 2027-01-01 | doi:10.1016/j.simpat.2026.103398 | score 7*
+  <br>Du, Zhang, Liao
+
+  `matched: surrogate model`
+
+
+### Preprints (arXiv / ChemRxiv / other)
+
+- **[Machine Learning for Materials Property Prediction: A Critical Survey](http://arxiv.org/abs/2612.50460v1)**
+  <br>*arXiv | 2026-12-31 | score 27*
+  <br>Jianjun Hu
+
+  Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several recurring patterns that have important implications...
+
+  `matched: high-throughput screening, machine learning, foundation model, neural network, equivariant, inorganic`
+
+
+- **[No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces](http://arxiv.org/abs/2612.50715v1)**
+  <br>*arXiv | 2026-12-31 | score 22*
+  <br>Davide Tisi, Renata Sechi, Adem R. N. Aouichaoui, Klaus B. Møller et al.
+
+  Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds. In this work, we accelerate AIMD simulations of charged interfaces with reversible multiple time stepping. The electrode charge in the AIMD simulations fluctuates around an average value following the fluctuation-dissipation theorem (FDT), and it is screened by the solvated jellium (SJ) method (FDT-SJM). A universal machine-learned interatomic potential (PET-MAD), used without any fine-tuning and unaware of the electrode charge and potential, provides the fast f...
+
+  `matched: machine-learned interatomic potential, interatomic potential, molecular dynamics`
+
+
+- **[Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations](http://arxiv.org/abs/2612.49902v1)**
+  <br>*arXiv | 2026-12-31 | score 22*
+  <br>Zeyu Wang, Masato Ohnishi, Masatoshi Hanai, Wei Nong et al.
+
+  We develop auto-kappa-MLIP, an automated workflow that integrates universal machine-learning interatomic potentials (uMLIPs) into anharmonic lattice dynamics calculations, enabling efficient and systematic lattice thermal conductivity ($κ_L$) calculations for diverse crystalline materials. Taking DFT with the Perdew-Burke-Ernzerhof (PBE) functional as the reference, we compute the phonon transport properties of 293 materials with two representative uMLIPs, NequIP-OAM-XL and MACE-MPA-0. The $κ_L$ calculated with NequIP-OAM-XL shows no systematic bias relative to DFT with PBE functional, with 94% of the materials within 50% error and a mean absolute symmetric relative error (SRME) of 0.17, but...
+
+  `matched: interatomic potential, crystal, phonon, dft`
+
+
+- **[Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials](http://arxiv.org/abs/2612.50794v1)**
+  <br>*arXiv | 2026-12-31 | score 21*
+  <br>Ruixiang Lin, Bojun Xiao, Guang-Jie Xia
+
+  Equivariant machine-learning interatomic potentials (MLIPs) are usually more accurate and transferable but slower than invariant MLIPs. One key reason for their lower efficiency is that redundant entries in full Cartesian arrays of size $3^\ell$ increase runtime and GPU memory use, while spherical models retain costly Clebsch--Gordan tensor products. Here, we introduce intrinsic irreducible Cartesian tensor carriers (ICTC), which store rank-$\ell$ irreducible Cartesian tensors in $2\ell+1$ components instead of $3^\ell$, retaining all symmetry-allowed couplings, including pseudotensor couplings. The construction also extends to planar $O(2)$ and spin-coupled $SU(2)\times C_2$ carriers. An ex...
+
+  `matched: interatomic potential, equivariant`
+
+
+- **[GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics](http://arxiv.org/abs/2612.50112v1)**
+  <br>*arXiv | 2026-12-31 | score 16*
+  <br>Lingzhi Chen, Xin Xu
+
+  Ab initio molecular dynamics (AIMD) reveals atomic-scale motion at a computational cost that limits accessible timescales. Generative models offer a way to learn dynamics directly from trajectories, but accurately reproducing the coordinated motion of interacting atoms over successive generation steps remains challenging. We introduce GeoTempo, an SE(3)-equivariant autoregressive flow matching framework that combines equivariant many-body interactions with joint causal spatiotemporal encoding to capture how local atomic environments evolve together. During generation, node-wise equivariant attention (NEA) uses the evolving configuration to combine current spatial features with each node's ow...
+
+  `matched: molecular dynamics, generative model, equivariant`
+
+
+- **[Direct generation of stable catalyst surfaces from target reaction energetics](http://arxiv.org/abs/2612.50338v1)**
+  <br>*arXiv | 2026-12-31 | score 15*
+  <br>Junho Yang, Sihyun Joo, Jaejung Park, Bumsoo Park et al.
+
+  Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution and reduction. For these two reactions, 61.8% a...
+
+  `matched: generative model, diffusion model, catalyst`
+
+
+- **[Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system](https://doi.org/10.48550/arxiv.2612.47208)**
+  <br>*arXiv | 2026-12-29 | doi:10.48550/arxiv.2612.47208 | score 13*
+  <br>Xiaokuan Hao, Vladimir L. Solozhenko
+
+  Boron-rich solids combine structural diversity with exceptional physical properties. In contrast to the lighter chalcogens, tellurium is not known to form crystalline binary compounds with boron. Here, we explore the B-Te system at pressures up to 35 GPa using variable-composition evolutionary structure searches accelerated by a machine-learning interatomic potential, followed by density functional theory calculations. We identify two low-enthalpy boron-rich tellurides built of B12 icosahedra: rhombohedral (R3m) B13Te and orthorhombic (Cmce) B6Te. Both have positive formation enthalpies over the entire pressure range studied, as small as 59 meV/atom for B13Te at ambient pressure. B6Te is dyn...
+
+  `matched: density functional theory, interatomic potential, crystal`
+
+
+- **[Quantifying numerical uncertainty in lattice thermal conductivity predictions](https://doi.org/10.48550/arxiv.2612.47824)**
+  <br>*arXiv | 2026-12-30 | doi:10.48550/arxiv.2612.47824 | score 10*
+  <br>Xinglei Zhao, Zeyu Liu
+
+  Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joint and separate contributions unquantified. We introduce a multivariate numerical uncertainty quantification framework coupling density functional perturbation theory, a fine-tuned machine-learning interatomic potential, and a single phonon Boltzmann transport equation solver. Us...
+
+  `matched: interatomic potential, phonon`
+
+
+- **[Atomic structures from composition and collision area](http://arxiv.org/abs/2612.49554v1)**
+  <br>*arXiv | 2026-12-31 | score 9*
+  <br>Yaochen Han, Jinming Mu, Jiehao Kou, Yuxiang Yin et al.
+
+  Knowing the three-dimensional atomic structures of molecules and clusters is fundamental to understanding their reactivity and assembly. A ring of carbon atoms and a hollow cage can share a chemical formula. How the atoms are arranged determines which sites a reactant can reach. Yet binding to another species or landing on a surface can rearrange those very sites that govern chemistry. To gain this structural information still remains a central challenge. Here we show that a chemical formula and a single collision area directly guide the three-dimensional placement of atoms without a predefined bond map. Our equivariant generative model, Area2Atom, recovers structures within 0.1 nm for over...
+
+  `matched: generative model, equivariant`
+
+
+- **[A generative algorithm for atomically heterogeneous materials](http://arxiv.org/abs/2612.51200v1)**
+  <br>*arXiv | 2026-12-31 | score 8*
+  <br>Kamil Iwanowski, Michele Simoncelli
+
+  Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temper...
+
+  `matched: molecular dynamics, diffusion model`
+
+
+- **[Towards Accurate Electrostatic Coupling in ML/MM Schemes for Charged ML Subsystems](https://doi.org/10.26434/chemrxiv.15015303/v1)**
+  <br>*ChemRxiv | 2026-12-31 | doi:10.26434/chemrxiv.15015303/v1 | score 7*
+  <br>Matías O. Miranda, Juan Santiago Grassano, Ignacio Pickering, Ignacio Agrest
+
+  Machine-learning interatomic potentials can model charged molecular species, but it is unclear whether existing electrostatic coupling schemes are accurate enough to describe their interactions in complex environments, such as aqueous solution or proteins. Here, we investigate three sources of error in hybrid machine-learning/molecular-mechanics (ML/MM) approaches: the electrostatic representation of the unpolarized ML subsystem, the description of induction, and the prediction of atomic charges. Using electrostatic-embedding QM/MM reference calculations for 56,169 solvated small-molecule configurations, we assess these contributions for anionic, neutral, and cationic subsystems. We find tha...
+
+  `matched: interatomic potential`
+
+
+---
+
+
 ## 2026-12-31
 
 21 new item(s). Top hit: **Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal Structure Prediction** (score 59, Crossref).
